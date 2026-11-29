@@ -2250,14 +2250,14 @@ text = "Im Holstein-Stadion verbietet die Stadionordnung, Cannabis mitzuführen.
 id = "land-schleswig-holstein-zustaendigkeit"
 ort = "land:schleswig-holstein"
 art = "zustaendigkeit"
-titel = "Schleswig-Holstein: Städte sind zuständig"
+titel = "Schleswig-Holstein: örtliche Ordnungsbehörden sind zuständig"
 verbot = ["keine"]
 wann = "bei Verstößen gegen die Konsumverbote"
-rechtsgrundlage = "KCanG-Zuständigkeitsverordnung Schleswig-Holstein"
-quelle = "https://umwelt-online.de/recht/lebensmt/laender/sh/kcangzust.htm"
+rechtsgrundlage = "Angabe des Landes Schleswig-Holstein"
+quelle = "https://www.schleswig-holstein.de/DE/fachinhalte/V/verbraucherschutz/cannabis/cannabis_mllev"
 stand = 2026-11-27
 sicherheit = "mittel"
-text = "In Schleswig-Holstein ist die Stadt für Verstöße gegen die Konsumverbote zuständig. Die Beträge im Bußgeldkatalog des Landes sind nicht belegt; das Gesetz erlaubt bis zu 30.000 Euro."
+text = "In Schleswig-Holstein sind die örtlichen Ordnungsbehörden für Verstöße gegen die Konsumverbote zuständig, in den Städten also die Stadt. Die Beträge im Bußgeldkatalog des Landes sind nicht belegt; das Gesetz erlaubt bis zu 30.000 Euro."
 
 [[regel]]
 id = "land-schleswig-holstein-rauchverbot-gebaeude"

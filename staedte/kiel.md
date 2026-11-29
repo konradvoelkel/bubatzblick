@@ -66,8 +66,8 @@ Kinder, und in ihrer Gegenwart gilt das Verbot ohnehin.
 
 ## Was sonst noch gilt
 
-In Schleswig-Holstein ist die Stadt für Verstöße gegen die Konsumverbote zuständig
-([Zuständigkeitsverordnung](https://umwelt-online.de/recht/lebensmt/laender/sh/kcangzust.htm)). Die
+In Schleswig-Holstein sind die örtlichen Ordnungsbehörden für Verstöße gegen die Konsumverbote
+zuständig, in Kiel also die Stadt ([Landesportal Schleswig-Holstein](https://www.schleswig-holstein.de/DE/fachinhalte/V/verbraucherschutz/cannabis/cannabis_mllev)). Die
 Beträge im Bußgeldkatalog des Landes haben wir nicht nachlesen können; das Gesetz erlaubt bis zu
 30.000 Euro. Seit Oktober 2026 ist gerauchtes Cannabis im Land außerdem in Gebäuden wie Gaststätten,
 Behörden und Hochschulen verboten
