@@ -1,0 +1,155 @@
+# Verzeichnis der Seiten neben /stadt/: Geruest, noch nicht verlinkt (Konrad, 2026-11-29).
+# deploy/bin/build_seiten.py schreibt daraus je Eintrag einen Stub unter viewer/ (noindex,
+# nicht in der Sitemap, von keiner Seite verlinkt). Der Plan mit allen offenen Arbeiten steht
+# im lokalen Seitenplan (Konrad, nicht im Repo); hier steht nur, was auf dem Stub erscheint.
+#
+# Je Seite:
+#   pfad         Adresse ohne Anfangsstrich, immer mit Schraegstrich am Ende: "technik/" -> /technik/
+#   robots       optional, Standard "noindex"; Impressum und Datenschutz: noindex, nofollow, noai
+#   titel        Titel und H1
+#   unterzeile   eine Zeile unter der H1
+#   zielgruppe   fuer wen die Seite ist (Stub)
+#   inhalt       was dort stehen soll, in drei bis fuenf Zeilen (Stub)
+#   aktiv        false = Stub (noindex, unverlinkt). Erst wenn die Seite fertig ist: true setzen,
+#                dann baut der Generator sie nicht mehr; sie ist ab da eine eigene Quelle mit
+#                eigenem Bau (siehe PLAN.md, Abschnitt "Aktivierung").
+#
+# Die 13 Landesseiten /land/<land> erzeugt der Generator aus der Liste der Flaechenlaender und
+# staedte/staedte.toml, ohne Eintrag hier.
+
+[[seite]]
+pfad = "technik/"
+titel = "Technik: Rechnung, Zahlen und Betrieb"
+unterzeile = "Wie die Zonen berechnet werden, mit welchen Zahlen, und wie die Seite läuft."
+zielgruppe = "Informatik, Geodaten, OpenStreetMap-Gemeinschaft, Journalismus mit Datenblick."
+inhalt = [
+  "Verfahren: Extraktion, Sichtweite, Hindernisse, Fußgängerzonen, Sonderzonen",
+  "Zahlen: Objekte je Art, Fläche je Bundesland, Rechenzeiten, Dateigrößen",
+  "Betrieb: Tageslauf, Datenstand, Server, Kosten, Messwerte",
+  "zieht aus „Über“ alles um, was dort Zahlen und Verfahren sind",
+]
+
+[[seite]]
+pfad = "datenschutz/"
+robots = "noindex, nofollow, noai, noimageai"
+titel = "Datenschutz"
+unterzeile = "Was die Seite protokolliert, wozu, und wie lange."
+zielgruppe = "Alle, die es genau wissen wollen; Pflichtseite."
+inhalt = [
+  "zieht den Abschnitt „Datenschutz“ aus „Über“ um, Anker bleiben als Weiterleitung erhalten",
+]
+
+[[seite]]
+pfad = "impressum/"
+robots = "noindex, nofollow, noai, noimageai"
+titel = "Impressum und Kontakt"
+unterzeile = "Wer diese Seite betreibt und wie man uns erreicht."
+zielgruppe = "Pflichtseite."
+inhalt = [
+  "zieht „Kontakt und Impressum“ aus „Über“ um, Anker bleiben als Weiterleitung erhalten",
+]
+
+[[seite]]
+pfad = "zusatzverbote/"
+titel = "Zusätzliche Verbote: Kirmes, Oktoberfest und mehr"
+unterzeile = "Regeln neben § 5 KCanG, die wir bei der Recherche zu den Städten und Ländern gefunden haben."
+zielgruppe = "Alle, die zu einem Fest, Stadion oder Markt wissen wollen, ob dort Cannabis erlaubt ist."
+inhalt = [
+  "Liste aller recherchierten Zusatzregeln, nach Art (Volksfest, Weihnachtsmarkt, Stadion, Hochschule, Park, Landesrecht) und nach Land",
+  "je Regel: Ort, was verboten ist, Rechtsgrundlage, Quelle, Stand der Recherche, Sicherheit",
+  "oben der Hinweis, dass die Liste weder vollständig noch aktuell sein muss",
+  "wird aus einer einzigen Datei mit Regeln erzeugt, die auch Städte-, Hochschul- und Stadionseiten speist",
+]
+
+[[seite]]
+pfad = "erklaerung/"
+titel = "Die 100-Meter-Regel erklärt"
+unterzeile = "Wo Kiffen nach § 5 KCanG verboten ist, einfach und mit Bildern."
+zielgruppe = "Konsumierende und Eltern ohne juristische Vorbildung; häufigste Suchfrage."
+inhalt = [
+  "Sichtweite, Eingangsbereich, 100 Meter, Gebäude als Sichthindernis",
+  "Fußgängerzone von 7 bis 20 Uhr, Gegenwart von Minderjährigen",
+  "Beispielbilder aus unseren Karten, Grenzen der Rechnung, Hinweis auf die Städteseiten",
+]
+
+[[seite]]
+pfad = "hochschulen/"
+titel = "Kiffen an Hochschulen"
+unterzeile = "Hausordnungen und Lage der Campus zu den Verbotszonen."
+zielgruppe = "Studierende und Beschäftigte."
+inhalt = [
+  "je Hochschule: verbietet die Hausordnung Cannabis, wo (Gebäude, ganzes Gelände), Quelle",
+  "je Campus: Anteil in einer Verbotszone aus unseren Daten",
+  "Hinweis: Hochschulen sind nach § 5 KCanG keine Verbotsorte, das Hausrecht kann mehr verbieten",
+]
+
+[[seite]]
+pfad = "stadion/"
+titel = "Kiffen im Stadion"
+unterzeile = "Was die Stadionordnungen zu Cannabis sagen."
+zielgruppe = "Fußballfans."
+inhalt = [
+  "je Stadion: Mitführverbot, Konsumverbot oder nichts, Rechtsgrundlage, Quelle",
+  "Sportstätten sind nach § 5 KCanG Verbotsorte, Stadionordnungen gehen oft darüber hinaus",
+]
+
+[[seite]]
+pfad = "fussgaengerzonen/"
+titel = "Fußgängerzonen: amtlich gegen OpenStreetMap"
+unterzeile = "Welche Fußgängerzonen Städte nennen und welche OpenStreetMap kennt."
+zielgruppe = "OpenStreetMap-Gemeinschaft, Lokalpresse, Verwaltung."
+inhalt = [
+  "je Stadt: amtliche Quelle, wie viele Wege wir ergänzt haben, was wir bewusst weggelassen haben",
+  "Anleitung und Warnung zum Eintragen in OpenStreetMap: nur, was vor Ort gilt",
+  "wird aus config/fussgaengerzonen.toml erzeugt",
+]
+
+[[seite]]
+pfad = "hilfe/"
+titel = "Hilfe bei Cannabiskonsum und Rauchstopp"
+unterzeile = "Beratung, Telefon und Rauchentwöhnung, bundesweit und im Land."
+zielgruppe = "Menschen, die weniger oder nichts mehr konsumieren wollen, und Angehörige."
+inhalt = [
+  "bundesweite Angebote (Beratungsportal, Telefon, Rauchentwöhnung), jede Nummer an der offiziellen Seite geprüft",
+  "Landesstellen für Suchtfragen, auf den Landesseiten verlinkt",
+]
+
+[[seite]]
+pfad = "kategorie/"
+titel = "Kategorien: wovon die Zonen kommen"
+unterzeile = "Spielplätze, Schulen, Sportstätten, Kitas und Jugendeinrichtungen im Vergleich."
+zielgruppe = "Datenneugierige, Journalismus."
+inhalt = [
+  "je Art: Anzahl, Zonenfläche, Anteil an allen Zonen, Länder- und Städteunterschiede",
+  "entlastet „Über“ und „Technik“, die dorthin verweisen",
+]
+
+[[seite]]
+pfad = "kategorie/spielplatz/"
+titel = "Spielplätze und die Verbotszonen"
+unterzeile = "Wie viele Spielplätze es gibt und wie viel Fläche sie für das Kiffverbot belegen."
+zielgruppe = "Eltern, Konsumierende, Kommunalpolitik."
+inhalt = [
+  "Anzahl und Zonenfläche bundesweit, je Land, die Städte mit den meisten Spielplätzen je Quadratkilometer",
+  "Rauchverbote auf Spielplätzen nach Landesrecht und Ortsrecht, Hinweis auf die Landesseiten",
+]
+
+[[seite]]
+pfad = "kategorie/schule/"
+titel = "Schulen und die Verbotszonen"
+unterzeile = "Wie viele Schulen es gibt und wie viel Fläche sie für das Kiffverbot belegen."
+zielgruppe = "Eltern, Lehrkräfte, Konsumierende."
+inhalt = [
+  "Anzahl und Zonenfläche bundesweit, je Land, Städte im Vergleich",
+  "Schulgelände und Rauchverbote nach Landesrecht",
+]
+
+[[seite]]
+pfad = "land/"
+titel = "Die Bundesländer"
+unterzeile = "Landesrecht zum Cannabiskonsum: Bußgelder, Zuständigkeit, Rauchverbote."
+zielgruppe = "Alle; Einstieg zu den 13 Landesseiten."
+inhalt = [
+  "Tabelle der 13 Flächenländer mit Bußgeldrahmen, zuständiger Stelle und Zonenanteil",
+  "Berlin, Hamburg und Bremen verweisen auf ihre Städteseiten",
+]

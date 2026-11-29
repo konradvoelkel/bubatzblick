@@ -62,6 +62,11 @@ jobs:
           make staedte
           git diff --exit-code -- viewer/stadt viewer/sitemap.xml
           test -z "$(git status --porcelain -- viewer/stadt)"
+      - name: "Stubs der geplanten Seiten sind aus seiten/ erzeugt"
+        run: |
+          make seiten
+          git diff --exit-code -- viewer
+          test -z "$(git status --porcelain -- viewer/land viewer/kategorie viewer/zusatzverbote)"
 
   # Getrennter Job: scheitert er, sind die Tests trotzdem ausgewertet, und
   # eine neue Meldung blockiert keinen Merge an einer anderen Stelle.

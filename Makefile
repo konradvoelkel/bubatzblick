@@ -1,7 +1,7 @@
 # cargo/maturin auch unter systemd-run (dort fehlt ~/.cargo/bin im PATH)
 export PATH := $(HOME)/.cargo/bin:$(PATH)
 
-.PHONY: dev core test lint about staedte check-publishable audit audit-python audit-rust duesseldorf nrw germany update-pbf publish viewer report report-laender clean-duesseldorf clean-nrw clean-germany
+.PHONY: dev core test lint about staedte seiten check-publishable audit audit-python audit-rust duesseldorf nrw germany update-pbf publish viewer report report-laender clean-duesseldorf clean-nrw clean-germany
 
 # bubatzblick -- Ziele: make dev | core | test | lint | about | staedte | check-publishable |
 # audit | duesseldorf | nrw | germany | update-pbf | publish | viewer | report
@@ -111,6 +111,12 @@ about:
 # entstehen ausserhalb (lokale Laeufe auf Geofabrik-Auszuegen) und werden mitcommittet.
 staedte:
 	deploy/bin/build_staedte.py
+
+# Stubs der geplanten Seiten (viewer/technik.html, viewer/zusatzverbote/ usw.) aus
+# seiten/seiten.toml: noindex, nicht verlinkt, nicht in der Sitemap. Von der CI auf einen
+# Neubau ohne Diff geprueft.
+seiten:
+	deploy/bin/build_seiten.py
 
 # Keine Entwicklungsspuren im Baum (Datumsangaben, interne Verweise, Pfade).
 check-publishable:

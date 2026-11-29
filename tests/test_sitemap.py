@@ -63,8 +63,8 @@ def test_sitemap_nennt_genau_die_seiten() -> None:
         p for p in VIEWER.rglob("*.html") if "vendor" not in p.relative_to(VIEWER).parts
     ):
         text = seite.read_text(encoding="utf-8")
-        if '<meta name="robots" content="noindex">' in text:
-            # Platzhalter einer Stadt ohne eigene Seite: leitet weiter, gehoert nicht hinein
+        if re.search(r'<meta name="robots" content="noindex[",]', text):
+            # Platzhalter oder Geruest (auch noindex, nofollow, noai): gehoert nicht hinein
             assert "canonical" not in text, f"{seite.name}: noindex und canonical zugleich"
             continue
         m = re.search(r'<link rel="canonical" href="([^"]+)"', text)

@@ -36,3 +36,6 @@ git diff --exit-code -- viewer/about.html
 make -s staedte >/dev/null
 git diff --exit-code -- viewer/stadt viewer/sitemap.xml
 test -z "$(git status --porcelain -- viewer/stadt)"
+make -s seiten >/dev/null
+git diff --exit-code -- viewer
+test -z "$(git status --porcelain -- viewer/land viewer/kategorie viewer/zusatzverbote)"
