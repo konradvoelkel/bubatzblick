@@ -1,7 +1,7 @@
 # Regeln neben § 5 KCanG, eine Quelle fuer /zusatzverbote/, /hochschulen/, /stadion/, die
 # Landesseiten und den Kasten "Weitere Regeln" auf den Staedteseiten (Plan: lokaler Seitenplan).
 # Geprueft von tests/test_regeln.py. Hier steht nur, was die Staedteseiten schon belegen: reine
-# Umformung, keine neue Recherche. Aktueller Stand: Pilot mit Freiburg und Magdeburg.
+# Umformung, keine neue Recherche. Stand: alle 42 Staedte (Umformung der Staedteseiten Ende November 2026, von Hand gegenzulesen).
 #
 #   id              Stadtslug-Kurzname, eindeutig
 #   ort             Staedteslug, "land:<slug>" fuer Landesrecht (Slugs wie in seiten/seiten.toml)
@@ -167,3 +167,2275 @@ quelle = "https://www.volksstimme.de/panorama/cannabis-verstosse-18-bussgeldbesc
 stand = 2026-11-27
 sicherheit = "mittel"
 text = "In dieser Zeit hat das Land 18 Bußgeldbescheide erlassen, die meisten wegen Konsums an verbotenen Orten."
+
+[[regel]]
+id = "duesseldorf-rheinwiesen-satzung"
+ort = "duesseldorf"
+art = "park"
+titel = "Rheinwiesen Oberkassel: Satzung"
+verbot = ["keine"]
+wann = "Rheinwiesen in Oberkassel"
+rechtsgrundlage = "Städtische Satzung (Stadtrecht 23.101)"
+quelle = "https://www.duesseldorf.de/stadtrecht/2/23/23-101"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "am-rhein"
+text = "Die Satzung bestimmt die Wiesen „ausschließlich zur Erholung“; eine Regel zum Rauchen oder zu Cannabis enthält sie nicht."
+
+[[regel]]
+id = "duesseldorf-rheinuferpromenade"
+ort = "duesseldorf"
+art = "sondergebiet"
+titel = "Rheinuferpromenade: Fußgängerzone"
+verbot = ["konsum"]
+wann = "Rheinuferpromenade von der Oberkasseler Brücke bis zum Landtag, 7 bis 20 Uhr"
+rechtsgrundlage = "Fußgängerzone nach Angabe der Stadt"
+quelle = "https://duesseldorf.t-online.de/region/duesseldorf/id_100414396/japan-tag-in-duesseldorf-cannabis-konsum-verboten.html"
+stand = 2026-11-27
+sicherheit = "mittel"
+anker = "am-rhein"
+text = "Die Promenade ist nach Angaben der Stadt offiziell eine Fußgängerzone; dort gilt das Verbot tagsüber auf der ganzen Länge."
+
+[[regel]]
+id = "duesseldorf-japan-tag"
+ort = "duesseldorf"
+art = "volksfest"
+titel = "Japan-Tag am Rhein"
+verbot = ["konsum"]
+wann = "Japan-Tag am Rhein, auf dem Gelände"
+rechtsgrundlage = "Regeln des Veranstalters"
+quelle = "https://www.visitduesseldorf.de/erleben/veranstaltungen/japan-tag-duesseldorf-nrw/faqs"
+stand = 2026-11-27
+sicherheit = "mittel"
+anker = "feste-und-veranstaltungen"
+text = "Beim Japan-Tag am Rhein ist Cannabis auf dem Gelände untersagt."
+
+[[regel]]
+id = "land-nordrhein-westfalen-volksfest-erlass"
+ort = "land:nordrhein-westfalen"
+art = "landesrecht"
+titel = "Volksfeste: Erlass zum Konsumverbot"
+verbot = ["konsum"]
+wann = "Volksfeste und ähnliche Großveranstaltungen"
+rechtsgrundlage = "Erlass des Gesundheitsministeriums Nordrhein-Westfalen, Mai 2024"
+quelle = "https://www.mags.nrw/system/files/media/document/file/erlass_konsumverbot_auf_volksfesten_presse.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Das Land geht davon aus, dass auf Volksfesten regelmäßig Minderjährige anwesend sind; Veranstalter müssen Verstöße verhindern, notfalls mit einem generellen Konsumverbot."
+
+[[regel]]
+id = "land-nordrhein-westfalen-bussgeld"
+ort = "land:nordrhein-westfalen"
+art = "bussgeld"
+titel = "Bußgeldkatalog Nordrhein-Westfalen"
+verbot = ["keine"]
+wann = "Verstöße gegen § 5 Abs. 2 KCanG"
+rechtsgrundlage = "Bußgeldkatalog des Landes Nordrhein-Westfalen"
+quelle = "https://www.mags.nrw/system/files/media/document/file/anlage_bussgeldkatalog.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Ein Verstoß gegen § 5 Abs. 2 kostet 50 bis 500 Euro, in Gegenwart von Minderjährigen 300 bis 1.000 Euro."
+
+[[regel]]
+id = "heidelberg-neckarvorlandsatzung"
+ort = "heidelberg"
+art = "park"
+titel = "Neckarvorland: Satzung"
+verbot = ["keine"]
+wann = "Neckarvorland, einschließlich Neckarwiese"
+rechtsgrundlage = "Neckarvorlandsatzung der Stadt Heidelberg"
+quelle = "https://www.heidelberg.de/site/Heidelberg2021/get/documents_E-1860574025/heidelberg/Objektdatenbank/30/PDF/30_pdf_ortsr_7-11_Neckarvorlandsatzung.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "neckarwiese-und-neckarufer"
+text = "Die Satzung regelt Musik und Gruppen in der Nacht; zu Alkohol oder Cannabis enthält sie nichts."
+
+[[regel]]
+id = "heidelberg-spielplatzsatzung"
+ort = "heidelberg"
+art = "spielplatz"
+titel = "Spielplatzsatzung: Rauchen und Alkohol"
+verbot = ["rauchen"]
+wann = "auf den städtischen Spielplätzen, auch Bolzplätze, Skateanlagen und Pumptracks"
+rechtsgrundlage = "Spielplatzsatzung der Stadt Heidelberg"
+quelle = "https://www.heidelberg.de/site/Heidelberg2021/get/documents_E-852777139/heidelberg/Objektdatenbank/30/PDF/30_pdf_ortsr_7-10_Benutzung_Kinderspielplaetze.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "was-sonst-noch-gilt"
+text = "Auf den städtischen Spielplätzen, zu denen auch Bolzplätze, Skateanlagen und Pumptracks zählen, verbietet die Satzung Rauchen und Alkohol."
+
+[[regel]]
+id = "heidelberg-fussgaengerbereich"
+ort = "heidelberg"
+art = "sondergebiet"
+titel = "Altstadt: Fußgängerbereichsatzung"
+verbot = ["konsum"]
+wann = "Altstadt, 62 Straßen und Plätze, 7 bis 20 Uhr"
+rechtsgrundlage = "Fußgängerbereichsatzung der Stadt Heidelberg"
+quelle = "https://www.heidelberg.de/site/Heidelberg2021/get/documents_E1681523944/heidelberg/Objektdatenbank/30/PDF/30_pdf_ortsr_A1_6-5.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "altstadt-und-bismarckplatz"
+text = "Die Satzung zählt 62 Straßen und Plätze auf, 29 davon als „reinen Fußgängerbereich“; ob auch die Bereiche mit Fußgängervorrang als Fußgängerzone nach § 5 KCanG gelten, sagt keine Quelle."
+
+[[regel]]
+id = "heidelberg-thingstaette-walpurgisnacht"
+ort = "heidelberg"
+art = "sondergebiet"
+titel = "Thingstätte: Sperrung zur Walpurgisnacht"
+verbot = ["aufenthalt"]
+wann = "Thingstätte, in der Walpurgisnacht von 16 Uhr bis 6 Uhr des Folgetags"
+rechtsgrundlage = "Sperrung durch die Stadt Heidelberg"
+quelle = "https://www.heidelberg.de/HD/Besuchen/stadt+untersagt+feier+zur+walpurgisnacht.html"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "schloss-philosophenweg-und-thingstatte"
+text = "Die Thingstätte sperrt die Stadt seit 2018 in jeder Walpurgisnacht, vom 30. April um 16 Uhr bis zum 1. Mai um 6 Uhr."
+
+[[regel]]
+id = "heidelberg-universitaet"
+ort = "heidelberg"
+art = "hochschule"
+titel = "Universität Heidelberg: Hausordnung"
+verbot = ["rauchen"]
+wann = "in den Universitätsgebäuden"
+rechtsgrundlage = "Hausordnung der Universität, Mitteilungsblatt des Rektors 14/2017"
+quelle = "https://www.uni-heidelberg.de/md/zuv/recht/mitteilungsblatt/mtb_14-17.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen"
+text = "Die Hausordnung verbietet das Rauchen in Universitätsgebäuden; zu Cannabis oder zu den Freiflächen des Campus sagt sie nichts."
+
+[[regel]]
+id = "heidelberg-polizeiverordnung"
+ort = "heidelberg"
+art = "sondergebiet"
+titel = "Polizeiverordnung: Konsum von Betäubungsmitteln"
+verbot = ["konsum"]
+wann = "auf Straßen und in Anlagen der Stadt"
+rechtsgrundlage = "Allgemeine Polizeiverordnung der Stadt Heidelberg, § 4"
+quelle = "https://heidelberg.de/site/Heidelberg2021/get/documents_E-1587363070/heidelberg/Objektdatenbank/30/PDF/30_pdf_ortsr_3-1-1_Allgemeine_Polizeiverordnung.pdf"
+stand = 2026-11-27
+sicherheit = "niedrig"
+anker = "was-sonst-noch-gilt"
+text = "Die Polizeiverordnung verbietet seit 2021 den „öffentlichen Konsum von Betäubungsmitteln“; ob die Stadt sie auf Cannabis anwendet, ist unklar."
+
+[[regel]]
+id = "berlin-gruenanlagengesetz"
+ort = "berlin"
+art = "park"
+titel = "Grünanlagengesetz: Parkregeln"
+verbot = ["keine"]
+wann = "öffentliche Grün- und Erholungsanlagen"
+rechtsgrundlage = "Grünanlagengesetz Berlin, Parkregeln des Senats"
+quelle = "https://www.berlin.de/sen/uvk/natur-und-gruen/stadtgruen/oeffentliche-gruen-und-erholungsanlagen/gruenanlagengesetz/parkregeln/"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "gorli-mauerpark-und-die-parks-der-innenstadt"
+text = "Das Gesetz verbietet in Parks weder Rauchen noch Alkohol; es regelt Nachtruhe, Hunde und Grillen."
+
+[[regel]]
+id = "berlin-kriminalitaetsbelastete-orte"
+ort = "berlin"
+art = "sondergebiet"
+titel = "Kriminalitätsbelastete Orte"
+verbot = ["keine"]
+wann = "Görlitzer Park und Wrangelkiez, Alexanderplatz, Hermannplatz, Hermannstraße, Kottbusser Tor, Rigaer Straße, Warschauer Brücke"
+rechtsgrundlage = "Verordnung vom Juni 2026"
+quelle = "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2026/ausgabe-nr-21-vom-3062026-s-465-484.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "gorli-mauerpark-und-die-parks-der-innenstadt"
+text = "Die Polizei darf an sieben Orten ohne Anlass kontrollieren; ein Konsumverbot ist das nicht."
+
+[[regel]]
+id = "berlin-tempelhofer-feld"
+ort = "berlin"
+art = "park"
+titel = "Tempelhofer Feld: Benutzungsordnung"
+verbot = ["keine"]
+wann = "Tempelhofer Feld, nachts geschlossen"
+rechtsgrundlage = "Benutzungsordnung Tempelhofer Feld"
+quelle = "https://tempelhofer-feld.berlin.de/documents/423/Anlage_5_Benutzungsordnung_ThF.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "tempelhofer-feld-und-tiergarten"
+text = "Die Benutzungsordnung regelt Grillen und Hunde; zum Rauchen sagt sie nichts."
+
+[[regel]]
+id = "berlin-htw"
+ort = "berlin"
+art = "hochschule"
+titel = "HTW Berlin: Hausordnung"
+verbot = ["rauchen"]
+wann = "in den Gebäuden der HTW"
+rechtsgrundlage = "Hausordnung der HTW Berlin"
+quelle = "https://infopunkt.htw-berlin.de/fileadmin/HTW/Zentral/Rechtsstelle/Amtliche_Mitteilungsblaetter/2021/17_21.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen"
+text = "Die Hausordnung der HTW verbietet das Rauchen in Gebäuden; eine Hausordnung mit einer Regel zu Cannabis fand sich bei keiner Berliner Hochschule."
+
+[[regel]]
+id = "berlin-olympiastadion"
+ort = "berlin"
+art = "stadion"
+titel = "Olympiastadion: Hausordnung"
+verbot = ["konsum"]
+wann = "im Olympiastadion"
+rechtsgrundlage = "Hausordnung Olympiastadion"
+quelle = "https://olympiastadion.berlin/wp-content/uploads/2025/09/250516-din-a4-hausordnung-de.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "feste-und-veranstaltungen"
+text = "Die Hausordnung verbietet den Konsum von Cannabis ausdrücklich."
+
+[[regel]]
+id = "berlin-bussgeldkatalog"
+ort = "berlin"
+art = "bussgeld"
+titel = "Bußgeldkatalog Berlin"
+verbot = ["keine"]
+wann = "Verstöße gegen § 5 KCanG"
+rechtsgrundlage = "Bußgeldkatalog, Amtsblatt für Berlin, November 2024"
+quelle = "https://www.berlin.de/lb/drogen-sucht/gesetze/konsumcannabis-gesetz/abl_2024_49_3535_3590_online.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "was-sonst-noch-gilt"
+text = "Konsum in einer Verbotszone, auch in der Fußgängerzone, kostet 250 bis 500 Euro, Konsum in Gegenwart von Kindern und Jugendlichen 300 bis 1.000 Euro."
+
+[[regel]]
+id = "berlin-zustaendigkeit"
+ort = "berlin"
+art = "zustaendigkeit"
+titel = "Zuständigkeit: Bezirksämter"
+verbot = ["keine"]
+wann = "Verfolgung von Verstößen gegen § 5 KCanG"
+rechtsgrundlage = "Bußgeldkatalog, Amtsblatt für Berlin, November 2024"
+quelle = "https://www.berlin.de/lb/drogen-sucht/gesetze/konsumcannabis-gesetz/abl_2024_49_3535_3590_online.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "was-sonst-noch-gilt"
+text = "Zuständig sind die Bezirksämter."
+
+[[regel]]
+id = "berlin-spielplaetze-rauchen"
+ort = "berlin"
+art = "spielplatz"
+titel = "Spielplätze: Rauchen nach Bezirksregeln"
+verbot = ["rauchen"]
+wann = "Spielplätze in den meisten Bezirken (Stand 2018)"
+rechtsgrundlage = "Spielplatzregeln der Bezirke, Antwort des Senats 2018"
+quelle = "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-16359.pdf"
+stand = 2026-11-27
+sicherheit = "mittel"
+anker = "was-sonst-noch-gilt"
+text = "Auf Spielplätzen ist Rauchen in den meisten Bezirken nach deren Spielplatzregeln verboten (Stand 2018); der Senat hält Rauchen und Alkohol dort auch ohne eigene Regel für unzulässig."
+
+[[regel]]
+id = "hamburg-alkoholverbot-hauptbahnhof"
+ort = "hamburg"
+art = "sondergebiet"
+titel = "Hauptbahnhof und St. Georg: Alkoholverbot"
+verbot = ["keine"]
+wann = "rund um den Hauptbahnhof und in weiten Teilen von St. Georg, seit August 2026"
+rechtsgrundlage = "Verbotszone des Bezirksamts Hamburg-Mitte"
+quelle = "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/aktuelles/pressemitteilungen/alkoholkonsumverbotszone-am-hauptbahnhof-deutlich-ausgeweitet-1205116"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt-und-st-pauli"
+text = "Das Alkoholverbot gilt seit August 2026; zu Cannabis sagt es nichts."
+
+[[regel]]
+id = "hamburg-universitaet"
+ort = "hamburg"
+art = "hochschule"
+titel = "Universität Hamburg: Hausordnung"
+verbot = ["keine"]
+wann = "auf dem ganzen Gelände"
+rechtsgrundlage = "Hausordnung der Universität Hamburg"
+quelle = "https://www.fid.uni-hamburg.de/hausordnung-universitaet.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen-und-stadien"
+text = "Die Hausordnung verbietet auf dem ganzen Gelände den Konsum von Stoffen, die unter das Betäubungsmittelgesetz fallen; Cannabis gehört seit April 2024 nicht mehr dazu."
+
+[[regel]]
+id = "hamburg-volksparkstadion"
+ort = "hamburg"
+art = "stadion"
+titel = "Volksparkstadion: Stadionordnung"
+verbot = ["konsum"]
+wann = "im Stadion, auch auf Zugängen und Parkplätzen"
+rechtsgrundlage = "Stadionordnung des HSV, Stand April 2025"
+quelle = "https://a.storyblok.com/f/291215624286909/x/70bf3ed806/stadionordnung_04_2025.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen-und-stadien"
+text = "Die Stadionordnung verbietet den Konsum von Cannabis, auch auf Zugängen und Parkplätzen."
+
+[[regel]]
+id = "hamburg-bussgeld"
+ort = "hamburg"
+art = "bussgeld"
+titel = "Bußgelder Hamburg"
+verbot = ["keine"]
+wann = "Verstöße gegen § 5 KCanG"
+rechtsgrundlage = "Bußgeldkatalog der Behörde für Inneres und Sport"
+quelle = "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/presseservice/pressemeldungen/innenbehoerde-veroeffentlicht-bussgeldkatalog-zum-konsumcannabisgesetz-932950"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "was-sonst-noch-gilt"
+text = "Konsum in Sichtweite einer Einrichtung oder in der Fußgängerzone kostet 500 Euro, in Gegenwart von Kindern und Jugendlichen 1.000 Euro."
+
+[[regel]]
+id = "hamburg-zustaendigkeit"
+ort = "hamburg"
+art = "zustaendigkeit"
+titel = "Zuständigkeit: Innenbehörde"
+verbot = ["keine"]
+wann = "Verfolgung von Verstößen gegen § 5 KCanG"
+rechtsgrundlage = "Behörde für Inneres und Sport"
+quelle = "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/presseservice/pressemeldungen/innenbehoerde-veroeffentlicht-bussgeldkatalog-zum-konsumcannabisgesetz-932950"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "was-sonst-noch-gilt"
+text = "Zuständig ist die Innenbehörde."
+
+[[regel]]
+id = "hamburg-spielplaetze-rauchen"
+ort = "hamburg"
+art = "spielplatz"
+titel = "Spielplätze in Grünanlagen: Rauchverbot"
+verbot = ["rauchen"]
+wann = "Spielplätze in öffentlichen Grünanlagen, seit 2019"
+rechtsgrundlage = "Hamburger Regelung, berichtet vom Ärzteblatt, Oktober 2019"
+quelle = "https://www.aerzteblatt.de/themen/kinderschutz/zigaretten-und-alkohol-werden-auf-hamburgs-spielplaetzen-verboten-6a0f9c0d-02e7-47a0-ae7b-6e2944e8b37d"
+stand = 2026-11-27
+sicherheit = "mittel"
+anker = "was-sonst-noch-gilt"
+text = "Auf Spielplätzen in öffentlichen Grünanlagen ist das Rauchen seit 2019 verboten."
+
+[[regel]]
+id = "muenchen-alter-botanischer-garten"
+ort = "muenchen"
+art = "sondergebiet"
+titel = "Alter Botanischer Garten und Karl-Stützel-Platz: Verbotszone"
+verbot = ["konsum", "mitfuehren"]
+wann = "rund um die Uhr, Verordnung gilt bis 14. Januar 2027"
+rechtsgrundlage = "Verordnung der Stadt München"
+quelle = "https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/331/version1/0.html"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "alter-botanischer-garten"
+text = "Konsum und Mitführen von Cannabis und Alkohol sind rund um die Uhr verboten; eine Verlängerung hat der Stadtrat im Oktober 2026 auf den Weg gebracht."
+
+[[regel]]
+id = "muenchen-englischer-garten-urteil"
+ort = "muenchen"
+art = "park"
+titel = "Englischer Garten: Verbot unwirksam"
+verbot = ["keine"]
+wann = "Englischer Garten, Hofgarten und Finanzgarten"
+rechtsgrundlage = "Urteil des Bayerischen Verwaltungsgerichtshofs, November 2025"
+quelle = "https://verwaltungsgerichtsbarkeit.bayern.de/mam/gerichte/bayvgh/presse/pm_-_bayvgh_verbot_des_cannbiskonsums_im_gesamten_englischen_garten_ist_unwirksam.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "englischer-garten-und-parks"
+text = "Der Verwaltungsgerichtshof hat das Verbot der Schlösserverwaltung für Englischen Garten, Hofgarten und Finanzgarten für unwirksam erklärt; das Urteil ist rechtskräftig."
+
+[[regel]]
+id = "muenchen-altstadt-fussgaengerbereiche"
+ort = "muenchen"
+art = "sondergebiet"
+titel = "Altstadt: Fußgängerbereiche"
+verbot = ["konsum"]
+wann = "Altstadt, rund 55 Straßen und Plätze, 7 bis 20 Uhr"
+rechtsgrundlage = "Altstadt-Fußgängerbereiche-Satzung der Stadt München"
+quelle = "https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/336/version3/0.html"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "altstadt-und-platze"
+text = "Die Satzung zählt rund 55 Straßen und Plätze auf, darunter Neuhauser und Kaufingerstraße, Marienplatz und Sendlinger Straße; das Tal gehört nicht dazu."
+
+[[regel]]
+id = "muenchen-theresienwiese"
+ort = "muenchen"
+art = "volksfest"
+titel = "Theresienwiese: Oktoberfest und Frühlingsfest"
+verbot = ["konsum"]
+wann = "Theresienwiese während Oktoberfest und Frühlingsfest"
+rechtsgrundlage = "Bayerisches Gesundheitsschutzgesetz"
+quelle = "https://www.gesetze-bayern.de/Content/Document/BayGSG/true"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "oktoberfest-und-biergarten"
+text = "Auf der Theresienwiese gilt das Verbot des Gesundheitsschutzgesetzes für Volksfeste während Oktoberfest und Frühlingsfest."
+
+[[regel]]
+id = "muenchen-lmu"
+ort = "muenchen"
+art = "hochschule"
+titel = "LMU: Hausordnung"
+verbot = ["rauchen"]
+wann = "in den Gebäuden der LMU"
+rechtsgrundlage = "Hausordnung der LMU"
+quelle = "https://cms-cdn.lmu.de/media/03-jura/05-studium/05-studentisches-leben/hausordnung-lmu.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen"
+text = "Die Hausordnung der LMU verbietet das Rauchen in Gebäuden; zu Cannabis sagt sie nichts."
+
+[[regel]]
+id = "land-bayern-gesundheitsschutzgesetz"
+ort = "land:bayern"
+art = "landesrecht"
+titel = "Gesundheitsschutzgesetz: Rauchen von Cannabis"
+verbot = ["rauchen"]
+wann = "Biergärten, Terrassen von Gaststätten, Volksfeste, Spielplätze, Schulen und Kitas"
+rechtsgrundlage = "Bayerisches Gesundheitsschutzgesetz"
+quelle = "https://www.gesetze-bayern.de/Content/Document/BayGSG/true"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Das Gesetz verbietet, Cannabis zu rauchen, zu erhitzen oder zu verdampfen; das kostet bis zu 1.500 Euro, im Wiederholungsfall bis zu 5.000 Euro."
+
+[[regel]]
+id = "land-bayern-bussgeld"
+ort = "land:bayern"
+art = "bussgeld"
+titel = "Bußgeldkatalog Bayern"
+verbot = ["keine"]
+wann = "Verstöße gegen § 5 KCanG"
+rechtsgrundlage = "Bußgeldkatalog Bayern"
+quelle = "https://www.gesetze-bayern.de/Content/Document/BayVV_2125_G_14409/true"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Konsum in einer Verbotszone, auch in der Fußgängerzone, kostet 500 Euro, in Gegenwart von Kindern und Jugendlichen 1.000 Euro; beim zweiten Mal innerhalb von drei Jahren das Doppelte."
+
+[[regel]]
+id = "koeln-stadtordnung-spielplaetze"
+ort = "koeln"
+art = "spielplatz"
+titel = "Kölner Stadtordnung: Spiel- und Bolzplätze"
+verbot = ["konsum"]
+wann = "auf Spiel- und Bolzplätzen, die von 7 bis 22 Uhr offen sind, seit Ende 2024"
+rechtsgrundlage = "Kölner Stadtordnung, § 25"
+quelle = "https://www.stadt-koeln.de/mediaasset/content/satzungen/koelner-stadtordnung_20250909.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Stadtordnung verbietet Cannabis auf den Plätzen selbst, ganz gleich, ob Kinder da sind; das kostet bis zu 1.000 Euro."
+
+[[regel]]
+id = "koeln-teileinziehung-altstadt"
+ort = "koeln"
+art = "sondergebiet"
+titel = "Altstadt und Eigelstein: Fuß- und Radverkehr"
+verbot = ["konsum"]
+wann = "Straßen um den Alter Markt und große Teile des Eigelsteins, 7 bis 20 Uhr"
+rechtsgrundlage = "Teileinziehungen der Stadt Köln, 2025"
+quelle = "https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2025/2025.04.09_0070-01_teileinziehung_bereich_altstadt.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt-und-platze"
+text = "Die Stadt hat 2025 die Straßen um den Alter Markt und große Teile des Eigelsteins auf Fuß- und Radverkehr beschränkt; dort gilt von 7 bis 20 Uhr das Konsumverbot."
+
+[[regel]]
+id = "koeln-bruesseler-platz"
+ort = "koeln"
+art = "sondergebiet"
+titel = "Brüsseler Platz: Alkoholverbot"
+verbot = ["keine"]
+wann = "Brüsseler Platz, 21 bis 6 Uhr"
+rechtsgrundlage = "Verbot der Stadt Köln"
+quelle = "https://www.stadt-koeln.de/artikel/73758/index.html"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt-und-platze"
+text = "Es gilt ein Alkoholverbot von 21 bis 6 Uhr; zu Cannabis sagt es nichts."
+
+[[regel]]
+id = "koeln-uni"
+ort = "koeln"
+art = "hochschule"
+titel = "Hausordnung der Universität zu Köln"
+verbot = ["rauchen"]
+wann = "in den Gebäuden"
+rechtsgrundlage = "Hausordnung der Universität zu Köln"
+quelle = "https://itcc.uni-koeln.de/sites/rrzk/Support_Information/Computer-Arbeitsraeume/Hausordnung_der_Universitaet_zu_Koeln.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen"
+text = "Die Hausordnungen von Universität und TH Köln verbieten das Rauchen in Gebäuden; zu Cannabis sagen sie nichts."
+
+[[regel]]
+id = "koeln-karneval-allgemeinverfuegung"
+ort = "koeln"
+art = "volksfest"
+titel = "Karneval und 11. November: Allgemeinverfügungen"
+verbot = ["keine"]
+wann = "Karneval und 11. November"
+rechtsgrundlage = "Allgemeinverfügungen der Stadt Köln, November 2026"
+quelle = "https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/28755/index.html"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "karneval-und-andere-feste"
+text = "Die Allgemeinverfügungen regeln Glas, Drohnen und Zugänge, Cannabis nicht."
+
+[[regel]]
+id = "koeln-rheinenergiestadion"
+ort = "koeln"
+art = "stadion"
+titel = "RheinEnergieStadion: Stadionordnung"
+verbot = ["mitfuehren", "konsum"]
+wann = "im Stadion, bei Spielen des 1. FC Köln auf den Tribünen"
+rechtsgrundlage = "Stadionordnung, Stand November 2025"
+quelle = "https://www.rheinenergiestadion.de/wp-content/uploads/2025/11/Stadionordnung_-Stand-19.-November-2025.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "karneval-und-andere-feste"
+text = "Die Stadionordnung verbietet, Cannabis mitzubringen, und bei Spielen des 1. FC Köln das Kiffen auf den Tribünen."
+
+[[regel]]
+id = "frankfurt-goethe-universitaet"
+ort = "frankfurt-am-main"
+art = "hochschule"
+titel = "Goethe-Universität: Hausordnung"
+verbot = ["konsum"]
+wann = "auf allen Grundstücken der Universität, auch Campus Westend; Ausnahme mit ärztlichem Attest"
+rechtsgrundlage = "Hausordnung der Goethe-Universität, § 5"
+quelle = "https://www.uni-frankfurt.de/153566747/Hausordnung_der_Johann_Wolfgang_Goethe_Universit%C3%A4t_Frankfurt_am_Main_vom_19_05_2024__Genehmigt_durch_Beschluss_des_Pr%C3%A4sidiums_vom_19_05_2024.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen"
+text = "Die Hausordnung verbietet den Konsum von Cannabis auf allen Grundstücken der Universität, außer mit ärztlichem Attest."
+
+[[regel]]
+id = "frankfurt-uas"
+ort = "frankfurt-am-main"
+art = "hochschule"
+titel = "Frankfurt University of Applied Sciences: Campus"
+verbot = ["konsum"]
+wann = "auf dem ganzen Campus"
+rechtsgrundlage = "Regelung der Hochschule"
+quelle = "https://www.frankfurt-university.de/aktuelles/cannabis-und-alkohol-auf-dem-campus/"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen"
+text = "Die Frankfurt University of Applied Sciences verbietet Cannabis auf ihrem ganzen Campus."
+
+[[regel]]
+id = "frankfurt-dippemess"
+ort = "frankfurt-am-main"
+art = "volksfest"
+titel = "Dippemess"
+verbot = ["konsum"]
+wann = "Gelände der Dippemess"
+rechtsgrundlage = "Regeln des Veranstalters"
+quelle = "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/dippemess"
+stand = 2026-11-27
+sicherheit = "mittel"
+anker = "feste-und-veranstaltungen"
+text = "Auf dem Gelände sind Cannabis und Cannabisprodukte nach den Regeln des Veranstalters nicht erlaubt."
+
+[[regel]]
+id = "frankfurt-weihnachtsmarkt"
+ort = "frankfurt-am-main"
+art = "weihnachtsmarkt"
+titel = "Weihnachtsmarkt: kein eigenes Verbot"
+verbot = ["keine"]
+wann = "Weihnachtsmarkt, Fußgängerzone"
+rechtsgrundlage = "Angabe des Magistrats, Dezember 2025"
+quelle = "https://www.stvv.frankfurt.de/download/ST_2103_2025.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "feste-und-veranstaltungen"
+text = "Der Veranstalter hatte die Liste der Dippemess 2025 versehentlich übernommen und korrigiert; dort gelten nur das Verbot in Gegenwart von Minderjährigen und das in der Fußgängerzone."
+
+[[regel]]
+id = "land-hessen-nichtraucherschutz"
+ort = "land:hessen"
+art = "landesrecht"
+titel = "Nichtraucherschutzgesetz: Spielplätze"
+verbot = ["rauchen"]
+wann = "auf Spielplätzen"
+rechtsgrundlage = "Hessisches Nichtraucherschutzgesetz, § 1"
+quelle = "https://www.rv.hessenrecht.hessen.de/bshe/document/jlr-NNLHE0000521F"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Auf den Spielplätzen verbietet das Gesetz das Rauchen."
+
+[[regel]]
+id = "land-hessen-bussgeld"
+ort = "land:hessen"
+art = "bussgeld"
+titel = "Bußgeldkatalog Hessen"
+verbot = ["keine"]
+wann = "Verstöße gegen § 5 KCanG"
+rechtsgrundlage = "Bußgeldkatalog Hessen"
+quelle = "https://www.rv.hessenrecht.hessen.de/bshe/document/VVHE-VVHE000020483"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Konsum in einer Verbotszone, auch in der Fußgängerzone, kostet 500 Euro, in Gegenwart von Kindern und Jugendlichen 1.000 Euro; beim zweiten Mal innerhalb von drei Jahren das Doppelte."
+
+[[regel]]
+id = "land-hessen-zustaendigkeit"
+ort = "land:hessen"
+art = "zustaendigkeit"
+titel = "Zuständigkeit: örtliche Ordnungsbehörde"
+verbot = ["keine"]
+wann = "Verfolgung von Verstößen gegen § 5 KCanG"
+rechtsgrundlage = "Zuständigkeitsverordnung Hessen"
+quelle = "https://www.rv.hessenrecht.hessen.de/bshe/document/jlr-NNLHE00005148"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Zuständig ist in Frankfurt die Stadt als örtliche Ordnungsbehörde."
+
+[[regel]]
+id = "stuttgart-schlossgarten"
+ort = "stuttgart"
+art = "park"
+titel = "Schlossgarten: Auskunft des Landes"
+verbot = ["keine"]
+wann = "Mittlerer und Unterer Schlossgarten, Eigentum des Landes"
+rechtsgrundlage = "Auskunft des Finanzministeriums, 2024, laut Stuttgarter Zeitung"
+quelle = "https://www.stuttgarter-zeitung.de/lokales/stuttgart/interaktive-karte-hier-ist-kiffen-in-stuttgart-erlaubt-78982027.html"
+stand = 2026-11-27
+sicherheit = "mittel"
+anker = "schlossgarten-und-parks"
+text = "Nach Auskunft des Finanzministeriums von 2024 ist Kiffen dort erlaubt, mit wenigen nicht genannten Ausnahmen; eine veröffentlichte Parkordnung fand sich nicht."
+
+[[regel]]
+id = "stuttgart-uni"
+ort = "stuttgart"
+art = "hochschule"
+titel = "Universität Stuttgart: Hausordnung"
+verbot = ["rauchen"]
+wann = "in den Gebäuden"
+rechtsgrundlage = "Hausordnung der Universität Stuttgart"
+quelle = "https://www.uni-stuttgart.de/universitaet/aktuelles/bekanntmachungen/dokumente/bekanntm_51_2016.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen"
+text = "Die Hausordnung der Universität verbietet das Rauchen in Gebäuden."
+
+[[regel]]
+id = "stuttgart-studierendenwerk"
+ort = "stuttgart"
+art = "hochschule"
+titel = "Studierendenwerk: Wohnheime"
+verbot = ["konsum"]
+wann = "Gemeinschaftsräume und Grünanlagen der Wohnheime"
+rechtsgrundlage = "Hausordnung des Studierendenwerks Stuttgart"
+quelle = "https://studierendenwerk-stuttgart.de/fileadmin/Mediendatenbank_Studierendenwerk/02_Wohnen_WOW/026_PDF/2024-12_Hausordnung_DE.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen"
+text = "In den Wohnheimen sind Anbau und Konsum von Cannabis in Gemeinschaftsräumen und Grünanlagen verboten."
+
+[[regel]]
+id = "stuttgart-wasen"
+ort = "stuttgart"
+art = "volksfest"
+titel = "Cannstatter Wasen: Benutzungsordnung"
+verbot = ["konsum"]
+wann = "Volksfest und Frühlingsfest, auf dem ganzen Gelände"
+rechtsgrundlage = "Benutzungsordnung des Veranstalters"
+quelle = "https://www.cannstatter-volksfest.de/service/benutzungsordnung"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "wasen-und-andere-feste"
+text = "Kiffen ist beim Volksfest und beim Frühlingsfest auf dem ganzen Gelände verboten; wer dagegen verstößt, muss das Gelände verlassen."
+
+[[regel]]
+id = "stuttgart-mhparena"
+ort = "stuttgart"
+art = "stadion"
+titel = "MHPArena: Stadionordnung"
+verbot = ["mitfuehren", "konsum"]
+wann = "im Stadion, auch auf Vorflächen und Parkplätzen"
+rechtsgrundlage = "Stadionordnung der MHPArena"
+quelle = "https://www.mhparena-stuttgart.de/arena/sicherheit-stadionordnung/"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "wasen-und-andere-feste"
+text = "Die Stadionordnung verbietet, Cannabis mitzubringen und zu konsumieren, auch auf den Vorflächen und Parkplätzen."
+
+[[regel]]
+id = "stuttgart-polizeiverordnung-spielplatz"
+ort = "stuttgart"
+art = "spielplatz"
+titel = "Polizeiverordnung: Spielplätze"
+verbot = ["aufenthalt"]
+wann = "auf Spielplätzen"
+rechtsgrundlage = "Polizeiverordnung der Stadt Stuttgart, § 3"
+quelle = "https://www.stuttgart.de/medien/ibs/1-1.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "was-sonst-noch-gilt"
+text = "Die Polizeiverordnung verbietet auf Spielplätzen den Aufenthalt unter dem Einfluss berauschender Mittel, mit Geldbuße bis 5.000 Euro."
+
+[[regel]]
+id = "stuttgart-gruenflaechensatzung"
+ort = "stuttgart"
+art = "spielplatz"
+titel = "Grünflächensatzung: Rauchen"
+verbot = ["rauchen"]
+wann = "auf Spielplätzen"
+rechtsgrundlage = "Grünflächensatzung der Stadt Stuttgart, § 5"
+quelle = "https://www.stuttgart.de/medien/ibs/1-13.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "was-sonst-noch-gilt"
+text = "Die Grünflächensatzung verbietet auf Spielplätzen das Rauchen."
+
+[[regel]]
+id = "leipzig-waffenverbotszone-eisenbahnstrasse"
+ort = "leipzig"
+art = "sondergebiet"
+titel = "Eisenbahnstraße: Waffenverbotszone aufgehoben"
+verbot = ["keine"]
+wann = "Eisenbahnstraße"
+rechtsgrundlage = "Sächsische Waffenverbotszonenaufhebungsverordnung Leipzig"
+quelle = "https://revosax.sachsen.de/vorschrift/21310-Saechsische-Waffenverbotszonenaufhebungsverordnung-Leipzig"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "parks"
+text = "Die Waffenverbotszone an der Eisenbahnstraße ist seit August 2025 aufgehoben; Cannabis regelte sie ohnehin nicht."
+
+[[regel]]
+id = "land-sachsen-bussgeld"
+ort = "land:sachsen"
+art = "bussgeld"
+titel = "Sachsen: Bußgeld für Konsum nach § 5 Abs. 2"
+verbot = ["keine"]
+wann = "in ganz Sachsen"
+rechtsgrundlage = "Bußgeldkatalog Konsumcannabis Sachsen"
+quelle = "https://www.revosax.sachsen.de/vorschrift/20903-Bussgeldkatalog-Konsumcannabis"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Ein Verstoß gegen § 5 Abs. 2 KCanG kostet in Sachsen 100 bis 500 Euro, in Gegenwart von Minderjährigen 300 bis 1.000 Euro."
+
+[[regel]]
+id = "dortmund-ordnungsbehoerdliche-verordnung-spielplaetze"
+ort = "dortmund"
+art = "spielplatz"
+titel = "Spiel- und Bolzplätze: Rauschmittel verboten"
+verbot = ["konsum"]
+wann = "auf Spiel- und Bolzplätzen, Skateflächen, Friedhöfen und Schulhöfen, seit August 2026"
+rechtsgrundlage = "Ordnungsbehördliche Verordnung der Stadt Dortmund"
+quelle = "https://www.dortmund.de/dortmund/projekte/rathaus/publikationen/downloads/dobeka-29-2026_web.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Verordnung verbietet dort seit August 2026 Alkohol und „andere Rauschmittel“."
+
+[[regel]]
+id = "dortmund-westfalenpark-besuchsordnung"
+ort = "dortmund"
+art = "park"
+titel = "Westfalenpark: Besuchsordnung"
+verbot = ["konsum", "mitfuehren"]
+wann = "im Umkreis von 100 Metern um Spielplätze, Kindereinrichtungen und Sportanlagen im Park"
+rechtsgrundlage = "Besuchsordnung Westfalenpark"
+quelle = "https://www.dortmund.de/dortmund/projekte/dortmund-erleben/westfalenpark/downloads/besuchsordnung-westfalenpark-stand-oktober-2024.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "parks"
+text = "Die Besuchsordnung verbietet, im Umkreis von 100 Metern um Spielplätze, Kindereinrichtungen und Sportanlagen Cannabis mitzuführen oder zu konsumieren."
+
+[[regel]]
+id = "dortmund-westfalenpark-veranstaltungen"
+ort = "dortmund"
+art = "volksfest"
+titel = "Westfalenpark: Cannabis bei Veranstaltungen untersagt"
+verbot = ["konsum", "mitfuehren"]
+wann = "bei Veranstaltungen im Westfalenpark, etwa beim Juicy Beats"
+rechtsgrundlage = "Besuchsordnung Westfalenpark"
+quelle = "https://www.dortmund.de/dortmund/projekte/dortmund-erleben/westfalenpark/downloads/besuchsordnung-westfalenpark-stand-oktober-2024.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "parks"
+text = "Bei Veranstaltungen im Park, etwa beim Juicy Beats, ist Cannabis ganz untersagt."
+
+[[regel]]
+id = "essen-ordnungsbehoerdliche-verordnung-spielplaetze"
+ort = "essen"
+art = "spielplatz"
+titel = "Spielplätze: nur Alkohol verboten"
+verbot = ["keine"]
+wann = "auf Spielplätzen"
+rechtsgrundlage = "Ordnungsbehördliche Verordnung der Stadt Essen"
+quelle = "https://media.essen.de/media/wwwessende/aemter/15/SR101neu.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Essen hat keine eigene Regel zu Cannabis auf Spielplätzen; die Verordnung verbietet dort nur Alkohol."
+
+[[regel]]
+id = "essen-grugapark-parkordnung"
+ort = "essen"
+art = "park"
+titel = "Grugapark: Parkordnung"
+verbot = ["keine"]
+wann = "im Grugapark"
+rechtsgrundlage = "Parkordnung Grugapark"
+quelle = "https://media.essen.de/media/wwwgrugaparkde/dokumente_26/besucherordnung_grugapark.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "grugapark-und-zollverein"
+text = "Die Parkordnung verbietet Alkohol außerhalb der Gastronomie, zu Rauchen oder Cannabis sagt sie nichts."
+
+[[regel]]
+id = "bremen-nichtraucherschutz-spielplaetze"
+ort = "bremen"
+art = "spielplatz"
+titel = "Spielplätze: Rauchverbot"
+verbot = ["rauchen"]
+wann = "auf Spielplätzen"
+rechtsgrundlage = "Bremisches Nichtraucherschutzgesetz"
+quelle = "https://www.gesetzblatt.bremen.de/fastmedia/218/2026_09_08_GBl_Nr_0091_signed.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Das Gesetz verbietet auf Spielplätzen seit 2013 das Rauchen; nach Auffassung der Polizei gilt das auch für Cannabis."
+
+[[regel]]
+id = "bremen-nichtraucherschutz-haltestellen"
+ort = "bremen"
+art = "landesrecht"
+titel = "Cannabis im Nichtraucherschutzgesetz ab 2027"
+verbot = ["rauchen"]
+wann = "ab dem 1. Januar 2027, auch unter den Dächern von Haltestellen"
+rechtsgrundlage = "Bremisches Nichtraucherschutzgesetz, Änderung von 2026"
+quelle = "https://www.gesetzblatt.bremen.de/fastmedia/218/2026_09_08_GBl_Nr_0091_signed.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Ab dem 1. Januar 2027 nennt das Gesetz Cannabis ausdrücklich und verbietet das Rauchen auch unter den Dächern von Haltestellen."
+
+[[regel]]
+id = "bremen-buergerpark-parkordnung"
+ort = "bremen"
+art = "park"
+titel = "Bürgerpark: Cannabis ganz verboten"
+verbot = ["konsum", "aufenthalt"]
+wann = "im Bürgerpark und im Stadtwald; Aufenthalt ab 22.30 Uhr untersagt"
+rechtsgrundlage = "Parkordnung des Bürgerparkvereins"
+quelle = "https://www.buergerpark-bremen.de/bilder/Parkordnung.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "burgerpark-und-andere-parks"
+text = "Die Parkordnung untersagt den Konsum von Cannabis im Bürgerpark und im Stadtwald, ebenso Alkohol außerhalb der Gastronomie; ab 22.30 Uhr darf sich niemand mehr im Park aufhalten. Wer dagegen verstößt, kann aus dem Park verwiesen werden, ein Bußgeld sieht sie nicht vor."
+
+[[regel]]
+id = "bremen-universitaet"
+ort = "bremen"
+art = "hochschule"
+titel = "Universität Bremen: Hausordnung"
+verbot = ["konsum"]
+wann = "in allen Gebäuden und auf dem ganzen Gelände"
+rechtsgrundlage = "Hausordnung der Universität Bremen"
+quelle = "https://www.fb5.uni-bremen.de/service/formulare/downloads/UHB_Hausordnung_2024_2_.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen"
+text = "Die Hausordnung verbietet Cannabis in allen Gebäuden und auf dem ganzen Gelände."
+
+[[regel]]
+id = "bremen-constructor-university"
+ort = "bremen"
+art = "hochschule"
+titel = "Constructor University: Substance-Use-Policy"
+verbot = ["konsum", "mitfuehren"]
+wann = "auf dem Campus"
+rechtsgrundlage = "Policy on Substance Use der Constructor University"
+quelle = "https://constructor.university/sites/default/files/2026-02/Policy%20on%20Substance%20Use%202024.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen"
+text = "Die Constructor University verbietet Besitz und Konsum auf ihrem Campus."
+
+[[regel]]
+id = "bremen-zustaendigkeit"
+ort = "bremen"
+art = "zustaendigkeit"
+titel = "Bremen: Ordnungsamt zuständig"
+verbot = ["keine"]
+wann = "für Verstöße gegen das Cannabisgesetz"
+rechtsgrundlage = "Zuständigkeitsverordnung Bremen"
+quelle = "https://www.gesetzblatt.bremen.de/fastmedia/218/2024_05_27_GBl_Nr_0038_signed.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "was-sonst-noch-gilt"
+text = "Einen Bußgeldkatalog haben wir für Bremen nicht gefunden; das Gesetz erlaubt bis zu 30.000 Euro. Zuständig ist das Ordnungsamt."
+
+[[regel]]
+id = "dresden-gruenanlagensatzung"
+ort = "dresden"
+art = "spielplatz"
+titel = "Spiel- und Skateranlagen: berauschende Mittel verboten"
+verbot = ["konsum", "mitfuehren"]
+wann = "auf Spiel- und Bolzplätzen und Skater- und BMX-Anlagen; Spielplätze nur von 8 bis 22 Uhr offen"
+rechtsgrundlage = "Grünanlagensatzung der Stadt Dresden"
+quelle = "https://www.dresden.de/media/pdf/satzungen/satzung_sondernutzung_gruenanlagen.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Satzung verbietet, Alkohol „oder sonstige berauschende Mittel“ mitzubringen und zu konsumieren, bis zu 1.000 Euro."
+
+[[regel]]
+id = "dresden-hfbk"
+ort = "dresden"
+art = "hochschule"
+titel = "Hochschule für Bildende Künste: Hausordnung"
+verbot = ["konsum"]
+wann = "auf allen Liegenschaften"
+rechtsgrundlage = "Hausordnung der HfBK Dresden"
+quelle = "https://www.hfbk-dresden.de/fileadmin/user_upload/Downloads/Hochschule/Organisation/Ordnungen/Hausordnung_03.02.26.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen"
+text = "Die Hausordnung verbietet Betäubungsmittel einschließlich Cannabis auf allen Liegenschaften."
+
+[[regel]]
+id = "nuernberg-verbotszone-hauptbahnhof"
+ort = "nuernberg"
+art = "sondergebiet"
+titel = "Hauptbahnhof: Cannabis-Verbotszone"
+verbot = ["konsum", "mitfuehren"]
+wann = "rund um den Hauptbahnhof, rund um die Uhr, seit Dezember 2025 bis Ende 2028"
+rechtsgrundlage = "Verordnung der Stadt Nürnberg"
+quelle = "https://www.nuernberg.de/imperia/md/zentral/dokumente/stadtrecht/320_100.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "verbotszone-am-hauptbahnhof"
+text = "Konsum und Mitführen von Cannabis zum Konsum vor Ort sind auf dem Bahnhofsplatz, am Busbahnhof, im Frauentorgraben, auf dem Nelson-Mandela-Platz, im Südstadtpark, am Celtisplatz, in der Königstorpassage und in den Unterführungen verboten, bis zu 1.000 Euro."
+
+[[regel]]
+id = "nuernberg-gruenanlagensatzung"
+ort = "nuernberg"
+art = "park"
+titel = "Grünanlagen: Alkohol und Rauchen auf Spielplätzen"
+verbot = ["rauchen"]
+wann = "in städtischen Grünanlagen und auf Spielplätzen"
+rechtsgrundlage = "Grünanlagensatzung der Stadt Nürnberg"
+quelle = "https://www.nuernberg.de/imperia/md/zentral/dokumente/stadtrecht/850_270.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "parks-und-pegnitz"
+text = "Verboten ist, sich zum Alkoholtrinken aufzuhalten, und auf Spielplätzen, Tabak zu rauchen; zu Cannabis sagt die Satzung nichts."
+
+[[regel]]
+id = "nuernberg-tu-nuernberg"
+ort = "nuernberg"
+art = "hochschule"
+titel = "Technische Universität Nürnberg: Liegenschaftsordnung"
+verbot = ["konsum"]
+wann = "in Gebäuden, auf Dachterrassen und in Innenhöfen"
+rechtsgrundlage = "Liegenschaftsordnung der TU Nürnberg"
+quelle = "https://www.utn.de/files/2025/10/250916_Liegenschaftsordnung.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen-und-stadion"
+text = "Die Liegenschaftsordnung verbietet Cannabis ausdrücklich in den Gebäuden, auf Dachterrassen und in Innenhöfen."
+
+[[regel]]
+id = "hannover-spielplatzsatzung"
+ort = "hannover"
+art = "spielplatz"
+titel = "Spiel- und Bolzplätze: Spielplatzsatzung"
+verbot = ["rauchen", "konsum", "aufenthalt"]
+wann = "auf städtischen Spiel- und Bolzplätzen, nur von 7 bis 20 Uhr, nur für Kinder und Jugendliche mit Begleitpersonen"
+rechtsgrundlage = "Spielplatzsatzung der Stadt Hannover"
+quelle = "https://www.hannover.de/content/download/407405/file/Spielplatzsatzung-INTRANET.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Satzung verbietet, zu rauchen und „Drogen aller Art“ zu konsumieren."
+
+[[regel]]
+id = "hannover-waffenverbotszone"
+ort = "hannover"
+art = "sondergebiet"
+titel = "Fußgängerzone Hauptbahnhof bis Steintor: Waffenverbotszone"
+verbot = ["keine"]
+wann = "Fußgängerzone zwischen Hauptbahnhof und Steintor"
+rechtsgrundlage = "Verbotszonenverordnung der Stadt Hannover"
+quelle = "https://www.hannover.de/content/download/1018464/file/Verbotszonenverordnung-25-06-26.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt"
+text = "Die Verordnung regelt Waffenverbotszonen, nicht Cannabis; sie zählt unter anderem Ernst-August-Platz, Bahnhofstraße, Kröpcke und Georgstraße auf."
+
+[[regel]]
+id = "hannover-uestra-hochbahnsteige"
+ort = "hannover"
+art = "sondergebiet"
+titel = "Hochbahnsteige: Rauchverbot der Üstra"
+verbot = ["rauchen"]
+wann = "auf den oberirdischen Hochbahnsteigen, seit Januar 2026"
+rechtsgrundlage = "Regelung der Üstra"
+quelle = "https://www.hannover.de/Service/Presse-Medien/Hannover.de/Aktuelles/Service-2026/Alkohol-und-Rauchverbot-auf-Hannovers-Hoch%C2%ADbahn%C2%ADstei%C2%ADgen"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt"
+text = "Die Üstra verbietet seit Januar 2026, Tabak und Cannabis zu rauchen."
+
+[[regel]]
+id = "hannover-grosser-garten-gartenordnung"
+ort = "hannover"
+art = "park"
+titel = "Großer Garten Herrenhausen: Gartenordnung"
+verbot = ["rauchen"]
+wann = "in der Grotte des Großen Gartens"
+rechtsgrundlage = "Gartenordnung Großer Garten"
+quelle = "https://herrenhaeuser-gaerten.hannover.de/content/download/392297/file/Gartenordnung%20Gro%C3%9Fer%20Garten_Juli%202019.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "maschsee-eilenriede-und-garten"
+text = "Die Gartenordnung verbietet das Rauchen nur in der Grotte."
+
+[[regel]]
+id = "hannover-fruehlingsfest"
+ort = "hannover"
+art = "volksfest"
+titel = "Frühlingsfest 2024: Hausrecht"
+verbot = ["konsum"]
+wann = "auf dem ganzen Festgelände, 2024"
+rechtsgrundlage = "Hausrecht der Veranstalter"
+quelle = "https://www.hogapage.de/nachrichten/wirtschaft/gastronomie/cannabis-und-volksfeste-die-lage-ist-unklar/"
+stand = 2026-11-27
+sicherheit = "mittel"
+anker = "hochschulen-und-feste"
+text = "Beim Frühlingsfest 2024 haben die Veranstalter Cannabis auf dem ganzen Gelände per Hausrecht verboten, wegen der vielen Kinder."
+
+[[regel]]
+id = "land-niedersachsen-nichtraucherschutz"
+ort = "land:niedersachsen"
+art = "landesrecht"
+titel = "Niedersachsen: Rauchverbot in Hochschulgebäuden"
+verbot = ["rauchen"]
+wann = "in Gebäuden der Hochschulen"
+rechtsgrundlage = "Niedersächsisches Nichtraucherschutzgesetz"
+quelle = "https://www.ms.niedersachsen.de/download/219599/Niedersaechsisches_Nichtraucherschutz-_gesetz_Nds._NiRSG_.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "In den Gebäuden der Hochschulen verbietet das Nichtraucherschutzgesetz das Kiffen."
+
+[[regel]]
+id = "land-niedersachsen-bussgeld"
+ort = "land:niedersachsen"
+art = "bussgeld"
+titel = "Niedersachsen: Bußgeld für Verstöße"
+verbot = ["keine"]
+wann = "in ganz Niedersachsen"
+rechtsgrundlage = "Bußgeldkatalog Cannabis Niedersachsen"
+quelle = "https://www.stk.niedersachsen.de/download/216928/028-Anlage_-_Bussgeldkatalog_Cannabis.pdf.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Ein Verstoß gegen § 5 Abs. 2 kostet in Niedersachsen 20 bis 500 Euro, in Gegenwart von Minderjährigen 20 bis 1.000 Euro."
+
+[[regel]]
+id = "duisburg-sicherheits-ordnungsverordnung"
+ort = "duisburg"
+art = "spielplatz"
+titel = "Spiel- und Bolzplätze: Rauschmittel verboten"
+verbot = ["konsum", "aufenthalt"]
+wann = "auf Spiel- und Bolzplätzen; Kinderspielplätze für Kinder bis 14 Jahre und nur bis zur Dunkelheit, Bolzplätze bis 20 Uhr"
+rechtsgrundlage = "Sicherheits- und Ordnungsverordnung der Stadt Duisburg"
+quelle = "https://www.duisburg.de/rathaus/rathausundpolitik/ortsrecht/Sicherheits_und_Ordnungsverordnung.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Verordnung verbietet, Alkohol „oder anderer Rauschmittel“ zu konsumieren, bis zu 1.000 Euro."
+
+[[regel]]
+id = "duisburg-hauptbahnhof-hausordnung"
+ort = "duisburg"
+art = "sondergebiet"
+titel = "Hauptbahnhof: Hausordnung der Bahn"
+verbot = ["rauchen"]
+wann = "im Bahnhof"
+rechtsgrundlage = "Hausordnung der Bahnhöfe der DB"
+quelle = "https://www.bahnhof.de/cms/downloads/e53df3cd-1990-4504-9219-18ddd141396b/HausordnungDE.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt"
+text = "Die Hausordnung der Bahn verbietet, Cannabis zu rauchen."
+
+[[regel]]
+id = "duisburg-msv-stadionordnung"
+ort = "duisburg"
+art = "stadion"
+titel = "MSV-Stadion: Stadionordnung"
+verbot = ["konsum", "mitfuehren"]
+wann = "im Stadion, auf dem Vorplatz und den Parkplätzen"
+rechtsgrundlage = "Stadionordnung des MSV Duisburg"
+quelle = "https://www.msv-duisburg.de/der-msv/arena/stadionordnung/"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschule-und-stadion"
+text = "Die Stadionordnung verbietet, Cannabis mitzuführen und zu konsumieren, auch auf dem Vorplatz und den Parkplätzen."
+
+[[regel]]
+id = "wuppertal-strassenordnung-spielplatz"
+ort = "wuppertal"
+art = "spielplatz"
+titel = "Straßenordnung: nur Alkohol auf Spielplätzen"
+verbot = ["keine"]
+wann = "auf Spielplätzen, Bolzplätzen und Skateanlagen"
+rechtsgrundlage = "Straßenordnung der Stadt Wuppertal"
+quelle = "https://www.wuppertal.de/rathaus-buergerservice/verwaltung/politik/stadtrecht-dokumente/3-10.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Straßenordnung verbietet dort nur Alkohol; eine eigene Regel zu Cannabis hat Wuppertal dort nicht."
+
+[[regel]]
+id = "wuppertal-vrr-rauchverbot"
+ort = "wuppertal"
+art = "sondergebiet"
+titel = "Schwebebahn, Busse und Bahnen im VRR: Rauchen"
+verbot = ["rauchen"]
+wann = "in der Schwebebahn und in allen Bussen und Bahnen im VRR"
+rechtsgrundlage = "VRR-Handbuch 2026"
+quelle = "https://www.vrr.de/fileadmin/user_upload/pdf/service/downloads/Tarifhandbuch/VRR_Handbuch_2026.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "elberfeld-und-barmen"
+text = "In der Schwebebahn und in allen Bussen und Bahnen im VRR ist Rauchen verboten."
+
+[[regel]]
+id = "wuppertal-doeppersberg-hausordnung"
+ort = "wuppertal"
+art = "hochschule"
+titel = "Döppersberg 41: Hausordnung"
+verbot = ["konsum"]
+wann = "im Gebäude und draußen auf dem Gelände"
+rechtsgrundlage = "Hausordnung Döppersberg 41"
+quelle = "https://e-pflicht.ulb.hhu.de/download/pdf/430956"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen"
+text = "Im früheren Bahndirektionsgebäude, das Stadt, Jobcenter und Universität gemeinsam nutzen, ist Cannabis im Gebäude und draußen auf dem Gelände verboten."
+
+[[regel]]
+id = "bochum-verordnung-spielflaechen"
+ort = "bochum"
+art = "spielplatz"
+titel = "Ordnungsbehördliche Verordnung: Aufenthalt unter Einfluss"
+verbot = ["aufenthalt"]
+wann = "auf Spiel-, Bolz- und Skateflächen und auf Schulhöfen"
+rechtsgrundlage = "Ordnungsbehördliche Verordnung der Stadt Bochum"
+quelle = "https://www.bochum.de/C125830C0042AB74/vwContentByKey/N26R26QP189HGILDE/$File/bosvo.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Verordnung verbietet dort, sich „unter dem Einfluss“ von Alkohol oder anderen berauschenden Mitteln aufzuhalten; aufhalten darf man sich nur von 8 bis 20 Uhr."
+
+[[regel]]
+id = "bochum-ruhr-universitaet"
+ort = "bochum"
+art = "hochschule"
+titel = "Ruhr-Universität: Hausordnung"
+verbot = ["konsum"]
+wann = "in den Gebäuden und auf den Nichtraucherflächen an den Gebäuden"
+rechtsgrundlage = "Hausordnung der Ruhr-Universität Bochum"
+quelle = "https://public.ruhr-uni-bochum.de/ab/Lists/ab/Attachments/2091/AB-1730.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen-und-stadion"
+text = "Die Hausordnung verbietet Cannabis in den Gebäuden und auf den Nichtraucherflächen an den Gebäuden, Alkohol auf dem ganzen Gelände."
+
+[[regel]]
+id = "bochum-ruhrstadion"
+ort = "bochum"
+art = "stadion"
+titel = "Ruhrstadion: Stadionordnung"
+verbot = ["mitfuehren"]
+wann = "im Stadion"
+rechtsgrundlage = "Stadionordnung des VfL Bochum"
+quelle = "https://res.cloudinary.com/vfl-bochum-1848/image/upload/v1782391040/Stadionordnung_Juli_2026_ry4tsa.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen-und-stadion"
+text = "Die Stadionordnung verbietet, Drogen jeder Art mitzubringen, ausdrücklich auch medizinisches Cannabis."
+
+[[regel]]
+id = "bielefeld-verordnung-spielplatz"
+ort = "bielefeld"
+art = "spielplatz"
+titel = "Ordnungsbehördliche Verordnung: Alkohol auf Spielplätzen"
+verbot = ["keine"]
+wann = "auf den beschilderten Spielplätzen"
+rechtsgrundlage = "Ordnungsbehördliche Verordnung der Stadt Bielefeld"
+quelle = "https://www.bielefeld.de/sites/default/files/datei/2025/III-1-OBVO-Internet.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Verordnung verbietet dort Alkohol; zu Cannabis sagt sie nichts."
+
+[[regel]]
+id = "bonn-strassenordnung-spielplatz"
+ort = "bonn"
+art = "spielplatz"
+titel = "Straßenordnung: Rauchen auf Spielplätzen"
+verbot = ["rauchen"]
+wann = "auf Spielplätzen"
+rechtsgrundlage = "Straßenordnung der Stadt Bonn"
+quelle = "https://www.bonn.de/service-bieten/stadtpolitik-ortsrecht/ortsrecht/recht-sicherheit/strassenordnung.php"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Straßenordnung verbietet auf Spielplätzen, Tabak „oder andere Produkte“ zu rauchen und Alkohol zu trinken."
+
+[[regel]]
+id = "bonn-sportstaetten-hausordnung"
+ort = "bonn"
+art = "stadion"
+titel = "Städtische Sportstätten: Rauchverbot"
+verbot = ["rauchen"]
+wann = "auf dem ganzen Gelände der städtischen Sportstätten"
+rechtsgrundlage = "Haus- und Nutzungsordnung der städtischen Sportstätten"
+quelle = "https://www.bonn.de/service-bieten/stadtpolitik-ortsrecht/ortsrecht/soziales-gesundheit-sport/haus-und-nutzungsordnung-sportstaetten.php"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf dem ganzen Gelände der städtischen Sportstätten ist Rauchen verboten."
+
+[[regel]]
+id = "bonn-weihnachtsmarkt"
+ort = "bonn"
+art = "weihnachtsmarkt"
+titel = "Weihnachtsmarkt 2026: Kiffen verboten"
+verbot = ["konsum"]
+wann = "vom 18. November bis 23. Dezember von 12 bis 22.30 Uhr, freitags und samstags bis 23.30 Uhr; Nikolausmarkt in Bad Godesberg bis Mitternacht"
+rechtsgrundlage = "Allgemeinverfügungen der Stadt Bonn, Amtsblatt 49/2026"
+quelle = "https://www.bonn.de/medien-global/amt-13/amtsblatt/49_2026_Amtsblatt_geschwaerzt.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt-und-weihnachtsmarkt"
+text = "Kiffen ist in der Innenstadt auf Münsterplatz, Remigiusplatz und Remigiusstraße, Friedensplatz, Vivatsgasse, Bottlerplatz und Teilen von Post- und Sternstraße verboten, auf dem Nikolausmarkt in Bad Godesberg am Theaterplatz bis Mitternacht."
+
+[[regel]]
+id = "bonn-puetzchens-markt"
+ort = "bonn"
+art = "volksfest"
+titel = "Pützchens Markt 2026: Kiffen verboten"
+verbot = ["konsum"]
+wann = "Pützchens Markt in Beuel, im September 2026 bis drei Uhr nachts"
+rechtsgrundlage = "Allgemeinverfügung der Stadt Bonn, Amtsblatt 39/2026"
+quelle = "https://www.bonn.de/medien-global/amt-13/amtsblatt/39_2026_Amtsblatt_geschwaerzt.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt-und-weihnachtsmarkt"
+text = "Auf Pützchens Markt in Beuel war Kiffen im September 2026 bis drei Uhr nachts verboten."
+
+[[regel]]
+id = "muenster-ordnung-spielplatz"
+ort = "muenster"
+art = "spielplatz"
+titel = "Straßen-, Anlagen- und Aaseeordnung: Spielplätze"
+verbot = ["aufenthalt"]
+wann = "auf Spielplätzen"
+rechtsgrundlage = "Straßen-, Anlagen- und Aaseeordnung der Stadt Münster"
+quelle = "https://www.stadt-muenster.de/recht/ortsrecht/satzungen/detailansicht/satzungsnummer/32.01"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Ordnung verbietet auf Spielplätzen Alkohol und den Aufenthalt nach Einbruch der Dunkelheit; zu Cannabis und Rauchen sagt sie nichts."
+
+[[regel]]
+id = "muenster-botanischer-garten"
+ort = "muenster"
+art = "hochschule"
+titel = "Botanischer Garten der Universität: Hausordnung"
+verbot = ["konsum"]
+wann = "im Botanischen Garten"
+rechtsgrundlage = "Hausordnung des Botanischen Gartens der Universität Münster"
+quelle = "https://www.uni-muenster.de/BotanischerGarten/besucher-info/regularien.html"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "aasee-und-promenade"
+text = "Die Hausordnung verbietet Cannabis ausdrücklich."
+
+[[regel]]
+id = "mannheim-luisenpark"
+ort = "mannheim"
+art = "park"
+titel = "Luisenpark: Nutzungsordnung"
+verbot = ["konsum"]
+wann = "auf dem ganzen Gelände"
+rechtsgrundlage = "Nutzungsordnung des Luisenparks"
+quelle = "https://www.luisenpark.de/besucherinfo/parkbesuch/nutzungsordnung"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "luisenpark-und-parks"
+text = "Die Nutzungsordnung verbietet Cannabis auf dem ganzen Gelände; wer sich nicht daran hält, muss gehen."
+
+[[regel]]
+id = "mannheim-herzogenriedpark"
+ort = "mannheim"
+art = "park"
+titel = "Herzogenriedpark: Nutzungsbedingungen"
+verbot = ["konsum"]
+wann = "auf dem ganzen Gelände"
+rechtsgrundlage = "Nutzungsbedingungen des Herzogenriedparks"
+quelle = "https://www.herzogenriedpark.de/besucherinfo/parkbesuch/nutzungsbedingungen"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "luisenpark-und-parks"
+text = "Die Nutzungsordnung verbietet Cannabis auf dem ganzen Gelände; wer sich nicht daran hält, muss gehen."
+
+[[regel]]
+id = "mannheim-spinelli-satzung"
+ort = "mannheim"
+art = "spielplatz"
+titel = "Spinelli-Park: Satzung"
+verbot = ["konsum"]
+wann = "auf und an den Spielflächen im Spinelli-Park"
+rechtsgrundlage = "Satzung der Stadt Mannheim für den Spinelli-Park"
+quelle = "https://www.mannheim.de/sites/default/files/2025-06/s03-12_0.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "luisenpark-und-parks"
+text = "Die Satzung verbietet auf und an den Spielflächen den Konsum berauschender Mittel, bis zu 1.000 Euro."
+
+[[regel]]
+id = "mannheim-polizeiverordnung-haltestellen"
+ort = "mannheim"
+art = "sondergebiet"
+titel = "Polizeiverordnung: Wartehäuschen an Haltestellen"
+verbot = ["aufenthalt"]
+wann = "in den Wartehäuschen an Haltestellen"
+rechtsgrundlage = "Polizeiverordnung der Stadt Mannheim, § 10"
+quelle = "https://www.mannheim.de/sites/default/files/2021-11/s03-01.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "quadrate-und-jungbusch"
+text = "Die Polizeiverordnung verbietet, sich in den Wartehäuschen zum Konsum berauschender Mittel aufzuhalten."
+
+[[regel]]
+id = "mannheim-polizeiverordnung-spielplatz"
+ort = "mannheim"
+art = "spielplatz"
+titel = "Polizeiverordnung: Rauchen auf Kinderspielplätzen"
+verbot = ["rauchen"]
+wann = "auf Kinderspielplätzen"
+rechtsgrundlage = "Polizeiverordnung der Stadt Mannheim, § 10"
+quelle = "https://www.mannheim.de/sites/default/files/2021-11/s03-01.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "quadrate-und-jungbusch"
+text = "Die Polizeiverordnung verbietet auf Kinderspielplätzen das Rauchen, bis zu 5.000 Euro."
+
+[[regel]]
+id = "mannheim-universitaet"
+ort = "mannheim"
+art = "hochschule"
+titel = "Universität Mannheim: Hausordnung"
+verbot = ["konsum"]
+wann = "auf dem ganzen Gelände der Universität"
+rechtsgrundlage = "Hausordnung der Universität Mannheim"
+quelle = "https://www.uni-mannheim.de/media/Einrichtungen/Justitiariat/Dokumente/260220_Lesefassung_HausO_barrierefrei.pdf"
+stand = 2026-11-27
+sicherheit = "niedrig"
+anker = "universitat"
+text = "Die Hausordnung verbietet auf dem ganzen Gelände den Konsum von „Drogen und Betäubungsmitteln“; ob Cannabis gemeint ist, sagt sie nicht."
+
+[[regel]]
+id = "land-baden-wuerttemberg-bussgeld-polizei"
+ort = "land:baden-wuerttemberg"
+art = "bussgeld"
+titel = "Bußgelder nach Angabe der Polizei Mannheim"
+verbot = ["keine"]
+wann = "Mannheim, Stand Juni 2026"
+rechtsgrundlage = "Angabe des Polizeipräsidiums Mannheim"
+quelle = "https://www.presseportal.de/blaulicht/pm/14915/6303080"
+stand = 2026-11-27
+sicherheit = "mittel"
+text = "Die Polizei in Mannheim nannte im Juni 2026 Bußgelder von 300 bis 1.000 Euro als üblich, nachdem sie an einem Abend in der Innenstadt neun Verstöße gegen das Cannabisgesetz festgestellt hatte."
+
+[[regel]]
+id = "karlsruhe-polizeiverordnung-spielplatz"
+ort = "karlsruhe"
+art = "spielplatz"
+titel = "Polizeiverordnung: Rauchen und Alkohol auf Spielplätzen"
+verbot = ["rauchen"]
+wann = "auf Spielplätzen, Bolzplätzen und Ballspielfeldern"
+rechtsgrundlage = "Straßen- und Anlagenpolizeiverordnung der Stadt Karlsruhe, § 5"
+quelle = "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/013_Verwaltung_und_Stadtpolitik/Stadtrecht/1_OEffentliche_Sicherheit_und_Ordnung/1-1_Strassenpolizeiverordnung.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Polizeiverordnung verbietet dort Rauchen und Alkohol, bis zu 5.000 Euro."
+
+[[regel]]
+id = "karlsruhe-das-fest"
+ort = "karlsruhe"
+art = "volksfest"
+titel = "Das Fest in der Günther-Klotz-Anlage: Hausordnung"
+verbot = ["konsum"]
+wann = "auf dem ganzen Gelände des Fests"
+rechtsgrundlage = "Haus- und Besucherordnung des Fests"
+quelle = "https://dasfest.de/en/house-and-visitor-rules"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "schlossgarten-und-parks"
+text = "Cannabis ist nach der Hausordnung auf dem ganzen Gelände nicht erlaubt."
+
+[[regel]]
+id = "karlsruhe-werderplatz-alkohol"
+ort = "karlsruhe"
+art = "sondergebiet"
+titel = "Werderplatz: Alkoholkonsumverbot"
+verbot = ["keine"]
+wann = "von April bis Oktober, montags bis samstags von 11 bis 20 Uhr"
+rechtsgrundlage = "Polizeiverordnung der Stadt Karlsruhe zum Werderplatz"
+quelle = "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/013_Verwaltung_und_Stadtpolitik/Stadtrecht/1_OEffentliche_Sicherheit_und_Ordnung/1-1-1_Alkoholkonsumverbot_Werderplatz.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt-und-werderplatz"
+text = "Auf dem Werderplatz ist von April bis Oktober montags bis samstags von 11 bis 20 Uhr Alkohol verboten; zu Cannabis sagt die Verordnung nichts."
+
+[[regel]]
+id = "augsburg-gruenanlagensatzung-spielplatz"
+ort = "augsburg"
+art = "spielplatz"
+titel = "Grünanlagensatzung: Rauchen und Alkohol auf Spielplätzen"
+verbot = ["rauchen"]
+wann = "auf Spielplätzen"
+rechtsgrundlage = "Grünanlagensatzung der Stadt Augsburg"
+quelle = "https://www.augsburg.de/fileadmin/user_upload/buergerservice_rathaus/rathaus/stadtrecht/pdf/77/7700.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Grünanlagensatzung verbietet auf Spielplätzen Rauchen und Alkohol."
+
+[[regel]]
+id = "augsburg-friedensplatz"
+ort = "augsburg"
+art = "sondergebiet"
+titel = "Friedensplatz Oberhausen: Cannabisverbot"
+verbot = ["konsum"]
+wann = "rund um die Uhr, seit Mai 2026"
+rechtsgrundlage = "Benutzungssatzung für das Forum St. Johannes"
+quelle = "https://www.augsburg.de/fileadmin/user_upload/buergerservice_rathaus/rathaus/stadtrecht/pdf/54/5400.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "friedensplatz-oberhausen"
+text = "Cannabis ist auf dem Friedensplatz in jeder Form verboten; ein Verstoß kostet bis zu 2.500 Euro."
+
+[[regel]]
+id = "augsburg-wwk-arena"
+ort = "augsburg"
+art = "stadion"
+titel = "WWK Arena: Stadionordnung"
+verbot = ["konsum"]
+wann = "im Stadion"
+rechtsgrundlage = "Stadionordnung des FC Augsburg"
+quelle = "https://www.fcaugsburg.de/stadionordnung"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-stadion-und-plarrer"
+text = "Die Stadionordnung verbietet den Konsum von Cannabis."
+
+[[regel]]
+id = "regensburg-gruenanlagensatzung"
+ort = "regensburg"
+art = "park"
+titel = "Grünanlagensatzung: Rauchen und berauschende Mittel"
+verbot = ["rauchen", "konsum", "aufenthalt"]
+wann = "auf städtischen Spielanlagen; Aufenthalt „in einem Rausch“ in allen städtischen Grünanlagen"
+rechtsgrundlage = "Grünanlagensatzung der Stadt Regensburg"
+quelle = "https://www.regensburg.de/stadtrecht/233940/satzung-fuer-die-benutzung-der-oeffentlichen-gruenanlagen-und-spielanlagen-der-stadt-regensburg-gruenanlagensatzung-gruenanls-vom-25-juli-2019.html"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf allen städtischen Spielanlagen ist verboten, zu rauchen, Alkohol zu trinken „oder andere berauschende Mittel“ zu konsumieren; in allen städtischen Grünanlagen ist verboten, sich „in einem Rausch“ aufzuhalten. Spielanlagen sind von 9 bis 20 Uhr offen."
+
+[[regel]]
+id = "regensburg-universitaet"
+ort = "regensburg"
+art = "hochschule"
+titel = "Universität Regensburg: Rauchen in den Gebäuden"
+verbot = ["rauchen"]
+wann = "in den Gebäuden der Universität"
+rechtsgrundlage = "Hausordnung der Universität Regensburg"
+quelle = "https://www.uni-regensburg.de/fileadmin/user_upload/bilderkatalog/ordnungen-satzungen-richtlinien/hausordnung.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-und-dult"
+text = "Die Hausordnung verbietet das Rauchen in den Gebäuden."
+
+[[regel]]
+id = "regensburg-jahnstadion"
+ort = "regensburg"
+art = "stadion"
+titel = "Jahnstadion: Drogen verboten"
+verbot = ["mitfuehren"]
+wann = "im Jahnstadion"
+rechtsgrundlage = "Liste der verbotenen Gegenstände des SSV Jahn"
+quelle = "https://www.ssv-jahn.de/fileadmin/user_upload/Fans/Ticketing_Stadion/Jahnstadion_Regensburg/260803_Verbotene_Gegenstaende_im_JSR_180x120cm.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-und-dult"
+text = "Im Jahnstadion sind „Drogen jeglicher Art“ verboten."
+
+[[regel]]
+id = "wuerzburg-gruenanlagensatzung-spielplatz"
+ort = "wuerzburg"
+art = "spielplatz"
+titel = "Städtische Spielplätze: Nutzungsregeln"
+verbot = ["keine"]
+wann = "auf städtischen Spielplätzen"
+rechtsgrundlage = "Grünanlagensatzung der Stadt Würzburg"
+quelle = "https://www.wuerzburg.de/m_429724_dl"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die städtischen Spielplätze sind nur für Kinder und Jugendliche bis 18 Jahre da, zu festen Zeiten und ohne Alkohol. Cannabis nennt die Seite dabei nicht."
+
+[[regel]]
+id = "wuerzburg-hofgarten-anlagenvorschriften"
+ort = "wuerzburg"
+art = "park"
+titel = "Hofgarten der Residenz: Anlagenvorschriften"
+verbot = ["keine"]
+wann = "im Hofgarten der Residenz"
+rechtsgrundlage = "Anlagenvorschriften der Bayerischen Schlösserverwaltung"
+quelle = "https://www.schloesser.bayern.de/deutsch/garten/objekte/anlagenvorschriften/wuerzburg_avo.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "ringpark-hofgarten-und-mainwiesen"
+text = "Die Anlagenvorschriften verbieten dort weder Rauchen noch Cannabis; der Rasen ist tabu, und nach Einbruch der Dunkelheit ist der Garten zu."
+
+[[regel]]
+id = "wuerzburg-universitaet"
+ort = "wuerzburg"
+art = "hochschule"
+titel = "Universität Würzburg: Rauchen nur in Raucherzonen"
+verbot = ["rauchen"]
+wann = "auf dem Gelände der Universität außerhalb der Raucherzonen"
+rechtsgrundlage = "Hausordnung der Universität Würzburg"
+quelle = "https://www.uni-wuerzburg.de/fileadmin/33010000/Ordnungen/Hausordnung.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen-und-feste"
+text = "Die Universität erlaubt das Rauchen nur in Raucherzonen."
+
+[[regel]]
+id = "wuerzburg-hfm"
+ort = "wuerzburg"
+art = "hochschule"
+titel = "Hochschule für Musik: Cannabis verboten"
+verbot = ["konsum"]
+wann = "in der Hochschule für Musik"
+rechtsgrundlage = "Hausordnung der Hochschule für Musik Würzburg"
+quelle = "https://hfm-wuerzburg.de/service/Regeln/Hausregeln/Hausordnung_30.01.2026.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen-und-feste"
+text = "Die Hochschule für Musik verbietet Cannabis ausdrücklich."
+
+[[regel]]
+id = "wuerzburg-umsonst-und-draussen"
+ort = "wuerzburg"
+art = "volksfest"
+titel = "Umsonst & Draußen 2026: Cannabis nicht mehr verboten gelistet"
+verbot = ["keine"]
+wann = "beim Festival Umsonst & Draußen 2026"
+rechtsgrundlage = "Liste verbotener Gegenstände des Veranstalters"
+quelle = "https://wuerzburgerleben.de/2026/06/19/alle-infos-zum-umsonst-draussen-2026-in-wuerzburg/"
+stand = 2026-11-27
+sicherheit = "mittel"
+anker = "hochschulen-und-feste"
+text = "Beim Umsonst & Draußen hat der Veranstalter Cannabis 2026 von der Liste verbotener Gegenstände genommen; Kinder sind dort trotzdem überall."
+
+# ---------------- Wiesbaden ----------------
+
+[[regel]]
+id = "wiesbaden-gefahrenabwehrverordnung-spielplatz"
+ort = "wiesbaden"
+art = "spielplatz"
+titel = "Spielplätze und Schulhöfe: Alkoholverbot, Öffnungszeiten"
+verbot = ["keine"]
+wann = "auf Spielplätzen und Schulhöfen; Spielplätze von 8 bis 20 Uhr, im Sommer bis 21 Uhr offen"
+rechtsgrundlage = "Gefahrenabwehrverordnung der Stadt Wiesbaden"
+quelle = "https://wiesbaden.de/medien/downloads/rathaus/3-2.1-Gefahrenabwehrverordnung.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf Spielplätzen und Schulhöfen verbietet die Gefahrenabwehrverordnung Alkohol; Spielplätze sind von 8 bis 20 Uhr offen, im Sommer bis 21 Uhr."
+
+[[regel]]
+id = "wiesbaden-hochschule-rheinmain"
+ort = "wiesbaden"
+art = "hochschule"
+titel = "Hochschule RheinMain: Cannabis per Hausordnung verboten"
+verbot = ["konsum"]
+wann = "auf dem Gelände der Hochschule RheinMain, außer mit ärztlicher Verordnung"
+rechtsgrundlage = "Hausordnung der Hochschule RheinMain"
+quelle = "https://www.hs-rm.de/fileadmin/HSRM/Veroeffentlichungen/Amtliche_Mitteilungen/950-999/968.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen-stadion-und-feste"
+text = "Die Hochschule RheinMain verbietet Cannabis per Hausordnung, außer mit ärztlicher Verordnung."
+
+[[regel]]
+id = "wiesbaden-brita-arena"
+ort = "wiesbaden"
+art = "stadion"
+titel = "BRITA-Arena: Stadionordnung"
+verbot = ["mitfuehren"]
+wann = "im Stadion, auch auf Zufahrten und Parkplätzen"
+rechtsgrundlage = "Stadionordnung der BRITA-Arena"
+quelle = "https://brita-arena.de/fileadmin/documents/01_Stadionordnung_der_BRITA_Arena_22.07.2024.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen-stadion-und-feste"
+text = "Die Stadionordnung verbietet, Drogen wie Cannabis mitzubringen, auch auf Zufahrten und Parkplätzen."
+
+[[regel]]
+id = "darmstadt-gefahrenabwehrverordnung"
+ort = "darmstadt"
+art = "spielplatz"
+titel = "Gefahrenabwehrverordnung: Alkohol und Lachgas, Cannabis nicht genannt"
+verbot = ["keine"]
+wann = "Alkohol auf Spielplätzen und Schulhöfen; Lachgas auf Spielplätzen, in Grünanlagen und in der Fußgängerzone"
+rechtsgrundlage = "Gefahrenabwehrverordnung der Stadt Darmstadt"
+quelle = "https://www.darmstadt.de/fileadmin/Dateistruktur2024/04_RATHAUS/04_Stadtrecht-Satzungen/Alphabetisches_Sachregister/300_bis_399/374_neu.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf Spielplätzen und Schulhöfen verbietet die Gefahrenabwehrverordnung Alkohol und auf Spielplätzen, in Grünanlagen und in der Fußgängerzone Lachgas; Cannabis nennt sie nicht."
+
+[[regel]]
+id = "darmstadt-woog-badeordnung"
+ort = "darmstadt"
+art = "park"
+titel = "Großer Woog: Haus- und Badeordnung"
+verbot = ["rauchen", "aufenthalt"]
+wann = "am Großen Woog (Badesee), am Becken und am Ufer"
+rechtsgrundlage = "Haus- und Badeordnung der Stadt Darmstadt"
+quelle = "https://www.darmstadt.de/fileadmin/Dateistruktur2024/04_RATHAUS/04_Stadtrecht-Satzungen/Alphabetisches_Sachregister/700_bis_799/740.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "herrngarten-und-parks"
+text = "Als Badesee gilt am Großen Woog die Badeordnung der Stadt: kein Zutritt unter dem Einfluss berauschender Mittel, Rauchverbot am Becken und am Ufer."
+
+[[regel]]
+id = "darmstadt-boellenfalltor-stadion"
+ort = "darmstadt"
+art = "stadion"
+titel = "Böllenfalltor: Cannabis bei Veranstaltungen verboten"
+verbot = ["konsum", "mitfuehren"]
+wann = "im Gebiet um das Stadion am Böllenfalltor bei Veranstaltungen im Stadion; Uhrzeiten nennt die Verordnung nicht"
+rechtsgrundlage = "Stadion-Gefahrenabwehrverordnung der Stadt Darmstadt, seit 21. November 2026"
+quelle = "https://www.darmstadt.de/fileadmin/Dateistruktur2024/04_RATHAUS/04_Stadtrecht-Satzungen/Alphabetisches_Sachregister/300_bis_399/371.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "bollenfalltor-und-hochschulen"
+text = "Seit dem 21. November 2026 verbietet die Stadion-Gefahrenabwehrverordnung, im Gebiet um das Stadion am Böllenfalltor Cannabis mitzuführen oder zu konsumieren, bis zu 5.000 Euro. Die Verbote stehen unter der Überschrift „Verhalten anlässlich von Veranstaltungen im Stadion“."
+
+# ---------------- Kassel ----------------
+
+[[regel]]
+id = "kassel-spielplatz-nichtraucherschutz"
+ort = "kassel"
+art = "spielplatz"
+titel = "Spielplätze: Rauchverbot nach Nichtraucherschutzgesetz"
+verbot = ["rauchen"]
+wann = "auf den Spielplätzen"
+rechtsgrundlage = "Hessisches Nichtraucherschutzgesetz, § 1"
+quelle = "https://www.rv.hessenrecht.hessen.de/bshe/document/jlr-NNLHE0000521F"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf den Spielplätzen verbietet das Hessische Nichtraucherschutzgesetz das Rauchen."
+
+[[regel]]
+id = "kassel-auestadion"
+ort = "kassel"
+art = "stadion"
+titel = "Auestadion: Stadionordnung ohne Cannabisverbot"
+verbot = ["keine"]
+wann = "im Auestadion"
+rechtsgrundlage = "Stadionordnung des Auestadions"
+quelle = "https://www.kassel.de/satzungen/stadionordnung-auestadion.php"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-und-auestadion"
+text = "Die Stadionordnung des Auestadions verbietet Alkohol, Drogen nennt sie nicht."
+
+# ---------------- Mainz ----------------
+
+[[regel]]
+id = "mainz-gruenanlagensatzung"
+ort = "mainz"
+art = "spielplatz"
+titel = "Grünanlagensatzung: Rauchverbot auf Spiel- und Bolzplätzen"
+verbot = ["rauchen"]
+wann = "auf Spiel- und Bolzplätzen"
+rechtsgrundlage = "Grünanlagensatzung der Landeshauptstadt Mainz"
+quelle = "https://mainz.de/verzeichnisse/ortsrecht/satzung-ueber-die-benutzung-der-gruenanlagen-der-landeshauptstadt-mainz-gruenanlagensatzung"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf Spiel- und Bolzplätzen verbietet die Grünanlagensatzung der Stadt das Rauchen, bis zu 5.000 Euro."
+
+[[regel]]
+id = "mainz-mewa-arena"
+ort = "mainz"
+art = "stadion"
+titel = "MEWA ARENA: Stadionordnung"
+verbot = ["mitfuehren", "konsum"]
+wann = "in der MEWA ARENA"
+rechtsgrundlage = "Stadionordnung der MEWA ARENA"
+quelle = "https://mainz05.de/getmedia/249bf2f3-f298-43c9-9ad2-35ab40bd2b35/Stadionordnung-MEWA-ARENA_0824.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-stadion-und-fastnacht"
+text = "Die Stadionordnung verbietet, Cannabis mitzubringen und zu konsumieren."
+
+[[regel]]
+id = "land-rheinland-pfalz-bussgeld"
+ort = "land:rheinland-pfalz"
+art = "bussgeld"
+titel = "Rheinland-Pfalz: Bußgelder für Konsum in Verbotszonen"
+verbot = ["keine"]
+wann = "bei Konsum in einer Verbotszone, auch in der Fußgängerzone"
+rechtsgrundlage = "Bußgeldkatalog Rheinland-Pfalz (Ministerialblatt)"
+quelle = "https://isb.rlp.de/fileadmin/user_upload/Foerderprogramme/153/MinBlatt_Nr._15_vom_20.11.2024.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Konsum in einer Verbotszone, auch in der Fußgängerzone, kostet 400 Euro, in Gegenwart von Kindern und Jugendlichen 1.000 Euro; zuständig ist die Stadt."
+
+# ---------------- Saarbrücken ----------------
+
+[[regel]]
+id = "saarbruecken-schulhofsatzung"
+ort = "saarbruecken"
+art = "spielplatz"
+titel = "Schulhöfe der Grundschulen als Spielplätze"
+verbot = ["konsum", "rauchen"]
+wann = "auf Schulhöfen der Grundschulen, wenn sie nachmittags als Spielplätze offen sind"
+rechtsgrundlage = "Schulhofsatzung der Stadt Saarbrücken"
+quelle = "https://www.saarbruecken.de/media/download-5badd5e30fa08"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Schulhöfe der Grundschulen sind nachmittags als Spielplätze offen; dort verbietet die Stadt Alkohol, Drogen und Rauchen."
+
+[[regel]]
+id = "saarbruecken-christkindlmarkt"
+ort = "saarbruecken"
+art = "weihnachtsmarkt"
+titel = "Christkindlmarkt: Verbot der Fußgängerzone gilt tagsüber"
+verbot = ["konsum"]
+wann = "Christkindlmarkt in Bahnhofstraße und am Markt, tagsüber (7 bis 20 Uhr)"
+rechtsgrundlage = "Fußgängerzone nach § 5 KCanG, Hinweis der Stadt Saarbrücken"
+quelle = "https://www.saarbruecken.de/leben_in_saarbruecken/weihnachten_in_saarbruecken"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "st-johann"
+text = "Auf dem Christkindlmarkt in Bahnhofstraße und am Markt gilt tagsüber das Verbot der Fußgängerzone."
+
+[[regel]]
+id = "saarbruecken-ludwigspark"
+ort = "saarbruecken"
+art = "stadion"
+titel = "Ludwigsparkstadion: Stadionordnung"
+verbot = ["aufenthalt"]
+wann = "im Ludwigsparkstadion"
+rechtsgrundlage = "Stadionordnung des 1. FC Saarbrücken"
+quelle = "https://www.fc-saarbruecken.de/stadion/stadionordnung/"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-und-ludwigspark"
+text = "Die Stadionordnung nennt Cannabis nicht; wer erkennbar unter Drogen steht, darf nicht hinein."
+
+# ---------------- Erfurt ----------------
+
+[[regel]]
+id = "erfurt-stadtordnung-spielplatz"
+ort = "erfurt"
+art = "spielplatz"
+titel = "Stadtordnung: Rauchverbot auf Kinderspielplätzen"
+verbot = ["rauchen"]
+wann = "auf Kinderspielplätzen"
+rechtsgrundlage = "Stadtordnung der Stadt Erfurt, § 8a"
+quelle = "https://www.erfurt.de/mam/ef/rathaus/stadtrecht/3/3241.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf Kinderspielplätzen verbietet die Stadtordnung das Rauchen, bis zu 5.000 Euro."
+
+[[regel]]
+id = "erfurt-stadtordnung-alkohol"
+ort = "erfurt"
+art = "sondergebiet"
+titel = "Stadtordnung: Alkohol um Einrichtungen für Kinder, nicht Cannabis"
+verbot = ["keine"]
+wann = "„in der Regel“ bis 100 Meter um Einrichtungen für Kinder und Jugendliche und um Suchtberatungsstellen, von 6 bis 20 Uhr und nur in Sichtachse"
+rechtsgrundlage = "Stadtordnung der Stadt Erfurt, § 8a"
+quelle = "https://www.erfurt.de/mam/ef/rathaus/stadtrecht/3/3241.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Derselbe Paragraf verbietet Alkohol „in der Regel“ bis 100 Meter um Einrichtungen für Kinder und Jugendliche und um Suchtberatungsstellen, von 6 bis 20 Uhr und nur in Sichtachse; für Cannabis gilt das nicht."
+
+[[regel]]
+id = "erfurt-egapark"
+ort = "erfurt"
+art = "park"
+titel = "egapark: Parkordnung"
+verbot = ["konsum", "rauchen"]
+wann = "Cannabis auf dem ganzen Gelände, Rauchen auf den Spielplätzen"
+rechtsgrundlage = "Parkordnung des egapark"
+quelle = "https://www.egapark-erfurt.de/pb/egapark/Home/Kontakt/Parkordnung"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "geraaue-nordpark-und-egapark"
+text = "Im egapark verbietet die Parkordnung Cannabis auf dem ganzen Gelände, und das Rauchen auf den Spielplätzen."
+
+[[regel]]
+id = "erfurt-weihnachtsmarkt"
+ort = "erfurt"
+art = "weihnachtsmarkt"
+titel = "Weihnachtsmarkt auf dem Domplatz: keine eigene Cannabisregel"
+verbot = ["keine"]
+wann = "Weihnachtsmarkt auf dem Domplatz"
+rechtsgrundlage = "Auskunft der Stadt Erfurt (dpa)"
+quelle = "https://www.nordkurier.de/regional/mecklenburg-vorpommern/cannabis-auf-weihnachtsmaerkten-behoerden-wollen-kontrollieren-3102626"
+stand = 2026-11-27
+sicherheit = "mittel"
+anker = "altstadt"
+text = "Der Weihnachtsmarkt auf dem Domplatz hat nach Auskunft der Stadt keine eigene Cannabisregel; dort sind viele Kinder, und in ihrer Gegenwart gilt das Verbot ohnehin."
+
+[[regel]]
+id = "land-thueringen-zustaendigkeit"
+ort = "land:thueringen"
+art = "zustaendigkeit"
+titel = "Thüringen: Zuständigkeit für Verstöße, kein Bußgeldkatalog"
+verbot = ["keine"]
+wann = "bei Verstößen gegen die Konsumverbote"
+rechtsgrundlage = "Auskunft der Landesregierung, Drucksache 8/2178 des Thüringer Landtags"
+quelle = "https://parldok.thueringer-landtag.de/ParlDok/dokument/104296/ein_jahr_legalisierung_von_cannabis_polizeiliche_praxis_und_sicherheit_in_thueringen_teil_i.pdf"
+stand = 2026-11-27
+sicherheit = "mittel"
+text = "Einen Bußgeldkatalog für das Cannabisgesetz hat Thüringen nicht veröffentlicht. Zuständig für Verstöße gegen die Konsumverbote war nach Auskunft der Landesregierung von 2025 nicht die Stadt, sondern das Sozialministerium; das Gesetz erlaubt bis zu 30.000 Euro."
+
+[[regel]]
+id = "chemnitz-gruenanlagensatzung-spielplatz"
+ort = "chemnitz"
+art = "spielplatz"
+titel = "Spiel- und Bolzplätze: Alkohol, Glas, Rauchen"
+verbot = ["rauchen"]
+wann = "auf Spiel- und Bolzplätzen, offen von 8 bis 22 Uhr"
+rechtsgrundlage = "Grünanlagensatzung der Stadt Chemnitz, § 3a"
+quelle = "https://d2vw8mc5mcb3gm.cloudfront.net/fileadmin/chemnitz/media/rathaus/satzungen/67_230_202508.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf Spiel- und Bolzplätzen verbietet die Grünanlagensatzung Alkohol, Glas und „zu rauchen“; ein Verstoß kostet bis zu 1.000 Euro. Die Polizeiverordnung der Stadt kennt kein Konsumverbot."
+
+[[regel]]
+id = "chemnitz-allgemeinverfuegung-gruenanlagen"
+ort = "chemnitz"
+art = "park"
+titel = "Innenstadt-Grünanlagen: Alkoholverbot April bis Oktober"
+verbot = ["keine"]
+wann = "Grünanlagen Am Wall, Johannisplatz und Park am Roten Turm, April bis Oktober"
+rechtsgrundlage = "Allgemeinverfügung der Stadt Chemnitz"
+quelle = "https://www.chemnitz.de/de/unsere-stadt/ordnung-und-sicherheit/allgemeinverfuegungen/alkohol_gegenstaende_innenstadt"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt"
+text = "In den Grünanlagen Am Wall, Johannisplatz und Park am Roten Turm verbietet die Stadt von April bis Oktober Alkohol, Cannabis nicht."
+
+[[regel]]
+id = "chemnitz-weihnachtsmarkt"
+ort = "chemnitz"
+art = "weihnachtsmarkt"
+titel = "Weihnachtsmarkt: Marktsatzung ohne Cannabisregel"
+verbot = ["keine"]
+wann = "Weihnachtsmarkt auf Markt und Neumarkt"
+rechtsgrundlage = "Marktsatzung der Stadt Chemnitz"
+quelle = "https://d2vw8mc5mcb3gm.cloudfront.net/fileadmin/chemnitz/media/rathaus/satzungen/72_100.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt"
+text = "Der Weihnachtsmarkt steht auf Markt und Neumarkt; seine Marktsatzung sagt zu Cannabis und Rauchen nichts."
+
+[[regel]]
+id = "chemnitz-tu-hausordnung"
+ort = "chemnitz"
+art = "hochschule"
+titel = "TU Chemnitz: Hausordnung"
+verbot = ["rauchen"]
+wann = "in den Gebäuden der Hochschule"
+rechtsgrundlage = "Hausordnung der TU Chemnitz"
+quelle = "https://www.tu-chemnitz.de/verwaltung/studentenamt/abt11/ordnungen/2026/AB_2026_10_2.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-und-stadion"
+text = "Die Hausordnung der TU Chemnitz hat keine Regel zu Cannabis und verbietet das Rauchen nur in Gebäuden."
+
+[[regel]]
+id = "chemnitz-stadion-polizeiverordnung"
+ort = "chemnitz"
+art = "stadion"
+titel = "Stadion an der Gellertstraße: Polizeiverordnung für Spieltage"
+verbot = ["keine"]
+wann = "an Spieltagen im Stadion an der Gellertstraße"
+rechtsgrundlage = "Polizeiverordnung der Stadt Chemnitz"
+quelle = "https://d2vw8mc5mcb3gm.cloudfront.net/fileadmin/chemnitz/media/rathaus/satzungen/32_110.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-und-stadion"
+text = "Wer erheblich unter dem Einfluss von Alkohol oder Drogen steht, darf nicht ins Stadion; Cannabis nennt die Polizeiverordnung nicht."
+
+[[regel]]
+id = "land-brandenburg-nichtraucher-spielplatz"
+ort = "land:brandenburg"
+art = "landesrecht"
+titel = "Brandenburg: Rauchverbot auf Spielplätzen"
+verbot = ["rauchen"]
+wann = "auf ausgewiesenen Spielplätzen"
+rechtsgrundlage = "Brandenburgisches Nichtraucherschutzgesetz (BbgNiRSchG)"
+quelle = "https://bravors.brandenburg.de/gesetze/bbgnirschg"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Auf ausgewiesenen Spielplätzen verbietet das Nichtraucherschutzgesetz des Landes das Rauchen von Tabak, also auch von Joints mit Tabak."
+
+[[regel]]
+id = "potsdam-stiftungsanlagen"
+ort = "potsdam"
+art = "park"
+titel = "Schlösserstiftung: Parkordnung der Schlossparks"
+verbot = ["keine"]
+wann = "Park Sanssouci, Neuer Garten und Park Babelsberg, offen von 8 Uhr bis zur Dämmerung"
+rechtsgrundlage = "Stiftungsanlagenverordnung der Schlösserstiftung"
+quelle = "https://www.spsg.de/fileadmin/user_upload/SPSG_Stiftungsanlagenverordnung.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "sanssouci-und-die-schlossparks"
+text = "Die Parkordnung der Schlösserstiftung verbietet Feuer, Grillen, Musik und das Liegen außerhalb der freigegebenen Wiesen; zu Rauchen und Cannabis sagt sie nichts."
+
+[[regel]]
+id = "potsdam-uni-hausordnung"
+ort = "potsdam"
+art = "hochschule"
+titel = "Universität Potsdam: Hausordnung"
+verbot = ["keine"]
+wann = "Campus der Universität, u. a. Am Neuen Palais"
+rechtsgrundlage = "Hausordnung der Universität Potsdam"
+quelle = "https://www.uni-potsdam.de/fileadmin/projects/ambek/Amtliche_Bekanntmachungen/2025/Ausgabe_14/ambek-2025-14-557-559.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-und-stadion"
+text = "Die Hausordnung wiederholt für Flächen um Sportanlagen, Spielplätze und Kita nur das Gesetz."
+
+[[regel]]
+id = "potsdam-stadionordnung"
+ort = "potsdam"
+art = "stadion"
+titel = "Karl-Liebknecht-Stadion: Stadionordnung"
+verbot = ["keine"]
+wann = "im Karl-Liebknecht-Stadion"
+rechtsgrundlage = "Stadionordnung von 2012"
+quelle = "https://babelsberg03.de/documents/359/20f7d37a-b4b2-4f2a-b9ec-bd7dd9b457a7.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-und-stadion"
+text = "Die Stadionordnung von 2012 nennt Cannabis nicht; wer erkennbar unter Drogen steht und ein Risiko ist, kann abgewiesen werden."
+
+[[regel]]
+id = "land-brandenburg-zustaendigkeit"
+ort = "land:brandenburg"
+art = "zustaendigkeit"
+titel = "Brandenburg: Landesamt ahndet Verstöße"
+verbot = ["keine"]
+wann = "bei Verstößen gegen die Konsumverbote"
+rechtsgrundlage = "Brandenburgische KCanG-Zuständigkeitsverordnung"
+quelle = "https://bravors.brandenburg.de/verordnungen/bbgkcangzv"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "In Brandenburg ahndet nicht die Stadt Verstöße gegen die Konsumverbote, sondern das Landesamt für Arbeitsschutz, Verbraucherschutz und Gesundheit."
+
+[[regel]]
+id = "land-brandenburg-bussgeld"
+ort = "land:brandenburg"
+art = "bussgeld"
+titel = "Brandenburg: Bußgeld bei Verstoß gegen § 5 Abs. 2 KCanG"
+verbot = ["keine"]
+wann = "bei Konsum in Verbotszonen"
+rechtsgrundlage = "Bußgeldkatalog Brandenburg (MSGIV)"
+quelle = "https://msgiv.brandenburg.de/sixcms/media.php/9/183_24_MSGIV_Konsumcannabisgesetz_Bussgeldkatalog_20241106.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Ein Verstoß gegen § 5 Abs. 2 kostet in Brandenburg 50 bis 500 Euro, in Gegenwart von Minderjährigen 300 bis 1.000 Euro."
+
+[[regel]]
+id = "schwerin-satzung-spielanlagen"
+ort = "schwerin"
+art = "spielplatz"
+titel = "Spielanlagen: Alkohol und Rauchen"
+verbot = ["rauchen"]
+wann = "auf Spielanlagen"
+rechtsgrundlage = "Straßen- und Grünflächensatzung der Stadt Schwerin, § 14"
+quelle = "https://bis.schwerin.de/vo0050.asp?__kvonr=11144"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf Spielanlagen verbietet die Straßen- und Grünflächensatzung der Stadt Alkohol und Rauchen, bis zu 5.000 Euro."
+
+[[regel]]
+id = "land-mecklenburg-vorpommern-zustaendigkeit"
+ort = "land:mecklenburg-vorpommern"
+art = "zustaendigkeit"
+titel = "Mecklenburg-Vorpommern: Städte sind zuständig"
+verbot = ["keine"]
+wann = "bei Verstößen gegen die Konsumverbote"
+rechtsgrundlage = "KCanG-Zuständigkeitsverordnung Mecklenburg-Vorpommern"
+quelle = "https://umwelt-online.de/recht/lebensmt/laender/mv/kcangzust.htm"
+stand = 2026-11-27
+sicherheit = "mittel"
+text = "In Mecklenburg-Vorpommern ist die Stadt für Verstöße gegen die Konsumverbote zuständig. Die Beträge im Bußgeldkatalog des Landes sind nicht belegt; das Gesetz erlaubt bis zu 30.000 Euro."
+
+[[regel]]
+id = "land-schleswig-holstein-nichtraucher-spielplatz"
+ort = "land:schleswig-holstein"
+art = "landesrecht"
+titel = "Schleswig-Holstein: Rauchverbot auf Spielplätzen"
+verbot = ["rauchen"]
+wann = "auf Spielplätzen"
+rechtsgrundlage = "Nichtraucherschutzgesetz Schleswig-Holstein"
+quelle = "https://www.umwelt-online.de/recht/arbeitss/arbeitsrecht/laender/sh/nichtrauchg.htm"
+stand = 2026-11-27
+sicherheit = "mittel"
+text = "Auf Spielplätzen verbietet das Nichtraucherschutzgesetz des Landes das Rauchen von Tabak, also auch von Joints mit Tabak."
+
+[[regel]]
+id = "kiel-holstenplatz-sandkiste"
+ort = "kiel"
+art = "spielplatz"
+titel = "Holstenplatz: betreute Sandkiste"
+verbot = ["rauchen"]
+wann = "im Umfeld der Sandkiste auf dem Holstenplatz, Mai bis September"
+rechtsgrundlage = "Angabe der Stadt Kiel"
+quelle = "https://www.kiel.de/de/politik_verwaltung/service/_leistung.php?id=10237972"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt"
+text = "Auf dem Holstenplatz steht von Mai bis September eine betreute Sandkiste; in ihrem Umfeld gilt nach Angabe der Stadt ein „generelles Rauchverbot“."
+
+[[regel]]
+id = "kiel-holstein-stadion"
+ort = "kiel"
+art = "stadion"
+titel = "Holstein-Stadion: Cannabis mitführen verboten"
+verbot = ["mitfuehren"]
+wann = "im Holstein-Stadion"
+rechtsgrundlage = "Stadionordnung Holstein-Stadion 2025/26"
+quelle = "https://www.holstein-kiel.de/wp-content/uploads/2025/09/Stadionordnung_Holstein-Stadion_2025-26_WEB6.0.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-stadion-und-kieler-woche"
+text = "Im Holstein-Stadion verbietet die Stadionordnung, Cannabis mitzuführen."
+
+[[regel]]
+id = "land-schleswig-holstein-zustaendigkeit"
+ort = "land:schleswig-holstein"
+art = "zustaendigkeit"
+titel = "Schleswig-Holstein: Städte sind zuständig"
+verbot = ["keine"]
+wann = "bei Verstößen gegen die Konsumverbote"
+rechtsgrundlage = "KCanG-Zuständigkeitsverordnung Schleswig-Holstein"
+quelle = "https://umwelt-online.de/recht/lebensmt/laender/sh/kcangzust.htm"
+stand = 2026-11-27
+sicherheit = "mittel"
+text = "In Schleswig-Holstein ist die Stadt für Verstöße gegen die Konsumverbote zuständig. Die Beträge im Bußgeldkatalog des Landes sind nicht belegt; das Gesetz erlaubt bis zu 30.000 Euro."
+
+[[regel]]
+id = "land-schleswig-holstein-rauchverbot-gebaeude"
+ort = "land:schleswig-holstein"
+art = "landesrecht"
+titel = "Schleswig-Holstein: gerauchtes Cannabis in Gebäuden verboten"
+verbot = ["rauchen"]
+wann = "in Gebäuden wie Gaststätten, Behörden und Hochschulen, seit Oktober 2026"
+rechtsgrundlage = "Gesetzesänderung Schleswig-Holstein"
+quelle = "https://www.umwelt-online.de/recht/arbeitss/arbeitsrecht/laender/sh/z26_0088.htm"
+stand = 2026-11-27
+sicherheit = "mittel"
+text = "Seit Oktober 2026 ist gerauchtes Cannabis in Schleswig-Holstein in Gebäuden wie Gaststätten, Behörden und Hochschulen verboten."
+
+[[regel]]
+id = "braunschweig-park-gruenanlagensatzung"
+ort = "braunschweig"
+art = "spielplatz"
+titel = "Spielflächen: Rauchen und Alkohol"
+verbot = ["rauchen"]
+wann = "auf allen Spielflächen, auch Bolz- und Jugendplätzen, offen von 7 bis 22 Uhr"
+rechtsgrundlage = "Park- und Grünanlagensatzung der Stadt Braunschweig"
+quelle = "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/3_03_Park-und-Gruenanlagensatzung.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf allen Spielflächen verbietet die Park- und Grünanlagensatzung, zu rauchen und Alkohol zu trinken; ein Verstoß kostet bis zu 5.000 Euro."
+
+[[regel]]
+id = "braunschweig-rathauskolonnaden"
+ort = "braunschweig"
+art = "sondergebiet"
+titel = "Rathauskolonnaden am Bohlweg: Alkoholverbot abends"
+verbot = ["keine"]
+wann = "Rathauskolonnaden am Bohlweg, abends"
+rechtsgrundlage = "Allgemeinverfügung der Stadt Braunschweig, 2023"
+quelle = "https://www.braunschweig.de/politik_verwaltung/bekanntmachungen/oeffentliche/2023-03-24_allgemeinverfuegung_alkoholverbot_bohlweg.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt"
+text = "An den Rathauskolonnaden am Bohlweg verbietet die Stadt abends Alkohol, Cannabis nicht."
+
+[[regel]]
+id = "braunschweig-eintracht-stadion"
+ort = "braunschweig"
+art = "stadion"
+titel = "Eintracht-Stadion: Cannabis mitführen verboten"
+verbot = ["mitfuehren"]
+wann = "im Eintracht-Stadion"
+rechtsgrundlage = "Stadionordnung der Stadt Braunschweig"
+quelle = "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/index.php"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-und-eintracht-stadion"
+text = "Im Eintracht-Stadion verbietet die Stadionordnung der Stadt, Cannabis mitzuführen."
+
+[[regel]]
+id = "braunschweig-waffenverbotszone"
+ort = "braunschweig"
+art = "sondergebiet"
+titel = "Waffenverbotszone Friedrich-Wilhelm-Viertel"
+verbot = ["keine"]
+wann = "im Friedrich-Wilhelm-Viertel"
+rechtsgrundlage = "Verordnung über die Waffenverbotszone der Stadt Braunschweig"
+quelle = "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/3_18_Waffenverbotszone.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "was-sonst-noch-gilt"
+text = "Die Waffenverbotszone im Friedrich-Wilhelm-Viertel regelt Cannabis nicht."
+
+[[regel]]
+id = "goettingen-verordnung-spielplaetze"
+ort = "goettingen"
+art = "spielplatz"
+titel = "Spiel- und Bolzplätze: Rauchen und Alkohol"
+verbot = ["rauchen"]
+wann = "auf Spiel- und Bolzplätzen"
+rechtsgrundlage = "Verordnung über die öffentliche Sicherheit der Stadt Göttingen, § 5"
+quelle = "https://www.goettingen.de/portal/dokumenteplus-900000277-25480.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf Spiel- und Bolzplätzen verbietet eine Verordnung der Stadt, zu rauchen und Alkohol zu trinken, bis zu 5.000 Euro."
+
+[[regel]]
+id = "goettingen-hawk-hausordnung"
+ort = "goettingen"
+art = "hochschule"
+titel = "HAWK: Hausordnung"
+verbot = ["konsum"]
+wann = "bei Hochschulveranstaltungen auf dem Gelände der HAWK"
+rechtsgrundlage = "Hausordnung der HAWK, 2024"
+quelle = "https://www.hawk.de/sites/default/files/2024-04/rlhausr_z_00_hausordnung_hawk_2024_0.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-und-hawk"
+text = "Die HAWK verbietet bei Hochschulveranstaltungen auf ihrem Gelände Drogen und andere berauschende Mittel."
+
+[[regel]]
+id = "osnabrueck-gruenflaechensatzung-spielplaetze"
+ort = "osnabrueck"
+art = "spielplatz"
+titel = "Sand- und Gerätespielplätze: Alkohol, Rauchen, Drogen"
+verbot = ["konsum", "rauchen"]
+wann = "auf Sand- und Gerätespielplätzen"
+rechtsgrundlage = "Grünflächensatzung der Stadt Osnabrück"
+quelle = "https://demokratisch.osnabrueck.de/fileadmin/demokratisch/Ortsrecht/VIII_Oeffentliche_Einrichtungen/VIII_6.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf Sand- und Gerätespielplätzen verbietet die Grünflächensatzung Alkohol, Rauchen „sowie den Konsum von Drogen aller Art“, bis zu 5.000 Euro."
+
+[[regel]]
+id = "osnabrueck-alkoholverordnung"
+ort = "osnabrueck"
+art = "sondergebiet"
+titel = "Südliche Innenstadt: Alkohol und Waffen"
+verbot = ["keine"]
+wann = "südliche Innenstadt, rund um die Uhr"
+rechtsgrundlage = "Alkoholverordnung der Stadt Osnabrück"
+quelle = "https://demokratisch.osnabrueck.de/fileadmin/demokratisch/Ortsrecht/III_Ordnungsangelegenheiten/III_6.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "innenstadt"
+text = "In der südlichen Innenstadt verbietet die Stadt rund um die Uhr Alkohol und Waffen, Cannabis nicht."
+
+[[regel]]
+id = "osnabrueck-hochschule-hausordnung"
+ort = "osnabrueck"
+art = "hochschule"
+titel = "Hochschule Osnabrück: Campus- und Hausordnung"
+verbot = ["konsum"]
+wann = "auf allen Flächen der Hochschule, auch draußen"
+rechtsgrundlage = "Campus- und Hausordnung der Hochschule Osnabrück"
+quelle = "https://www.hs-osnabrueck.de/fileadmin/Amtsblatt/Allgemein/Campus-und-Hausordnung-18-06-2020.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschulen"
+text = "Die Hochschule Osnabrück verbietet auf allen ihren Flächen, auch draußen, den „Konsum psychoaktiver Drogen jeder Art“."
+
+[[regel]]
+id = "osnabrueck-maiwoche"
+ort = "osnabrueck"
+art = "volksfest"
+titel = "Maiwoche: kein eigenes Cannabisverbot"
+verbot = ["keine"]
+wann = "Maiwoche, Familienfest; Herrenteichswall wegen naher Schulen"
+rechtsgrundlage = "Angabe der Stadt laut Presse (HASEPOST, Mai 2024)"
+quelle = "https://hasepost.de/kiffen-auf-der-osnabruecker-maiwoche-erlaubt-oder-verboten-471082/"
+stand = 2026-11-27
+sicherheit = "mittel"
+anker = "innenstadt"
+text = "Für die Maiwoche gibt es kein eigenes Cannabisverbot. Die Stadt rät, auf dem Familienfest ganz darauf zu verzichten, und nennt den Herrenteichswall wegen der nahen Schulen als Verbotsbereich."
+
+[[regel]]
+id = "aachen-spielplatzsatzung"
+ort = "aachen"
+art = "spielplatz"
+titel = "Spiel- und Bolzplätze: Alkohol „oder Drogen“"
+verbot = ["keine"]
+wann = "auf allen öffentlichen Spiel- und Bolzplätzen"
+rechtsgrundlage = "Spielplatzsatzung der Stadt Aachen von 1998"
+quelle = "https://www.aachen.de/in-aachen-leben/politik-und-verwaltung/stadtrecht/kinder-jugend-schule-und-kultur/512.pdf?cid=4eg"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf allen öffentlichen Spiel- und Bolzplätzen verbietet die Spielplatzsatzung der Stadt von 1998 Alkohol „oder Drogen“; Cannabis nennt sie nicht."
+
+[[regel]]
+id = "aachen-tivoli-stadionordnung"
+ort = "aachen"
+art = "stadion"
+titel = "Tivoli: Stadionordnung"
+verbot = ["konsum", "mitfuehren"]
+wann = "im Tivoli"
+rechtsgrundlage = "Stadionordnung Tivoli"
+quelle = "https://www.alemannia-aachen.de/tivoli/stadionordnung/"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "was-sonst-noch-gilt"
+text = "Im Tivoli verbietet die Stadionordnung Konsum, Besitz und Weitergabe von Cannabis."

@@ -62,6 +62,10 @@ ERLAUBT: dict[tuple[str, str], str] = {
     ("rust/bubatzcore/tests/ogc_repro.rs", "Datum (TT.MM.)"): "Versionsnummern von i_overlay",
     # Quell-URL der Stadt Essen (media.essen.de/media/wwwessende/...), kein lokaler Pfad.
     ("config/fussgaengerzonen.*", "Pfad einer Arbeitsumgebung"): "URL der Stadt Essen",
+    (
+        "regeln/regeln.toml",
+        "Pfad einer Arbeitsumgebung",
+    ): "Quell-URLs der Staedte und Laender (/media/...)",
     # Lokale Vorschau, keine Serveradresse.
     ("Makefile", "Serveradresse"): "127.0.0.1 als Bind-Adresse der Vorschau",
     ("README.md", "Serveradresse"): "127.0.0.1 als Bind-Adresse der Vorschau",
