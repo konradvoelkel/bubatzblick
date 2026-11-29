@@ -10,6 +10,8 @@
 #   unterzeile   eine Zeile unter der H1
 #   zielgruppe   fuer wen die Seite ist (Stub)
 #   inhalt       was dort stehen soll, in drei bis fuenf Zeilen (Stub)
+#   online       nur bei aktiven Seiten: false = Entwurf (noindex, kein canonical, unverlinkt),
+#                true = freigegeben (Konrad); Sitemap und Verlinkung bleiben Handarbeit
 #   aktiv        false = Stub (noindex, unverlinkt). Erst wenn die Seite fertig ist: true setzen,
 #                dann baut der Generator sie nicht mehr; sie ist ab da eine eigene Quelle mit
 #                eigenem Bau (siehe PLAN.md, Abschnitt "Aktivierung").
@@ -51,6 +53,8 @@ inhalt = [
 
 [[seite]]
 pfad = "zusatzverbote/"
+aktiv = true  # gebaut von deploy/bin/build_regeln.py aus regeln/regeln.toml
+online = false
 titel = "Zusätzliche Verbote: Kirmes, Oktoberfest und mehr"
 unterzeile = "Regeln neben § 5 KCanG, die wir bei der Recherche zu den Städten und Ländern gefunden haben."
 zielgruppe = "Alle, die zu einem Fest, Stadion oder Markt wissen wollen, ob dort Cannabis erlaubt ist."
@@ -74,6 +78,8 @@ inhalt = [
 
 [[seite]]
 pfad = "hochschulen/"
+aktiv = true  # gebaut von deploy/bin/build_regeln.py aus regeln/regeln.toml
+online = false
 titel = "Kiffen an Hochschulen"
 unterzeile = "Hausordnungen und Lage der Campus zu den Verbotszonen."
 zielgruppe = "Studierende und Beschäftigte."
@@ -85,6 +91,8 @@ inhalt = [
 
 [[seite]]
 pfad = "stadion/"
+aktiv = true  # gebaut von deploy/bin/build_regeln.py aus regeln/regeln.toml
+online = false
 titel = "Kiffen im Stadion"
 unterzeile = "Was die Stadionordnungen zu Cannabis sagen."
 zielgruppe = "Fußballfans."

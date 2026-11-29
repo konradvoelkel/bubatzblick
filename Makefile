@@ -117,6 +117,7 @@ staedte:
 # Neubau ohne Diff geprueft.
 seiten:
 	deploy/bin/build_seiten.py
+	deploy/bin/build_regeln.py
 
 # Keine Entwicklungsspuren im Baum (Datumsangaben, interne Verweise, Pfade).
 check-publishable:

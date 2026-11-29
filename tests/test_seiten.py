@@ -13,11 +13,23 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "deploy" / "bin"))
+import tomllib  # noqa: E402
+
+import build_regeln  # noqa: E402
 import build_seiten  # noqa: E402
 
 
+def _entwuerfe() -> list[str]:
+    """Pfade aller Seiten aus seiten.toml, die noch nicht freigegeben sind (online = false)."""
+    daten = tomllib.loads(build_seiten.QUELLE.read_text(encoding="utf-8"))["seite"]
+    return [s["pfad"] for s in daten if not s.get("online")]
+
+
 def _stubs() -> list[tuple[str, pathlib.Path]]:
-    return [(pfad, build_seiten.ziel(pfad)[0]) for pfad, _ in build_seiten.seiten()]
+    pfade = [p for p, _ in build_seiten.seiten()]
+    pfade += [p for p in _entwuerfe() if p not in pfade]
+    pfade += [p for p in build_regeln.alle() if p not in pfade]
+    return [(pfad, build_seiten.ziel(pfad)[0]) for pfad in pfade]
 
 
 def test_stubs_sind_aktuell_und_noindex() -> None:
@@ -61,3 +73,14 @@ def test_stubs_sind_von_keiner_seite_verlinkt() -> None:
             # /stadt/<slug> kommt in Landesseiten vor, nicht umgekehrt; hier zaehlen nur Treffer
             # auf die Pfade der Stubs selbst
             assert not rx.search(text), f"{datei.relative_to(ROOT)} verlinkt {pfad}"
+
+
+def test_regelseiten_sind_aktuell_und_entwurf() -> None:
+    seiten = build_regeln.alle()
+    assert set(seiten) == {"zusatzverbote/", "hochschulen/", "stadion/"}
+    for pfad, text in seiten.items():
+        datei, _ = build_seiten.ziel(pfad)
+        assert datei.read_text(encoding="utf-8") == text, f"{pfad}: make seiten ausfuehren"
+        if pfad in _entwuerfe():
+            assert 'content="noindex"' in text and "canonical" not in text, pfad
+        assert "keinen Anspruch auf Vollständigkeit oder Aktualität" in text, pfad
