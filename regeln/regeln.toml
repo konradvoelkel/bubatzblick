@@ -1,0 +1,169 @@
+# Regeln neben § 5 KCanG, eine Quelle fuer /zusatzverbote/, /hochschulen/, /stadion/, die
+# Landesseiten und den Kasten "Weitere Regeln" auf den Staedteseiten (Plan: lokaler Seitenplan).
+# Geprueft von tests/test_regeln.py. Hier steht nur, was die Staedteseiten schon belegen: reine
+# Umformung, keine neue Recherche. Aktueller Stand: Pilot mit Freiburg und Magdeburg.
+#
+#   id              Stadtslug-Kurzname, eindeutig
+#   ort             Staedteslug, "land:<slug>" fuer Landesrecht (Slugs wie in seiten/seiten.toml)
+#   art             volksfest | weihnachtsmarkt | stadion | hochschule | park | spielplatz
+#                   | landesrecht | sondergebiet | bussgeld | zustaendigkeit
+#   titel           kurze Ueberschrift der Regel
+#   verbot          Liste aus: konsum | mitfuehren | rauchen | aufenthalt | keine (Regel ohne Verbot)
+#   wann            wann/wo die Regel gilt, kurz
+#   rechtsgrundlage Satzung, Hausordnung, Verordnung
+#   quelle          https-Adresse des Belegs
+#   stand           Datum der Recherche (JJJJ-MM-TT)
+#   sicherheit      hoch (Amtstext) | mittel (Presse, Angabe Dritter) | niedrig
+#   anker           Abschnitt auf der Staedteseite, in dem die Regel steht (nur bei Staedten)
+#   text            ein bis zwei Saetze, wie sie in Listen stehen
+
+[[regel]]
+id = "freiburg-polizeiverordnung-spielplatz"
+ort = "freiburg-im-breisgau"
+art = "spielplatz"
+titel = "Rauchen auf Spielplätzen"
+verbot = ["rauchen"]
+wann = "auf Spielplätzen der Stadt"
+rechtsgrundlage = "Polizeiverordnung und Parkanlagensatzung der Stadt Freiburg"
+quelle = "https://www.freiburg.de/pb/site/Freiburg/get/documents_E-395028700/freiburg/daten/ortsrecht/06%20Oeffentliche%20Ordnung/OrtsR_06_01.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Auf Spielplätzen verbieten die Polizeiverordnung und die Parkanlagensatzung das Rauchen."
+
+[[regel]]
+id = "freiburg-weihnachtsmarkt"
+ort = "freiburg-im-breisgau"
+art = "weihnachtsmarkt"
+titel = "Weihnachtsmarkt: Öffnung bis 21.30 Uhr"
+verbot = ["keine"]
+wann = "Weihnachtsmarkt auf Rathausplatz, Kartoffelmarkt und im Colombipark"
+rechtsgrundlage = "Richtlinien für Märkte und Messen der Stadt Freiburg"
+quelle = "https://www.freiburg.de/pb/site/Freiburg/get/documents_E659363858/freiburg/daten/ortsrecht/16%20Maerkte%20und%20Messen/OrtsR_16_06.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "altstadt"
+text = "Der Markt hat längstens bis 21.30 Uhr offen; nach 20 Uhr endet dort das Verbot der Fußgängerzone."
+
+[[regel]]
+id = "freiburg-universitaet"
+ort = "freiburg-im-breisgau"
+art = "hochschule"
+titel = "Albert-Ludwigs-Universität: Hausordnung"
+verbot = ["konsum", "mitfuehren"]
+wann = "in den Gebäuden und auf dem Gelände"
+rechtsgrundlage = "Hausordnung der Universität, § 8"
+quelle = "https://www.ub.uni-freiburg.de/fileadmin/ub/pdf/rechtliches/ab-2025-22.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-und-stadion"
+text = "Die Hausordnung verbietet Cannabis in den Gebäuden und auf dem Gelände."
+
+[[regel]]
+id = "freiburg-stadion"
+ort = "freiburg-im-breisgau"
+art = "stadion"
+titel = "Europa-Park Stadion: Stadionordnung"
+verbot = ["mitfuehren"]
+wann = "im Stadion"
+rechtsgrundlage = "Stadionverordnung des SC Freiburg"
+quelle = "https://www.scfreiburg.com/stadion/europa-park-stadion/stadionverordnung"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "universitat-und-stadion"
+text = "Verboten ist, „Drogen jeglicher Art“ mitzuführen, „auch Cannabis und Cannabis-Produkte“."
+
+[[regel]]
+id = "freiburg-kirchplatz-waffenverbotszone"
+ort = "freiburg-im-breisgau"
+art = "sondergebiet"
+titel = "Stühlinger Kirchplatz: Waffenverbotszone"
+verbot = ["keine"]
+wann = "seit August 2025"
+rechtsgrundlage = "Verordnung der Stadt Freiburg"
+quelle = "https://www.freiburg.de/pb/2473501.html"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "seepark-stadtgarten-und-dreisam"
+text = "Waffenverbotszone; Alkohol und Cannabis regelt die Verordnung nicht."
+
+[[regel]]
+id = "magdeburg-gruenanlagensatzung"
+ort = "magdeburg"
+art = "spielplatz"
+titel = "Grünanlagensatzung: berauschende Mittel und Rauchen"
+verbot = ["konsum", "rauchen"]
+wann = "auf den öffentlichen Spielplätzen der Stadt"
+rechtsgrundlage = "Grünanlagensatzung der Landeshauptstadt Magdeburg"
+quelle = "https://www.magdeburg.de/loadDocument.phtml?FID=698.23496.1&Ext=PDF"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "woher-die-zonen-kommen"
+text = "Die Satzung verbietet Alkohol „und sonstige berauschende Mittel“ und das Rauchen, bis zu 5.000 Euro."
+
+[[regel]]
+id = "magdeburg-weihnachtsmarkt"
+ort = "magdeburg"
+art = "weihnachtsmarkt"
+titel = "Weihnachtsmarkt am Rathaus"
+verbot = ["konsum"]
+wann = "Weihnachtsmarkt am Rathaus"
+rechtsgrundlage = "Marktordnung, nach Angabe des Veranstalters"
+quelle = "https://www.volksstimme.de/sachsen-anhalt/weihnachtsmaerkte-cannabis-konsum-verbot-3950792"
+stand = 2026-11-27
+sicherheit = "mittel"
+anker = "innenstadt"
+text = "Cannabis zu verkaufen und zu konsumieren ist nach Angabe des Veranstalters untersagt."
+
+[[regel]]
+id = "magdeburg-hochschule"
+ort = "magdeburg"
+art = "hochschule"
+titel = "Hochschule Magdeburg-Stendal: Hausordnung"
+verbot = ["konsum"]
+wann = "auf dem Hochschulgelände"
+rechtsgrundlage = "Hausordnung der Hochschule"
+quelle = "https://www.h2.de/fileadmin/user_upload/2026-07-14_Aushang_Hausordnung.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+anker = "hochschule"
+text = "Die Hausordnung verbietet „den Konsum und den Handel von psychoaktiven Betäubungsmitteln“."
+
+[[regel]]
+id = "land-baden-wuerttemberg-rauchverbote"
+ort = "land:baden-wuerttemberg"
+art = "landesrecht"
+titel = "Rauchverbote seit Juni 2026"
+verbot = ["rauchen"]
+wann = "Spielplätze, Schulgelände, Kita-Grundstücke, Haltestellen, Freibäder, Zoos"
+rechtsgrundlage = "Landesnichtraucherschutzrecht Baden-Württemberg"
+quelle = "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/neue-regeln-fuer-raucherinnen-und-raucher-vom-1-juni-an-1"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Gerauchtes Cannabis ist dort verboten, bis zu 200 Euro."
+
+[[regel]]
+id = "land-sachsen-anhalt-zustaendigkeit"
+ort = "land:sachsen-anhalt"
+art = "zustaendigkeit"
+titel = "Ahndung durch eine Landesbehörde"
+verbot = ["keine"]
+wann = "landesweit"
+rechtsgrundlage = "Beschluss der Landesregierung"
+quelle = "https://presse.sachsen-anhalt.de/wp-content/uploads/pdf/staatskanzlei_10_09_2024_Pressemitteilung_konsumcannabisgesetz-kabinett-legt-zustaendige-behoerde-zur-ahndung-von-ordnungswidrigkeiten-fest.pdf"
+stand = 2026-11-27
+sicherheit = "hoch"
+text = "Nicht die Stadt, sondern eine Landesbehörde ahndet Verstöße; die Landesregierung nennt bis zu 500 Euro, in Gegenwart von Minderjährigen bis zu 1.000 Euro."
+
+[[regel]]
+id = "land-sachsen-anhalt-bussgelder"
+ort = "land:sachsen-anhalt"
+art = "bussgeld"
+titel = "Bußgeldbescheide 2024 bis 2026"
+verbot = ["keine"]
+wann = "August 2024 bis März 2026"
+rechtsgrundlage = "Angabe der Landesregierung (dpa)"
+quelle = "https://www.volksstimme.de/panorama/cannabis-verstosse-18-bussgeldbescheide-in-19-monaten-4211544"
+stand = 2026-11-27
+sicherheit = "mittel"
+text = "In dieser Zeit hat das Land 18 Bußgeldbescheide erlassen, die meisten wegen Konsums an verbotenen Orten."
