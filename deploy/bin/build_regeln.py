@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Listenseiten aus regeln/regeln.toml: /zusatzverbote/, /hochschulen/, /stadion/.
+"""Seiten aus regeln/regeln.toml: /zusatzverbote/, /hochschulen/, /stadion/ (und /erklaerung/).
 
     make seiten        # schreibt viewer/<pfad>/index.html; die CI prueft: Neubau ergibt kein Diff
 
@@ -54,6 +54,8 @@ ABSCHNITTE = [
     ("landesrecht", "Landesrecht", {"landesrecht"}, ""),
 ]
 ZUSTAENDIGKEIT = {"bussgeld", "zustaendigkeit"}
+
+ERKLAERUNG = (ROOT / "seiten" / "erklaerung.html").read_text(encoding="utf-8")
 
 
 def laden() -> tuple[list[dict], dict[str, str], dict[str, str]]:
@@ -277,6 +279,18 @@ def alle() -> dict[str, str]:
             "Sportstätten sind nach § 5 KCanG Verbotsorte. Stadionordnungen gehen oft darüber "
             "hinaus und verbieten schon das Mitführen.",
             "Stadionordnungen zu Cannabis in 42 Städten, mit Quellen. Ohne Gewähr.",
+        )
+    if "erklaerung/" in cfg:
+        out["erklaerung/"] = seite(
+            "erklaerung/",
+            "Die 100-Meter-Regel erklärt: Wo Kiffen verboten ist",
+            "Wo Kiffen nach § 5 KCanG verboten ist: Sichtweite, 100 Meter, Gebäude, "
+            "Fußgängerzone, mit Karten. Einfach erklärt, keine Rechtsauskunft.",
+            "Die 100-Meter-Regel erklärt",
+            "Wo Kiffen nach § 5 KCanG verboten ist, einfach und mit Bildern.",
+            ERKLAERUNG,
+            stand_text(regeln),
+            on("erklaerung/"),
         )
     return out
 

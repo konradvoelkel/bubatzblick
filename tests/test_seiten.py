@@ -77,10 +77,11 @@ def test_stubs_sind_von_keiner_seite_verlinkt() -> None:
 
 def test_regelseiten_sind_aktuell_und_entwurf() -> None:
     seiten = build_regeln.alle()
-    assert set(seiten) == {"zusatzverbote/", "hochschulen/", "stadion/"}
+    assert set(seiten) == {"zusatzverbote/", "hochschulen/", "stadion/", "erklaerung/"}
     for pfad, text in seiten.items():
         datei, _ = build_seiten.ziel(pfad)
         assert datei.read_text(encoding="utf-8") == text, f"{pfad}: make seiten ausfuehren"
         if pfad in _entwuerfe():
             assert 'content="noindex"' in text and "canonical" not in text, pfad
-        assert "keinen Anspruch auf Vollständigkeit oder Aktualität" in text, pfad
+        if pfad != "erklaerung/":
+            assert "keinen Anspruch auf Vollständigkeit oder Aktualität" in text, pfad

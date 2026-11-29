@@ -67,6 +67,8 @@ inhalt = [
 
 [[seite]]
 pfad = "erklaerung/"
+aktiv = true  # gebaut von deploy/bin/build_regeln.py
+online = false
 titel = "Die 100-Meter-Regel erklärt"
 unterzeile = "Wo Kiffen nach § 5 KCanG verboten ist, einfach und mit Bildern."
 zielgruppe = "Konsumierende und Eltern ohne juristische Vorbildung; häufigste Suchfrage."
