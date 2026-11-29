@@ -268,7 +268,7 @@ def rahmen(
 <footer>BubatzBlick – Bubatzkarte 2.0 · Version {version()} ·
 Daten © OpenStreetMap-Mitwirkende (ODbL) · Stand {stand} ·
 <a href="../">Zur Karte</a> · <a href="./">Alle Städte</a> ·
-<a href="../about.html#kontakt-und-impressum">Impressum</a></footer>
+<a href="../impressum/">Impressum</a></footer>
 </body>
 </html>
 """
@@ -629,7 +629,7 @@ Grenzen: © OpenStreetMap-Mitwirkende.</figcaption></figure>
 Stelle einmal, auch wo sich Zonen überlappen; Fußgängerzonen sind nicht eingerechnet. Den Anteil
 für ganz
 Deutschland und je Bundesland nennt die
-<a href="../about.html#zonenflache-je-bundesland">Über-Seite</a>.</p>
+<a href="../technik/#zonenflache-je-bundesland">Über-Seite</a>.</p>
 <h2 id="vorschlaege">Welche Stadt sollen wir noch ausführlicher beschreiben?</h2>
 <p>Für diese Großstädte gibt es noch keine eigene Seite. Ein Klick zählt als Stimme und führt
 gleich zur Karte der Stadt.</p>

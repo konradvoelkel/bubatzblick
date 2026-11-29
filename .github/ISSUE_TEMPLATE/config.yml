@@ -6,5 +6,5 @@ contact_links:
       Das ist eine Datenfrage und wird direkt in OpenStreetMap korrigiert -- nach
       einem Tageszyklus ist die Aenderung auf der Karte.
   - name: Sicherheitsluecke
-    url: https://bubatzblick.de/about.html
+    url: https://bubatzblick.de/impressum/
     about: Bitte nicht als Issue, sondern per E-Mail (siehe SECURITY.md).

@@ -21,6 +21,8 @@
 
 [[seite]]
 pfad = "technik/"
+aktiv = true  # gebaut von deploy/bin/build_about.py aus seiten/technik.md
+online = true
 titel = "Technik: Rechnung, Zahlen und Betrieb"
 unterzeile = "Wie die Zonen berechnet werden, mit welchen Zahlen, und wie die Seite läuft."
 zielgruppe = "Informatik, Geodaten, OpenStreetMap-Gemeinschaft, Journalismus mit Datenblick."
@@ -33,6 +35,8 @@ inhalt = [
 
 [[seite]]
 pfad = "datenschutz/"
+aktiv = true  # gebaut von deploy/bin/build_about.py aus seiten/datenschutz.md
+online = true
 robots = "noindex, nofollow, noai, noimageai"
 titel = "Datenschutz"
 unterzeile = "Was die Seite protokolliert, wozu, und wie lange."
@@ -43,6 +47,8 @@ inhalt = [
 
 [[seite]]
 pfad = "impressum/"
+aktiv = true  # gebaut von deploy/bin/build_about.py aus seiten/impressum.md
+online = true
 robots = "noindex, nofollow, noai, noimageai"
 titel = "Impressum und Kontakt"
 unterzeile = "Wer diese Seite betreibt und wie man uns erreicht."

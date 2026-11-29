@@ -9,9 +9,8 @@ Es gibt genau einen unterstützten Stand: den, der auf
 ## Melden
 
 Bitte **keine** öffentlichen Issues für Sicherheitslücken. Stattdessen eine
-E-Mail an die Kontaktadresse der Über-Seite der Karte
-(https://bubatzblick.de/about.html, Abschnitt „Kontakt und
-Impressum“). Eine Antwort folgt in der Regel innerhalb weniger Tage.
+E-Mail an die Kontaktadresse im Impressum der Karte
+(https://bubatzblick.de/impressum/). Eine Antwort folgt in der Regel innerhalb weniger Tage.
 
 Was dazuzählt: alles, was die ausgelieferte Seite oder die Kacheldaten
 manipulieren könnte (XSS im Viewer, Schwächen in `deploy/`, im

@@ -72,9 +72,15 @@ def test_bedienfeld_schreibt_umlaute() -> None:
 
 
 def test_ueberseite_schreibt_umlaute() -> None:
-    text = _sichtbarer_text((ROOT / "viewer" / "about.html").read_text(encoding="utf-8"))
-    treffer = [m for p in UMSCHRIEBEN for m in re.findall(p, text)]
-    assert not treffer, f"umschriebene Umlaute auf der Ueber-Seite: {sorted(set(treffer))}"
+    for datei in (
+        "about.html",
+        "technik/index.html",
+        "datenschutz/index.html",
+        "impressum/index.html",
+    ):
+        text = _sichtbarer_text((ROOT / "viewer" / datei).read_text(encoding="utf-8"))
+        treffer = [m for p in UMSCHRIEBEN for m in re.findall(p, text)]
+        assert not treffer, f"umschriebene Umlaute in {datei}: {sorted(set(treffer))}"
 
 
 def _js_texte(js: str) -> list[str]:

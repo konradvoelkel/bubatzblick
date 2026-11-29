@@ -66,7 +66,7 @@
            font-size: .9em; }
 </style>
 </head>
-<body>
+<body data-seite="ueber">
 <header><div class="inner">
   <img src="img/sichtfeld-blatt.svg" width="200" height="200" alt="Schematische Karte: ein Spielplatz in der Mitte, die rote Sichtweitenzone zwischen den Häuserblöcken hat die Form eines Hanfblatts">
   <div>
@@ -209,254 +209,6 @@ verboten.</p>
 <figcaption>Quelle: <cite>Konsumcannabisgesetz (KCanG)</cite>, § 5,
 <a href="https://www.gesetze-im-internet.de/kcang/__5.html">gesetze-im-internet.de/kcang/__5.html</a>.</figcaption>
 </figure>
-<h2 id="wie-die-zonen-berechnet-werden">Wie die Zonen berechnet werden</h2>
-<p>Das Gesetz spricht von <strong>Sichtweite</strong>, nicht von Abstand. Die 100 m sind
-eine Obergrenze: Weiter als 100 m vom Eingangsbereich entfernt gilt
-nichts mehr als Sichtweite — näher dran kommt es darauf an, ob man die
-Einrichtung tatsächlich sehen kann. Die Bubatzkarte 2.0 rechnet genau das:</p>
-<ol>
-<li>Aus OpenStreetMap werden alle Einrichtungen der genannten Arten und alle
-   <strong>Gebäudegrundrisse</strong> Deutschlands geladen (rund 500 000 Einrichtungen,
-   knapp 40 Millionen Gebäude).</li>
-<li>Entlang der gesamten Umrisslinie jeder Einrichtung werden alle 0,5 m
-   Beobachterpunkte gesetzt. Weil OpenStreetMap den „Eingangsbereich“
-   meist nicht kennt, gilt die <strong>ganze Kontur</strong> als Eingangsbereich — das
-   macht die Zone eher größer als kleiner.</li>
-<li>Für jeden Punkt wird exakt berechnet, welche Fläche im Umkreis von 100 m
-   von dort aus sichtbar ist, wenn Gebäude die Sicht verdecken. Bäume,
-   Mauern, Zäune, Hecken und Geländeformen werden <strong>nicht</strong> als
-   Sichthindernis gewertet — auch das vergrößert die Zone.</li>
-<li>Die Sichtfelder aller Punkte werden vereinigt, um eine kleine
-   Sicherheitsmarge (0,5 m) nach außen erweitert und mit 2 m Zuschlag für
-   die Lagegenauigkeit der OSM-Daten versehen.</li>
-</ol>
-<p>Das Ergebnis ist bewusst <strong>konservativ</strong>: Wo die Karte weiß ist, ist man
-nach diesem Modell sicher außerhalb der Sichtweite. Wo sie rot ist, <em>kann</em>
-ein Verbot gelten — die Karte kann kein Gebüsch und keinen Bauzaun kennen,
-der die Sicht in Wirklichkeit versperrt.</p>
-<p>Ab Zoomstufe 14 sind die Gebäude selbst aus dem Rot herausgeschnitten:
-Rot endet an der Hauswand. In kleineren Maßstäben sind die Flächen für die
-Darstellung vergröbert (immer nach außen, nie nach innen).</p>
-<p>Das Verfahren folgt der Bachelorarbeit von <strong>Oliver Kleisch</strong>, <cite>2D-Sichtbarkeit
-anhand von Gebäudekonturen aus Openstreetmaps</cite> (Heinrich-Heine-Universität
-Düsseldorf, Juni 2025), <a href="kleisch-2025-2d-sichtbarkeit-osm.pdf">als PDF, 3 MB</a>.</p>
-<h2 id="fur-informatikerinnen-und-informatiker-die-algorithmen">Für Informatikerinnen und Informatiker: die Algorithmen</h2>
-<p>Wer es genauer wissen will — die Berechnung ist freie Software (siehe
-Lizenzen), hier die Bausteine:</p>
-<ul>
-<li><strong>Sichtbarkeitspolygon.</strong> Für jeden Beobachterpunkt wird das
-  <a href="https://de.wikipedia.org/wiki/Sichtbarkeitspolygon">Sichtbarkeitspolygon</a>
-  gegenüber den Gebäudekanten in Reichweite mit einem <strong>Rotationssweep</strong>
-  berechnet (Winkelsortierung der Kanten-Endpunkte, Sweep über den
-  Vollkreis mit einer nach Entfernung geordneten Menge aktiver Kanten,
-  O(n log n) je Punkt). Klassische Referenzen: D. T. Lee, <cite lang="en">Visibility of a
-  simple polygon</cite>, Computer Vision, Graphics, and Image Processing 22
-  (1983); T. Asano, <cite lang="en">An efficient algorithm for finding the visibility
-  polygon for a polygonal region with holes</cite>, IEICE Transactions E68
-  (1985); P. J. Heffernan, J. S. B. Mitchell, <cite lang="en">An optimal algorithm for
-  computing visibility in the plane</cite>, SIAM Journal on Computing 24 (1995).
-  Die Bachelorarbeit verwendet die <i lang="en">triangular expansion</i> (F. Bungiu,
-  M. Hemmer, J. Hershberger, K. Huang, A. Kröller, <cite lang="en">Efficient computation
-  of visibility polygons</cite>, <a href="https://arxiv.org/abs/1403.3905">arXiv:1403.3905</a>,
-  2014, in CGAL implementiert); der Sweep war für viele Punkte in
-  derselben Szene die einfachere, exakt nachrechenbare Wahl.</li>
-<li><strong>Hindernissuche.</strong> Die knapp 40 Millionen Gebäude liegen nach
-  1-km-Kacheln sortiert auf der Platte; je Rechenzelle wird nur gelesen, was
-  in ihrem Suchkasten liegt. Je Einrichtung werden alle Grundrisse im Umkreis
-  von 102 m geholt und verschmolzen. So kommt die Rechnung für ganz
-  Deutschland mit 8 GB Arbeitsspeicher aus.</li>
-<li><strong>Vereinigung und Marge.</strong> Die Punktpolygone werden mit exakter
-  Ganzzahlarithmetik vereinigt
-  (<a href="https://en.wikipedia.org/wiki/Boolean_operations_on_polygons">Boolesche Operationen auf Polygonen</a>,
-  Rust-Bibliothek <a href="https://github.com/iShape-Rust/iOverlay">iOverlay</a>); die
-  Sicherheitsmarge ist eine
-  <a href="https://de.wikipedia.org/wiki/Minkowski-Summe">Minkowski-Summe</a> mit
-  einem 200-Eck als Kreis. Fließkomma-Rundung, die Löcher „zuschmiert“
-  oder Flächen verliert, gibt es dadurch nicht.</li>
-<li><strong>Konservativität als Test.</strong> Die Zusicherungen — Zone enthält die
-  Quelle und den gebäudefreien Kreis, deckt eine vierfach dichtere
-  Abtastung ab, wird durch zusätzliche Hindernisse nie größer, ist
-  deterministisch bis aufs Byte und invariant unter Drehung/Verschiebung —
-  sind automatisierte Tests an eingefrorenen realen Objekten. Ein
-  Ankerobjekt in Düsseldorf muss bei jeder Veröffentlichung dieselbe
-  Fläche ergeben.</li>
-<li><strong>Inkrementell.</strong> Jede Zone trägt einen Inhaltsschlüssel
-  (<a href="https://de.wikipedia.org/wiki/BLAKE_(Hashfunktion)">BLAKE2b</a> über
-  Kontur, Hindernisse in Reichweite und Parameterversion). Beim täglichen
-  Lauf wird nur neu gerechnet, was sich in OpenStreetMap geändert hat —
-  typisch 0,1 % der Objekte; ganze 2-km-Zellen werden per Fingerabdruck
-  übernommen.</li>
-<li><strong>Kacheln.</strong> Die Zonen werden je Zoomstufe <em>einseitig</em> vereinfacht
-  (<a href="https://de.wikipedia.org/wiki/Douglas-Peucker-Algorithmus">Douglas-Peucker</a>
-  plus Puffer, sodass jede Vereinfachung eine Obermenge bleibt), mit
-  <a href="https://github.com/felt/tippecanoe">tippecanoe</a> zu
-  <a href="https://github.com/mapbox/vector-tile-spec">Vektorkacheln</a> gerendert
-  und als eine einzige <a href="https://github.com/protomaps/PMTiles">PMTiles</a>-Datei
-  ausgeliefert, aus der der Browser per HTTP-Range-Anfragen nur die
-  sichtbaren Kacheln liest. Anzeige mit
-  <a href="https://maplibre.org">MapLibre GL JS</a>; die Hintergrundkarte ist ein
-  <a href="https://docs.protomaps.com">Protomaps</a>-Ausschnitt für Deutschland
-  (5,7 GB, Zoom 0–15), ebenfalls eine PMTiles-Datei. Gerechnet wird in ETRS89 / UTM
-  32N (<a href="https://epsg.io/25832">EPSG:25832</a>), metrisch und bundesweit
-  einheitlich.</li>
-</ul>
-<h2 id="zahlen">Zahlen</h2>
-<table>
-<thead>
-<tr>
-<th>Kennzahl</th>
-<th>Wert</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Einrichtungen (Verbotsobjekte)</td>
-<td>496 217</td>
-</tr>
-<tr>
-<td>Gebäudegrundrisse als Hindernisse</td>
-<td>39,6 Millionen</td>
-</tr>
-<tr>
-<td>Beobachterpunkte insgesamt</td>
-<td>rund 190 Millionen (Median 235 je Einrichtung, Kontur rund 96 000 km; gemessen im September 2026)</td>
-</tr>
-<tr>
-<td>Rechenzellen</td>
-<td>52 955 à 2 km × 2 km</td>
-</tr>
-<tr>
-<td>Fläche aller Zonen</td>
-<td>rund 11 400 km², 3,2 % der Fläche Deutschlands (jede Stelle einmal gezählt; je Einrichtung einzeln gezählt, Überlappungen mehrfach, rund 20 000 km²)</td>
-</tr>
-<tr>
-<td>Vollständige Neuberechnung</td>
-<td>4 h 45 min auf dem Server (4 vCPU, 8 GB; zuletzt im Oktober 2026), ~2 h auf 16 Threads</td>
-</tr>
-<tr>
-<td>Tägliche Aktualisierung</td>
-<td>22 min auf dem Server, davon 12 min Rechnen</td>
-</tr>
-<tr>
-<td>Arbeitsspeicher, Spitze</td>
-<td>~5 GB</td>
-</tr>
-<tr>
-<td>Kachelarchiv</td>
-<td>372 MB, Zoom 8–14</td>
-</tr>
-<tr>
-<td>Stand</td>
-<td>täglicher Lauf auf dem Server am 17. November 2026; der heutige Datenstand steht unter „Aktualität“</td>
-</tr>
-</tbody>
-</table>
-<h3 id="zonenflache-je-bundesland">Zonenfläche je Bundesland</h3>
-<p>Wie viel Fläche je Land in Sichtweite einer Einrichtung liegt, jede Stelle
-einmal gezählt, auch wo sich mehrere Zonen überlappen. Fußgängerzonen und
-örtliche Verbote sind nicht enthalten. Die Landesgrenzen stammen aus
-OpenStreetMap, der Anteil bezieht sich auf die amtliche Fläche des Landes
-(<a href="https://www-genesis.destatis.de/datenbank/online/statistic/33111/table/33111-0008">Statistisches Bundesamt, Tabelle 33111-0008</a>).
-Die Stadtstaaten liegen vorn: viele Einrichtungen auf wenig Fläche. Stand:
-Lauf vom 24. November 2026.</p>
-<table>
-<thead>
-<tr>
-<th>Land</th>
-<th style="text-align: right;">Zonen</th>
-<th style="text-align: right;">Anteil an der Landesfläche</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Berlin</td>
-<td style="text-align: right;">205 km²</td>
-<td style="text-align: right;">23,0 %</td>
-</tr>
-<tr>
-<td>Hamburg</td>
-<td style="text-align: right;">125 km²</td>
-<td style="text-align: right;">16,5 %</td>
-</tr>
-<tr>
-<td>Bremen</td>
-<td style="text-align: right;">55 km²</td>
-<td style="text-align: right;">13,2 %</td>
-</tr>
-<tr>
-<td>Nordrhein-Westfalen</td>
-<td style="text-align: right;">2 046 km²</td>
-<td style="text-align: right;">6,0 %</td>
-</tr>
-<tr>
-<td>Saarland</td>
-<td style="text-align: right;">127 km²</td>
-<td style="text-align: right;">4,9 %</td>
-</tr>
-<tr>
-<td>Baden-Württemberg</td>
-<td style="text-align: right;">1 563 km²</td>
-<td style="text-align: right;">4,4 %</td>
-</tr>
-<tr>
-<td>Hessen</td>
-<td style="text-align: right;">804 km²</td>
-<td style="text-align: right;">3,8 %</td>
-</tr>
-<tr>
-<td>Rheinland-Pfalz</td>
-<td style="text-align: right;">645 km²</td>
-<td style="text-align: right;">3,3 %</td>
-</tr>
-<tr>
-<td>Schleswig-Holstein</td>
-<td style="text-align: right;">501 km²</td>
-<td style="text-align: right;">3,2 %</td>
-</tr>
-<tr>
-<td>Sachsen</td>
-<td style="text-align: right;">552 km²</td>
-<td style="text-align: right;">3,0 %</td>
-</tr>
-<tr>
-<td>Bayern</td>
-<td style="text-align: right;">2 039 km²</td>
-<td style="text-align: right;">2,9 %</td>
-</tr>
-<tr>
-<td>Niedersachsen</td>
-<td style="text-align: right;">1 377 km²</td>
-<td style="text-align: right;">2,9 %</td>
-</tr>
-<tr>
-<td>Thüringen</td>
-<td style="text-align: right;">343 km²</td>
-<td style="text-align: right;">2,1 %</td>
-</tr>
-<tr>
-<td>Sachsen-Anhalt</td>
-<td style="text-align: right;">321 km²</td>
-<td style="text-align: right;">1,6 %</td>
-</tr>
-<tr>
-<td>Brandenburg</td>
-<td style="text-align: right;">431 km²</td>
-<td style="text-align: right;">1,5 %</td>
-</tr>
-<tr>
-<td>Mecklenburg-Vorpommern</td>
-<td style="text-align: right;">285 km²</td>
-<td style="text-align: right;">1,2 %</td>
-</tr>
-<tr>
-<td><strong>Deutschland</strong></td>
-<td style="text-align: right;"><strong>11 425 km²</strong></td>
-<td style="text-align: right;"><strong>3,2 %</strong></td>
-</tr>
-</tbody>
-</table>
-<p>Für einzelne Städte gibt es eigene Seiten mit Karte, Parks, Plätzen und den Regeln vor Ort:
-<a href="stadt/">Kiffen in deutschen Städten</a>.</p>
 <h2 id="unterschied-zur-bubatzkarte-2023">Unterschied zur Bubatzkarte (2023)</h2>
 <p>Die <a href="https://bubatzkarte.de">Bubatzkarte</a> (seit Juni 2023) war die
 Inspiration für dieses Projekt; darüber hinaus gibt es keine Verbindung.
@@ -493,71 +245,17 @@ allein die gesetzliche Sichtweite.</p>
   <a href="https://mapcomplete.org">MapComplete</a>. BubatzBlick übernimmt die
   Änderung beim nächsten täglichen Lauf automatisch.</li>
 <li><strong>Die Karte selbst funktioniert nicht richtig?</strong> E-Mail an die Adresse
-  unter „Kontakt“.</li>
+  im <a href="impressum/">Impressum</a>.</li>
 <li><strong>Fehler in der Hintergrundkarte</strong> (Straßen, Namen): ebenfalls
   OpenStreetMap.</li>
 </ul>
-<h2 id="datenschutz">Datenschutz</h2>
-<p>Die Seite setzt keine Cookies, verwendet kein Tracking und keine
-Werbung. Die Seite selbst kommt von einem eigenen Server bei Hetzner
-(Deutschland), Kartendaten und Hintergrundkarte kommen aus einem Speicher
-bei Cloudflare (R2, Rechenzentrum EU); beide verarbeiten dabei als
-Auftragsverarbeiter Ihre IP-Adresse, wie jeder Hoster
-(<a href="https://www.hetzner.com/de/legal/privacy-policy/">Hetzner</a>,
-<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>). Für die Kartendaten bei Cloudflare wird kein Protokoll
-ausgewertet.</p>
-<h3 id="was-der-eigene-server-protokolliert">Was der eigene Server protokolliert</h3>
-<p>Der Server schreibt ein Zugriffsprotokoll. Eine Zeile darin enthält den
-Zeitpunkt, Methode, Host und Protokoll der Anfrage, die angefragte Adresse samt
-allem hinter einem „?“, TLS-Version und Verschlüsselung, Antwortcode, Größe
-und Dauer der Antwort sowie die Kopfzeilen der Anfrage, darunter die
-Browserkennung (User-Agent) und die Seite, von der Sie gekommen sind
-(Referer). Cookies, Anmeldedaten und die Sprachwahl des Browsers werden vor
-dem Schreiben entfernt. Vollständige IP-Adressen enthält das Protokoll
-nicht: die Adresse wird schon beim Schreiben gekürzt (IPv4 auf die ersten drei
-Blöcke, IPv6 auf die ersten 48 Bit), lässt sich also keinem Anschluss mehr
-zuordnen.</p>
-<p>Einmal am Tag wird dieses Protokoll zu Tageszahlen verdichtet und dabei
-geleert — eine Protokollzeile liegt damit höchstens bis zum nächsten Lauf auf
-dem Server, in der Regel weniger als 48 Stunden.</p>
-<p>Die Tageszahlen enthalten <strong>keine</strong> Adressen und keine Browserkennungen, und
-von den Seitenpfaden nur die der Städteseiten. Je Tag bleibt stehen: Zahl der
-Anfragen, Aufrufe der Karte, der Über-Seite und je Stadt der Städteseiten, für
-die Städte ohne eigene Seite die Zahl der Stimmen (je Stadt die
-unterschiedlichen gekürzten Adressen, die über „Welche Stadt sollen wir noch
-ausführlicher beschreiben?“ kamen), Zahl der unterschiedlichen gekürzten
-Adressen als Näherung für „Besucher", Zahl der erkannten Bots, übertragene Bytes, die
-Anzahl der Antworten je Statusklasse und die zehn häufigsten fremden Websites,
-von denen Besucher kamen. Diese Tageszahlen werden nach <strong>400 Tagen</strong> gelöscht,
-damit ein Jahresvergleich möglich bleibt und nicht mehr.</p>
-<p>Daraus entsteht eine kleine Statistikseite für den Betrieb — Laufzeiten der
-Berechnung, Größe des Kartenarchivs, die Tageszahlen von oben. Sie ist nicht
-verlinkt und enthält nichts, was über diese Zahlen hinausgeht.</p>
-<p>Es gibt keine Analysedienste, keine Zählpixel und keine Weitergabe dieser
-Zahlen an Dritte. Beim Laden und Bewegen der Karte wird <strong>nichts</strong> von anderen
-Servern nachgeladen — auch die Hintergrundkarte kommt aus einer eigenen Kopie
-(Protomaps), nicht von openstreetmap.org. Die einzige Ausnahme ist die
-Ortssuche: Wenn Sie einen Suchbegriff eingeben und absenden, geht er zusammen
-mit Ihrer IP-Adresse an den Geocoder Nominatim der OpenStreetMap Foundation
-(nominatim.openstreetmap.org, Vereinigtes Königreich;
-<a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy">Datenschutzerklärung der OSMF</a>).
-Mehr als den Suchbegriff bekommt der Dienst nicht, beim Tippen wird nichts
-gesendet, und wer die Suche nicht benutzt, löst diesen Aufruf nie aus. Der
-Link „In OpenStreetMap ansehen“ im Popup einer Zone ist ein gewöhnlicher Link:
-Er lädt nichts nach, sondern führt erst, wenn Sie ihn anklicken, zu
-openstreetmap.org. Der
-aktuelle Kartenausschnitt steht in der Adresszeile (nach dem <code>#</code>) und wird nur
-übertragen, wenn Sie die Adresse selbst weitergeben. „Mein Standort“ fragt die
-Position nach Ihrer Freigabe über den Browser ab; die Seite sendet sie nirgendwohin.
-Die Karte springt dorthin und lädt die Kacheln für diesen Ausschnitt wie für
-jeden anderen.</p>
 <h2 id="lizenzen-und-weiterverwendung">Lizenzen und Weiterverwendung</h2>
 <ul>
 <li>Kartendaten © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a>,
   <a href="https://opendatacommons.org/licenses/odbl/">ODbL 1.0</a>. Die berechneten
   Verbotszonen sind eine daraus abgeleitete Datenbank und stehen ebenfalls
   unter der ODbL; das vollständige Kachelarchiv gibt es auf Anfrage
-  (Kontakt).</li>
+  (E-Mail an die Adresse im <a href="impressum/">Impressum</a>).</li>
 <li>Die Software (Berechnung und diese Seite) ist freie Software unter der
   <a href="https://www.gnu.org/licenses/agpl-3.0.de.html">AGPL-3.0-or-later</a>; der
   Quellcode liegt auf <a href="https://github.com/konradvoelkel/bubatzblick">GitHub</a>.</li>
@@ -604,18 +302,17 @@ berechnet.</p>
 <h3 id="kann-ich-die-zonen-fur-eigene-zwecke-nutzen">Kann ich die Zonen für eigene Zwecke nutzen?</h3>
 <p>Ja, unter der ODbL (siehe
 Lizenzen); das Archiv gibt es auf Anfrage.</p>
-<h2 id="kontakt-und-impressum">Kontakt und Impressum</h2>
-<p>BubatzBlick (Bubatzkarte 2.0, bubatzblick.de) ist ein nicht-kommerzielles Angebot von</p>
-<p>Konrad Völkel<br>
-Universitätsstr. 1<br>
-40225 Düsseldorf</p>
-<p>E-Mail: <span id="mail">kontakt [at] bubatzblick [punkt] de</span></p>
-<p>Dieses Angebot ist privat und steht in keiner Verbindung zur
-Heinrich-Heine-Universität Düsseldorf; die Anschrift dient allein der
-Erreichbarkeit.</p>
+<h2 id="weitere-seiten">Weitere Seiten</h2>
+<ul>
+<li><a href="technik/">Technik</a>: wie die Zonen berechnet werden, Zahlen und Betrieb.</li>
+<li><a href="datenschutz/">Datenschutz</a>: was der Server protokolliert und was nicht.</li>
+<li><a href="impressum/">Impressum und Kontakt</a>.</li>
+</ul>
 </main>
 <footer>BubatzBlick – Bubatzkarte 2.0 · Version 2.1.0 ·
-Daten © OpenStreetMap-Mitwirkende (ODbL) · <a href="./" class="zur-karte">Zur Karte</a></footer>
+Daten © OpenStreetMap-Mitwirkende (ODbL) · <a href="./" class="zur-karte">Zur Karte</a> ·
+<a href="about.html">Über</a> · <a href="technik/">Technik</a> ·
+<a href="datenschutz/">Datenschutz</a> · <a href="impressum/">Impressum</a></footer>
 <script src="config.js"></script>
 <script src="about.js"></script>
 </body>

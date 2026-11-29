@@ -29,6 +29,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 PAGES = {
     "viewer/index.html": "__SITE_URL__/",
     "viewer/about.html": "__SITE_URL__/about.html",
+    "viewer/technik/index.html": "__SITE_URL__/technik/",
 }
 
 PROPERTIES = [

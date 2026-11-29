@@ -1,14 +1,14 @@
 <!doctype html>
-<!-- Erzeugt aus seiten/seiten.toml durch deploy/bin/build_seiten.py (`make seiten`).
-     Geruest einer geplanten Seite: noindex, nicht verlinkt. Nicht von Hand aendern. -->
+<!-- Erzeugt aus seiten/datenschutz.md durch deploy/bin/build_about.py (`make about`).
+     Nicht von Hand aendern: die CI prueft, dass ein Neubau kein Diff ergibt. -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<title>Datenschutz (in Vorbereitung) | BubatzBlick</title>
+<title>Datenschutz | BubatzBlick</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex, nofollow, noai, noimageai">
-<meta name="description" content="Was die Seite protokolliert, wozu, und wie lange. (in Vorbereitung)">
+<meta name="description" content="Was der Server von BubatzBlick protokolliert, wozu und wie lange.">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
@@ -53,39 +53,6 @@
   a { color: var(--marke); }
   footer { max-width: 42em; margin: 0 auto; padding: 16px 20px; color: var(--text-leise);
            font-size: .9em; }
-
-  .knopf { display: inline-block; margin: .3em .4em .3em 0; }
-  figure.karte img { width: 100%; height: auto; border: 1px solid var(--linie);
-                     border-radius: 4px; }
-  .lead { font-size: 1.12em; }
-  .gross { font-size: 2.4em; font-weight: 700; color: var(--marke-dunkel); line-height: 1.1; }
-  td.zahl, th.zahl { text-align: end; font-variant-numeric: tabular-nums; }
-  .stand { font-size: .9em; opacity: .85; margin-top: .2em; }
-  .tabellennotiz { font-size: .88em; color: var(--text-schwach); margin: .4em 0 1.2em; }
-  .hinweis { font-size: .92em; color: var(--text-schwach);
-             border-inline-start: 4px solid var(--linie); padding: .4em 1em; margin: 1.5em 0; }
-  @media (max-width: 480px) { th, td { padding: 6px 6px; } th.land, td.land { display: none; } }
-  figure.deutschland { margin: 1em auto; max-width: 560px; }
-  svg.deutschland { width: 100%; height: auto; display: block; }
-  svg.deutschland .land { fill: #eef0eb; stroke: #9aa39a; stroke-width: 1; }
-  svg.deutschland .grenze { fill: none; stroke: #b9c0b8; stroke-width: .8; stroke-dasharray: 3 2; }
-  svg.deutschland circle { r: 5; fill: #c0392b; stroke: #fff; stroke-width: 1.5; }
-  svg.deutschland text { font-size: 15px; font-weight: 700; fill: #222; paint-order: stroke;
-                         stroke: #fff; stroke-width: 3.5px; stroke-linejoin: round; }
-  svg.deutschland .anteil { font-weight: 400; fill: #c0392b; }
-  svg.deutschland a:hover circle, svg.deutschland a:focus circle { r: 7; fill: #8e2a20; }
-  svg.deutschland a:hover text, svg.deutschland a:focus text { text-decoration: underline; }
-  ul.grau { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .3em .9em; }
-  ul.grau a { color: var(--text-schwach); text-decoration: none;
-              border-bottom: 1px dotted currentColor; }
-  ul.grau a:hover, ul.grau a:focus { color: var(--marke); }
-  svg.deutschland line { stroke: #8a918a; stroke-width: 1; }
-  /* Auf dem Handy nur die Namen, dafuer groesser; die Anteile stehen in der Tabelle darunter. */
-  @media (max-width: 480px) { svg.deutschland text { font-size: 19px; }
-                              svg.deutschland .anteil { display: none; }
-                              svg.deutschland circle { r: 7; }
-                              svg.deutschland a.ohne-handy text,
-                              svg.deutschland a.ohne-handy line { display: none; } }
 </style>
 </head>
 <body>
@@ -93,17 +60,71 @@
   <div>
     <h1>Datenschutz</h1>
     <p>Was die Seite protokolliert, wozu, und wie lange.</p>
+    <nav><a href="../" class="zur-karte"><span aria-hidden="true">←</span> Zur Karte</a></nav>
   </div>
 </div></header>
 <main>
-<p class="hinweis"><strong>In Vorbereitung.</strong> Diese Seite ist noch nicht fertig.</p>
-<h2>Für wen</h2>
-<p>Alle, die es genau wissen wollen; Pflichtseite.</p>
-<h2>Geplanter Inhalt</h2>
-<ul>
-<li>zieht den Abschnitt „Datenschutz“ aus „Über“ um, Anker bleiben als Weiterleitung erhalten</li>
-</ul>
+
+<p>Was die Seite protokolliert, wozu, und wie lange.</p>
+<p>Die Seite setzt keine Cookies, verwendet kein Tracking und keine
+Werbung. Die Seite selbst kommt von einem eigenen Server bei Hetzner
+(Deutschland), Kartendaten und Hintergrundkarte kommen aus einem Speicher
+bei Cloudflare (R2, Rechenzentrum EU); beide verarbeiten dabei als
+Auftragsverarbeiter Ihre IP-Adresse, wie jeder Hoster
+(<a href="https://www.hetzner.com/de/legal/privacy-policy/">Hetzner</a>,
+<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>). Für die Kartendaten bei Cloudflare wird kein Protokoll
+ausgewertet.</p>
+<h2 id="was-der-eigene-server-protokolliert">Was der eigene Server protokolliert</h2>
+<p>Der Server schreibt ein Zugriffsprotokoll. Eine Zeile darin enthält den
+Zeitpunkt, Methode, Host und Protokoll der Anfrage, die angefragte Adresse samt
+allem hinter einem „?“, TLS-Version und Verschlüsselung, Antwortcode, Größe
+und Dauer der Antwort sowie die Kopfzeilen der Anfrage, darunter die
+Browserkennung (User-Agent) und die Seite, von der Sie gekommen sind
+(Referer). Cookies, Anmeldedaten und die Sprachwahl des Browsers werden vor
+dem Schreiben entfernt. Vollständige IP-Adressen enthält das Protokoll
+nicht: die Adresse wird schon beim Schreiben gekürzt (IPv4 auf die ersten drei
+Blöcke, IPv6 auf die ersten 48 Bit), lässt sich also keinem Anschluss mehr
+zuordnen.</p>
+<p>Einmal am Tag wird dieses Protokoll zu Tageszahlen verdichtet und dabei
+geleert — eine Protokollzeile liegt damit höchstens bis zum nächsten Lauf auf
+dem Server, in der Regel weniger als 48 Stunden.</p>
+<p>Die Tageszahlen enthalten <strong>keine</strong> Adressen und keine Browserkennungen, und
+von den Seitenpfaden nur die der Städteseiten. Je Tag bleibt stehen: Zahl der
+Anfragen, Aufrufe der Karte, der Über-Seite und je Stadt der Städteseiten, für
+die Städte ohne eigene Seite die Zahl der Stimmen (je Stadt die
+unterschiedlichen gekürzten Adressen, die über „Welche Stadt sollen wir noch
+ausführlicher beschreiben?“ kamen), Zahl der unterschiedlichen gekürzten
+Adressen als Näherung für „Besucher", Zahl der erkannten Bots, übertragene Bytes, die
+Anzahl der Antworten je Statusklasse und die zehn häufigsten fremden Websites,
+von denen Besucher kamen. Diese Tageszahlen werden nach <strong>400 Tagen</strong> gelöscht,
+damit ein Jahresvergleich möglich bleibt und nicht mehr.</p>
+<p>Daraus entsteht eine kleine Statistikseite für den Betrieb — Laufzeiten der
+Berechnung, Größe des Kartenarchivs, die Tageszahlen von oben. Sie ist nicht
+verlinkt und enthält nichts, was über diese Zahlen hinausgeht.</p>
+<p>Es gibt keine Analysedienste, keine Zählpixel und keine Weitergabe dieser
+Zahlen an Dritte. Beim Laden und Bewegen der Karte wird <strong>nichts</strong> von anderen
+Servern nachgeladen — auch die Hintergrundkarte kommt aus einer eigenen Kopie
+(Protomaps), nicht von openstreetmap.org. Die einzige Ausnahme ist die
+Ortssuche: Wenn Sie einen Suchbegriff eingeben und absenden, geht er zusammen
+mit Ihrer IP-Adresse an den Geocoder Nominatim der OpenStreetMap Foundation
+(nominatim.openstreetmap.org, Vereinigtes Königreich;
+<a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy">Datenschutzerklärung der OSMF</a>).
+Mehr als den Suchbegriff bekommt der Dienst nicht, beim Tippen wird nichts
+gesendet, und wer die Suche nicht benutzt, löst diesen Aufruf nie aus. Der
+Link „In OpenStreetMap ansehen“ im Popup einer Zone ist ein gewöhnlicher Link:
+Er lädt nichts nach, sondern führt erst, wenn Sie ihn anklicken, zu
+openstreetmap.org. Der
+aktuelle Kartenausschnitt steht in der Adresszeile (nach dem <code>#</code>) und wird nur
+übertragen, wenn Sie die Adresse selbst weitergeben. „Mein Standort“ fragt die
+Position nach Ihrer Freigabe über den Browser ab; die Seite sendet sie nirgendwohin.
+Die Karte springt dorthin und lädt die Kacheln für diesen Ausschnitt wie für
+jeden anderen.</p>
 </main>
-<footer>BubatzBlick · <a href="../">Zur Karte</a> · <a href="../stadt/">Alle Städte</a></footer>
+<footer>BubatzBlick – Bubatzkarte 2.0 · Version 2.1.0 ·
+Daten © OpenStreetMap-Mitwirkende (ODbL) · <a href="../" class="zur-karte">Zur Karte</a> ·
+<a href="../about.html">Über</a> · <a href="../technik/">Technik</a> ·
+<a href="../datenschutz/">Datenschutz</a> · <a href="../impressum/">Impressum</a></footer>
+<script src="../config.js"></script>
+<script src="../about.js"></script>
 </body>
 </html>

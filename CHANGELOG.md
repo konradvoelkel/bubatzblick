@@ -11,6 +11,11 @@ Karte selbst.
 
 ### Hinzugefügt
 
+- Über-Seite geteilt: `/technik/` (Rechnung, Zahlen, Betrieb; in der Sitemap), `/datenschutz/` und
+  `/impressum/` (beide `noindex, nofollow, noai, noimageai`, ohne canonical). Quellen in
+  `seiten/*.md`, Bau durch `deploy/bin/build_about.py`. Alte Anker auf `about.html` leitet
+  `about.js` auf die neuen Seiten weiter; Fuß der Städteseiten, `security.txt` und `SECURITY.md`
+  zeigen auf `/impressum/`.
 - Städteseiten unter `/stadt/<name>` für 42 Städte: die 23 größten (Berlin, Hamburg, München,
   Köln, Frankfurt am Main, Stuttgart, Düsseldorf, Leipzig, Dortmund, Essen, Bremen, Dresden,
   Nürnberg, Hannover, Duisburg, Wuppertal, Bochum, Bielefeld, Bonn, Münster, Mannheim, Karlsruhe,

@@ -1,14 +1,25 @@
 <!doctype html>
-<!-- Erzeugt aus seiten/seiten.toml durch deploy/bin/build_seiten.py (`make seiten`).
-     Geruest einer geplanten Seite: noindex, nicht verlinkt. Nicht von Hand aendern. -->
+<!-- Erzeugt aus seiten/technik.md durch deploy/bin/build_about.py (`make about`).
+     Nicht von Hand aendern: die CI prueft, dass ein Neubau kein Diff ergibt. -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<title>Technik: Rechnung, Zahlen und Betrieb (in Vorbereitung) | BubatzBlick</title>
+<title>Technik: wie BubatzBlick die Verbotszonen berechnet</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<meta name="robots" content="noindex">
-<meta name="description" content="Wie die Zonen berechnet werden, mit welchen Zahlen, und wie die Seite läuft. (in Vorbereitung)">
+<meta name="description" content="Verfahren, Zahlen und Betrieb: wie BubatzBlick aus OpenStreetMap die Sichtweitenzonen nach § 5 KCanG rechnet, mit Rechenzeiten und Zonenfläche je Land.">
+<link rel="canonical" href="__SITE_URL__/technik/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BubatzBlick">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="__SITE_URL__/technik/">
+<meta property="og:title" content="Technik: wie BubatzBlick die Verbotszonen berechnet">
+<meta property="og:description" content="Verfahren, Zahlen und Betrieb: wie BubatzBlick aus OpenStreetMap die Sichtweitenzonen nach § 5 KCanG rechnet, mit Rechenzeiten und Zonenfläche je Land.">
+<meta property="og:image" content="__SITE_URL__/img/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vorschaukarte: ein Spielplatz, dessen rote Sichtweitenzone zwischen den Häuserblöcken die Form eines Hanfblatts hat, daneben der Schriftzug BubatzBlick – Bubatzkarte 2.0, wo Kiffen in Sichtweite verboten ist">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
@@ -53,60 +64,275 @@
   a { color: var(--marke); }
   footer { max-width: 42em; margin: 0 auto; padding: 16px 20px; color: var(--text-leise);
            font-size: .9em; }
-
-  .knopf { display: inline-block; margin: .3em .4em .3em 0; }
-  figure.karte img { width: 100%; height: auto; border: 1px solid var(--linie);
-                     border-radius: 4px; }
-  .lead { font-size: 1.12em; }
-  .gross { font-size: 2.4em; font-weight: 700; color: var(--marke-dunkel); line-height: 1.1; }
-  td.zahl, th.zahl { text-align: end; font-variant-numeric: tabular-nums; }
-  .stand { font-size: .9em; opacity: .85; margin-top: .2em; }
-  .tabellennotiz { font-size: .88em; color: var(--text-schwach); margin: .4em 0 1.2em; }
-  .hinweis { font-size: .92em; color: var(--text-schwach);
-             border-inline-start: 4px solid var(--linie); padding: .4em 1em; margin: 1.5em 0; }
-  @media (max-width: 480px) { th, td { padding: 6px 6px; } th.land, td.land { display: none; } }
-  figure.deutschland { margin: 1em auto; max-width: 560px; }
-  svg.deutschland { width: 100%; height: auto; display: block; }
-  svg.deutschland .land { fill: #eef0eb; stroke: #9aa39a; stroke-width: 1; }
-  svg.deutschland .grenze { fill: none; stroke: #b9c0b8; stroke-width: .8; stroke-dasharray: 3 2; }
-  svg.deutschland circle { r: 5; fill: #c0392b; stroke: #fff; stroke-width: 1.5; }
-  svg.deutschland text { font-size: 15px; font-weight: 700; fill: #222; paint-order: stroke;
-                         stroke: #fff; stroke-width: 3.5px; stroke-linejoin: round; }
-  svg.deutschland .anteil { font-weight: 400; fill: #c0392b; }
-  svg.deutschland a:hover circle, svg.deutschland a:focus circle { r: 7; fill: #8e2a20; }
-  svg.deutschland a:hover text, svg.deutschland a:focus text { text-decoration: underline; }
-  ul.grau { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .3em .9em; }
-  ul.grau a { color: var(--text-schwach); text-decoration: none;
-              border-bottom: 1px dotted currentColor; }
-  ul.grau a:hover, ul.grau a:focus { color: var(--marke); }
-  svg.deutschland line { stroke: #8a918a; stroke-width: 1; }
-  /* Auf dem Handy nur die Namen, dafuer groesser; die Anteile stehen in der Tabelle darunter. */
-  @media (max-width: 480px) { svg.deutschland text { font-size: 19px; }
-                              svg.deutschland .anteil { display: none; }
-                              svg.deutschland circle { r: 7; }
-                              svg.deutschland a.ohne-handy text,
-                              svg.deutschland a.ohne-handy line { display: none; } }
 </style>
 </head>
 <body>
 <header><div class="inner">
   <div>
     <h1>Technik: Rechnung, Zahlen und Betrieb</h1>
-    <p>Wie die Zonen berechnet werden, mit welchen Zahlen, und wie die Seite läuft.</p>
+    <p>Rechnung, Zahlen und Betrieb: wie die Zonen aus OpenStreetMap entstehen.</p>
+    <nav><a href="../" class="zur-karte"><span aria-hidden="true">←</span> Zur Karte</a></nav>
   </div>
 </div></header>
 <main>
-<p class="hinweis"><strong>In Vorbereitung.</strong> Diese Seite ist noch nicht fertig.</p>
-<h2>Für wen</h2>
-<p>Informatik, Geodaten, OpenStreetMap-Gemeinschaft, Journalismus mit Datenblick.</p>
-<h2>Geplanter Inhalt</h2>
+
+<p>Wie BubatzBlick die Verbotszonen aus OpenStreetMap berechnet, mit welchen Zahlen und wie die Seite läuft.
+Was die Zonen rechtlich bedeuten, steht auf der <a href="../about.html">Über-Seite</a>; Datenschutz und Kontakt haben
+eigene Seiten (<a href="../datenschutz/">Datenschutz</a>, <a href="../impressum/">Impressum</a>).</p>
+<h2 id="wie-die-zonen-berechnet-werden">Wie die Zonen berechnet werden</h2>
+<p>Das Gesetz spricht von <strong>Sichtweite</strong>, nicht von Abstand. Die 100 m sind
+eine Obergrenze: Weiter als 100 m vom Eingangsbereich entfernt gilt
+nichts mehr als Sichtweite — näher dran kommt es darauf an, ob man die
+Einrichtung tatsächlich sehen kann. Die Bubatzkarte 2.0 rechnet genau das:</p>
+<ol>
+<li>Aus OpenStreetMap werden alle Einrichtungen der genannten Arten und alle
+   <strong>Gebäudegrundrisse</strong> Deutschlands geladen (rund 500 000 Einrichtungen,
+   knapp 40 Millionen Gebäude).</li>
+<li>Entlang der gesamten Umrisslinie jeder Einrichtung werden alle 0,5 m
+   Beobachterpunkte gesetzt. Weil OpenStreetMap den „Eingangsbereich“
+   meist nicht kennt, gilt die <strong>ganze Kontur</strong> als Eingangsbereich — das
+   macht die Zone eher größer als kleiner.</li>
+<li>Für jeden Punkt wird exakt berechnet, welche Fläche im Umkreis von 100 m
+   von dort aus sichtbar ist, wenn Gebäude die Sicht verdecken. Bäume,
+   Mauern, Zäune, Hecken und Geländeformen werden <strong>nicht</strong> als
+   Sichthindernis gewertet — auch das vergrößert die Zone.</li>
+<li>Die Sichtfelder aller Punkte werden vereinigt, um eine kleine
+   Sicherheitsmarge (0,5 m) nach außen erweitert und mit 2 m Zuschlag für
+   die Lagegenauigkeit der OSM-Daten versehen.</li>
+</ol>
+<p>Das Ergebnis ist bewusst <strong>konservativ</strong>: Wo die Karte weiß ist, ist man
+nach diesem Modell sicher außerhalb der Sichtweite. Wo sie rot ist, <em>kann</em>
+ein Verbot gelten — die Karte kann kein Gebüsch und keinen Bauzaun kennen,
+der die Sicht in Wirklichkeit versperrt.</p>
+<p>Ab Zoomstufe 14 sind die Gebäude selbst aus dem Rot herausgeschnitten:
+Rot endet an der Hauswand. In kleineren Maßstäben sind die Flächen für die
+Darstellung vergröbert (immer nach außen, nie nach innen).</p>
+<p>Das Verfahren folgt der Bachelorarbeit von <strong>Oliver Kleisch</strong>, <cite>2D-Sichtbarkeit
+anhand von Gebäudekonturen aus Openstreetmaps</cite> (Heinrich-Heine-Universität
+Düsseldorf, Juni 2025), <a href="../kleisch-2025-2d-sichtbarkeit-osm.pdf">als PDF, 3 MB</a>.</p>
+<h2 id="fur-informatikerinnen-und-informatiker-die-algorithmen">Für Informatikerinnen und Informatiker: die Algorithmen</h2>
+<p>Wer es genauer wissen will — die Berechnung ist freie Software (siehe
+<a href="../about.html#lizenzen-und-weiterverwendung">Lizenzen</a>), hier die Bausteine:</p>
 <ul>
-<li>Verfahren: Extraktion, Sichtweite, Hindernisse, Fußgängerzonen, Sonderzonen</li>
-<li>Zahlen: Objekte je Art, Fläche je Bundesland, Rechenzeiten, Dateigrößen</li>
-<li>Betrieb: Tageslauf, Datenstand, Server, Kosten, Messwerte</li>
-<li>zieht aus „Über“ alles um, was dort Zahlen und Verfahren sind</li>
+<li><strong>Sichtbarkeitspolygon.</strong> Für jeden Beobachterpunkt wird das
+  <a href="https://de.wikipedia.org/wiki/Sichtbarkeitspolygon">Sichtbarkeitspolygon</a>
+  gegenüber den Gebäudekanten in Reichweite mit einem <strong>Rotationssweep</strong>
+  berechnet (Winkelsortierung der Kanten-Endpunkte, Sweep über den
+  Vollkreis mit einer nach Entfernung geordneten Menge aktiver Kanten,
+  O(n log n) je Punkt). Klassische Referenzen: D. T. Lee, <cite lang="en">Visibility of a
+  simple polygon</cite>, Computer Vision, Graphics, and Image Processing 22
+  (1983); T. Asano, <cite lang="en">An efficient algorithm for finding the visibility
+  polygon for a polygonal region with holes</cite>, IEICE Transactions E68
+  (1985); P. J. Heffernan, J. S. B. Mitchell, <cite lang="en">An optimal algorithm for
+  computing visibility in the plane</cite>, SIAM Journal on Computing 24 (1995).
+  Die Bachelorarbeit verwendet die <i lang="en">triangular expansion</i> (F. Bungiu,
+  M. Hemmer, J. Hershberger, K. Huang, A. Kröller, <cite lang="en">Efficient computation
+  of visibility polygons</cite>, <a href="https://arxiv.org/abs/1403.3905">arXiv:1403.3905</a>,
+  2014, in CGAL implementiert); der Sweep war für viele Punkte in
+  derselben Szene die einfachere, exakt nachrechenbare Wahl.</li>
+<li><strong>Hindernissuche.</strong> Die knapp 40 Millionen Gebäude liegen nach
+  1-km-Kacheln sortiert auf der Platte; je Rechenzelle wird nur gelesen, was
+  in ihrem Suchkasten liegt. Je Einrichtung werden alle Grundrisse im Umkreis
+  von 102 m geholt und verschmolzen. So kommt die Rechnung für ganz
+  Deutschland mit 8 GB Arbeitsspeicher aus.</li>
+<li><strong>Vereinigung und Marge.</strong> Die Punktpolygone werden mit exakter
+  Ganzzahlarithmetik vereinigt
+  (<a href="https://en.wikipedia.org/wiki/Boolean_operations_on_polygons">Boolesche Operationen auf Polygonen</a>,
+  Rust-Bibliothek <a href="https://github.com/iShape-Rust/iOverlay">iOverlay</a>); die
+  Sicherheitsmarge ist eine
+  <a href="https://de.wikipedia.org/wiki/Minkowski-Summe">Minkowski-Summe</a> mit
+  einem 200-Eck als Kreis. Fließkomma-Rundung, die Löcher „zuschmiert“
+  oder Flächen verliert, gibt es dadurch nicht.</li>
+<li><strong>Konservativität als Test.</strong> Die Zusicherungen — Zone enthält die
+  Quelle und den gebäudefreien Kreis, deckt eine vierfach dichtere
+  Abtastung ab, wird durch zusätzliche Hindernisse nie größer, ist
+  deterministisch bis aufs Byte und invariant unter Drehung/Verschiebung —
+  sind automatisierte Tests an eingefrorenen realen Objekten. Ein
+  Ankerobjekt in Düsseldorf muss bei jeder Veröffentlichung dieselbe
+  Fläche ergeben.</li>
+<li><strong>Inkrementell.</strong> Jede Zone trägt einen Inhaltsschlüssel
+  (<a href="https://de.wikipedia.org/wiki/BLAKE_(Hashfunktion)">BLAKE2b</a> über
+  Kontur, Hindernisse in Reichweite und Parameterversion). Beim täglichen
+  Lauf wird nur neu gerechnet, was sich in OpenStreetMap geändert hat —
+  typisch 0,1 % der Objekte; ganze 2-km-Zellen werden per Fingerabdruck
+  übernommen.</li>
+<li><strong>Kacheln.</strong> Die Zonen werden je Zoomstufe <em>einseitig</em> vereinfacht
+  (<a href="https://de.wikipedia.org/wiki/Douglas-Peucker-Algorithmus">Douglas-Peucker</a>
+  plus Puffer, sodass jede Vereinfachung eine Obermenge bleibt), mit
+  <a href="https://github.com/felt/tippecanoe">tippecanoe</a> zu
+  <a href="https://github.com/mapbox/vector-tile-spec">Vektorkacheln</a> gerendert
+  und als eine einzige <a href="https://github.com/protomaps/PMTiles">PMTiles</a>-Datei
+  ausgeliefert, aus der der Browser per HTTP-Range-Anfragen nur die
+  sichtbaren Kacheln liest. Anzeige mit
+  <a href="https://maplibre.org">MapLibre GL JS</a>; die Hintergrundkarte ist ein
+  <a href="https://docs.protomaps.com">Protomaps</a>-Ausschnitt für Deutschland
+  (5,7 GB, Zoom 0–15), ebenfalls eine PMTiles-Datei. Gerechnet wird in ETRS89 / UTM
+  32N (<a href="https://epsg.io/25832">EPSG:25832</a>), metrisch und bundesweit
+  einheitlich.</li>
 </ul>
+<h2 id="zahlen">Zahlen</h2>
+<table>
+<thead>
+<tr>
+<th>Kennzahl</th>
+<th>Wert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Einrichtungen (Verbotsobjekte)</td>
+<td>496 217</td>
+</tr>
+<tr>
+<td>Gebäudegrundrisse als Hindernisse</td>
+<td>39,6 Millionen</td>
+</tr>
+<tr>
+<td>Beobachterpunkte insgesamt</td>
+<td>rund 190 Millionen (Median 235 je Einrichtung, Kontur rund 96 000 km; gemessen im September 2026)</td>
+</tr>
+<tr>
+<td>Rechenzellen</td>
+<td>52 955 à 2 km × 2 km</td>
+</tr>
+<tr>
+<td>Fläche aller Zonen</td>
+<td>rund 11 400 km², 3,2 % der Fläche Deutschlands (jede Stelle einmal gezählt; je Einrichtung einzeln gezählt, Überlappungen mehrfach, rund 20 000 km²)</td>
+</tr>
+<tr>
+<td>Vollständige Neuberechnung</td>
+<td>4 h 45 min auf dem Server (4 vCPU, 8 GB; zuletzt im Oktober 2026), ~2 h auf 16 Threads</td>
+</tr>
+<tr>
+<td>Tägliche Aktualisierung</td>
+<td>22 min auf dem Server, davon 12 min Rechnen</td>
+</tr>
+<tr>
+<td>Arbeitsspeicher, Spitze</td>
+<td>~5 GB</td>
+</tr>
+<tr>
+<td>Kachelarchiv</td>
+<td>372 MB, Zoom 8–14</td>
+</tr>
+<tr>
+<td>Stand</td>
+<td>täglicher Lauf auf dem Server am 17. November 2026; der heutige Datenstand steht auf der <a href="../about.html#daten-aktualitat-genauigkeit">Über-Seite</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="zonenflache-je-bundesland">Zonenfläche je Bundesland</h3>
+<p>Wie viel Fläche je Land in Sichtweite einer Einrichtung liegt, jede Stelle
+einmal gezählt, auch wo sich mehrere Zonen überlappen. Fußgängerzonen und
+örtliche Verbote sind nicht enthalten. Die Landesgrenzen stammen aus
+OpenStreetMap, der Anteil bezieht sich auf die amtliche Fläche des Landes
+(<a href="https://www-genesis.destatis.de/datenbank/online/statistic/33111/table/33111-0008">Statistisches Bundesamt, Tabelle 33111-0008</a>).
+Die Stadtstaaten liegen vorn: viele Einrichtungen auf wenig Fläche. Stand:
+Lauf vom 24. November 2026.</p>
+<table>
+<thead>
+<tr>
+<th>Land</th>
+<th style="text-align: right;">Zonen</th>
+<th style="text-align: right;">Anteil an der Landesfläche</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Berlin</td>
+<td style="text-align: right;">205 km²</td>
+<td style="text-align: right;">23,0 %</td>
+</tr>
+<tr>
+<td>Hamburg</td>
+<td style="text-align: right;">125 km²</td>
+<td style="text-align: right;">16,5 %</td>
+</tr>
+<tr>
+<td>Bremen</td>
+<td style="text-align: right;">55 km²</td>
+<td style="text-align: right;">13,2 %</td>
+</tr>
+<tr>
+<td>Nordrhein-Westfalen</td>
+<td style="text-align: right;">2 046 km²</td>
+<td style="text-align: right;">6,0 %</td>
+</tr>
+<tr>
+<td>Saarland</td>
+<td style="text-align: right;">127 km²</td>
+<td style="text-align: right;">4,9 %</td>
+</tr>
+<tr>
+<td>Baden-Württemberg</td>
+<td style="text-align: right;">1 563 km²</td>
+<td style="text-align: right;">4,4 %</td>
+</tr>
+<tr>
+<td>Hessen</td>
+<td style="text-align: right;">804 km²</td>
+<td style="text-align: right;">3,8 %</td>
+</tr>
+<tr>
+<td>Rheinland-Pfalz</td>
+<td style="text-align: right;">645 km²</td>
+<td style="text-align: right;">3,3 %</td>
+</tr>
+<tr>
+<td>Schleswig-Holstein</td>
+<td style="text-align: right;">501 km²</td>
+<td style="text-align: right;">3,2 %</td>
+</tr>
+<tr>
+<td>Sachsen</td>
+<td style="text-align: right;">552 km²</td>
+<td style="text-align: right;">3,0 %</td>
+</tr>
+<tr>
+<td>Bayern</td>
+<td style="text-align: right;">2 039 km²</td>
+<td style="text-align: right;">2,9 %</td>
+</tr>
+<tr>
+<td>Niedersachsen</td>
+<td style="text-align: right;">1 377 km²</td>
+<td style="text-align: right;">2,9 %</td>
+</tr>
+<tr>
+<td>Thüringen</td>
+<td style="text-align: right;">343 km²</td>
+<td style="text-align: right;">2,1 %</td>
+</tr>
+<tr>
+<td>Sachsen-Anhalt</td>
+<td style="text-align: right;">321 km²</td>
+<td style="text-align: right;">1,6 %</td>
+</tr>
+<tr>
+<td>Brandenburg</td>
+<td style="text-align: right;">431 km²</td>
+<td style="text-align: right;">1,5 %</td>
+</tr>
+<tr>
+<td>Mecklenburg-Vorpommern</td>
+<td style="text-align: right;">285 km²</td>
+<td style="text-align: right;">1,2 %</td>
+</tr>
+<tr>
+<td><strong>Deutschland</strong></td>
+<td style="text-align: right;"><strong>11 425 km²</strong></td>
+<td style="text-align: right;"><strong>3,2 %</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Für einzelne Städte gibt es eigene Seiten mit Karte, Parks, Plätzen und den Regeln vor Ort:
+<a href="../stadt/">Kiffen in deutschen Städten</a>.</p>
 </main>
-<footer>BubatzBlick · <a href="../">Zur Karte</a> · <a href="../stadt/">Alle Städte</a></footer>
+<footer>BubatzBlick – Bubatzkarte 2.0 · Version 2.1.0 ·
+Daten © OpenStreetMap-Mitwirkende (ODbL) · <a href="../" class="zur-karte">Zur Karte</a> ·
+<a href="../about.html">Über</a> · <a href="../technik/">Technik</a> ·
+<a href="../datenschutz/">Datenschutz</a> · <a href="../impressum/">Impressum</a></footer>
+<script src="../config.js"></script>
+<script src="../about.js"></script>
 </body>
 </html>
