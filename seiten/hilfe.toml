@@ -1,0 +1,83 @@
+# Daten fuer /hilfe/ (deploy/bin/build_regeln.py). Jede Nummer und Zeit stammt von der
+# genannten Originalseite, am 2026-11-30 gelesen; vor jeder Aenderung dort nachlesen.
+# Nur Angebote oeffentlicher Stellen oder ihrer Traeger, kein Angebot, das wir nicht pruefen konnten.
+
+stand = 2026-11-30
+
+[[angebot]]
+id = "suchtvorbeugung"
+name = "Telefonberatung zur Suchtvorbeugung"
+traeger = "Bundesinstitut für Öffentliche Gesundheit (BIÖG)"
+telefon = "0221 892031"
+zeiten = "Montag bis Donnerstag 10 bis 22 Uhr, Freitag bis Sonntag 10 bis 18 Uhr"
+kosten = "Preis nach der Preisliste Ihres Telefonanbieters für das deutsche Festnetz"
+text = "Beantwortet Fragen zur Suchtvorbeugung und vermittelt Adressen geeigneter Hilfs- und Beratungsangebote vor Ort."
+quelle = "https://www.bioeg.de/service/beratungsangebote/sucht/"
+
+[[angebot]]
+id = "sucht-und-drogen-hotline"
+name = "Sucht- und Drogen-Hotline"
+traeger = "Drogennotrufe Frankfurt am Main und München, unter der Schirmherrschaft des Drogenbeauftragten der Bundesregierung"
+telefon = "01806 313031"
+zeiten = "täglich 8 bis 24 Uhr"
+kosten = "kostenpflichtig, 0,20 Euro pro Anruf aus dem Festnetz und aus dem Mobilfunknetz"
+text = "Beratung für Menschen mit Suchtproblemen und für Angehörige, Freundinnen, Freunde und Kollegen, bis hin zur Vermittlung in örtliche Hilfsangebote."
+quelle = "https://www.bioeg.de/service/beratungsangebote/sucht/"
+
+[[angebot]]
+id = "online-beratung"
+name = "Online-Beratung zu Drogen (drugcom)"
+traeger = "Bundesinstitut für Öffentliche Gesundheit (BIÖG)"
+adresse = "https://www.drugcom.de/beratung/chat/"
+zeiten = "Chat Montag, Dienstag und Donnerstag 15 bis 17 Uhr, Mittwoch und Freitag 13 bis 15 Uhr (außer an bundesweiten und Berliner Feiertagen); die E-Mail-Beratung läuft verschlüsselt"
+kosten = "kostenlos und anonym"
+text = "Chat und verschlüsselte E-Mail-Beratung bei Fragen zu Drogen und Abhängigkeit."
+quelle = "https://www.bioeg.de/service/beratungsangebote/sucht/"
+
+[[angebot]]
+id = "quit-the-shit"
+name = "Quit the Shit: Online-Programm zum Cannabisausstieg"
+traeger = "Bundesinstitut für Öffentliche Gesundheit (BIÖG)"
+adresse = "https://www.quit-the-shit.net/qts/das-programm/"
+kosten = "kostenlos und anonym"
+text = "Ein professionelles Beratungsteam unterstützt dabei, den Cannabiskonsum in den Griff zu bekommen."
+quelle = "https://www.bioeg.de/service/beratungsangebote/sucht/"
+
+[[angebot]]
+id = "rauchentwoehnung"
+name = "Telefonberatung zur Rauchentwöhnung"
+traeger = "Bundesinstitut für Öffentliche Gesundheit (BIÖG)"
+telefon = "0800 8313131"
+zeiten = "Montag bis Donnerstag 10 bis 22 Uhr, Freitag bis Sonntag 10 bis 18 Uhr"
+kosten = "kostenfreie Servicenummer"
+text = "Beratung beim Rauchstopp, bis zu fünf Rückrufe in der Ausstiegsphase, Hilfe bei Rückfällen. Gerauchtes Cannabis wird meist mit Tabak gemischt; das Angebot gilt dem Rauchen insgesamt."
+quelle = "https://www.bioeg.de/service/beratungsangebote/sucht/"
+
+[[angebot]]
+id = "suchthilfeverzeichnis"
+name = "Suchthilfeverzeichnis: Beratungsstellen vor Ort"
+traeger = "Deutsche Hauptstelle für Suchtfragen (DHS)"
+adresse = "https://www.dhs.de/service/suchthilfeverzeichnis"
+text = "Suche nach Ort oder Postleitzahl, Thema (zum Beispiel illegale Drogen) und Angebot, etwa ambulante Sucht- und Drogenberatung."
+quelle = "https://www.dhs.de/service/suchthilfeverzeichnis"
+
+# Landesstellen fuer Suchtfragen: Anlaufstellen und Dachverbaende der Suchthilfe im Land.
+# Quelle: https://www.dhs.de/die-dhs/landesstellen/ (2026-11-30). Das Saarland nennt dort nur
+# eine E-Mail-Adresse, keine Webseite; Berlin, Hamburg und Bremen sind Stadtstaaten.
+[landesstellen]
+quelle = "https://www.dhs.de/die-dhs/landesstellen/"
+baden-wuerttemberg = "http://www.lss-bw.de/"
+bayern = "http://www.kbs-bayern.de/"
+berlin = "http://www.landesstelle-berlin.de/"
+brandenburg = "http://www.blsev.de/"
+bremen = "http://www.brels.de/"
+hamburg = "http://www.landesstelle-hamburg.de/"
+hessen = "http://www.hls-online.org/"
+mecklenburg-vorpommern = "http://www.lakost-mv.de/"
+niedersachsen = "http://www.nls-online.de/"
+nordrhein-westfalen = "http://suchtkooperation.nrw/"
+rheinland-pfalz = "http://www.liga-rlp.de/"
+sachsen = "http://www.slsev.de/"
+sachsen-anhalt = "http://www.ls-suchtfragen-lsa.de/"
+schleswig-holstein = "http://www.lssh.de/"
+thueringen = "http://www.tls-suchtfragen.de/"

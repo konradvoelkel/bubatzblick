@@ -44,7 +44,7 @@ def test_stubs_sind_aktuell_und_noindex() -> None:
 
 
 def test_dreizehn_landesseiten_ohne_stadtstaaten() -> None:
-    pfade = {p for p, _ in build_seiten.seiten() if p.startswith("land/") and p != "land/"}
+    pfade = {p for p in build_regeln.alle() if p.startswith("land/") and p != "land/"}
     assert len(pfade) == 13
     assert not pfade & {"land/berlin/", "land/hamburg/", "land/bremen/"}
 
@@ -77,11 +77,13 @@ def test_stubs_sind_von_keiner_seite_verlinkt() -> None:
 
 def test_regelseiten_sind_aktuell_und_entwurf() -> None:
     seiten = build_regeln.alle()
-    assert set(seiten) == {"zusatzverbote/", "hochschulen/", "stadion/", "erklaerung/"}
+    erwartet = {"zusatzverbote/", "hochschulen/", "stadion/", "erklaerung/", "hilfe/", "land/"}
+    erwartet |= {f"land/{slug}/" for slug in build_seiten.LAENDER.values()}
+    assert set(seiten) == erwartet
     for pfad, text in seiten.items():
         datei, _ = build_seiten.ziel(pfad)
         assert datei.read_text(encoding="utf-8") == text, f"{pfad}: make seiten ausfuehren"
         if pfad in _entwuerfe():
             assert 'content="noindex"' in text and "canonical" not in text, pfad
-        if pfad != "erklaerung/":
+        if pfad not in {"erklaerung/", "hilfe/"}:
             assert "keinen Anspruch auf Vollständigkeit oder Aktualität" in text, pfad

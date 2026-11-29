@@ -18,7 +18,7 @@ import tomllib
 from urllib.parse import urlparse
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build_seiten import LAENDER, QUELLE, ziel
+from build_seiten import LAENDER, QUELLE, STADTSTAATEN, ziel
 from build_staedte import MONATE, STADT_STYLE
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -32,6 +32,7 @@ VERBOT = {
     "aufenthalt": "Aufenthalt",
     "keine": "Cannabis nicht genannt",
 }
+HILFE = ROOT / "seiten" / "hilfe.toml"
 HAFTUNG = (
     "Diese Liste erhebt keinen Anspruch auf Vollständigkeit oder Aktualität. Sie fasst zusammen, "
     "was wir bei der Recherche zu den Städteseiten gefunden haben; Satzungen und Hausordnungen "
@@ -54,6 +55,16 @@ ABSCHNITTE = [
     ("landesrecht", "Landesrecht", {"landesrecht"}, ""),
 ]
 ZUSTAENDIGKEIT = {"bussgeld", "zustaendigkeit"}
+ART_NAME = {
+    "volksfest": "Volksfeste",
+    "weihnachtsmarkt": "Weihnachtsmärkte",
+    "stadion": "Stadien",
+    "hochschule": "Hochschulen",
+    "park": "Parks",
+    "spielplatz": "Spielplätze",
+    "landesrecht": "Landesrecht",
+    "sondergebiet": "Sondergebiete",
+}
 
 ERKLAERUNG = (ROOT / "seiten" / "erklaerung.html").read_text(encoding="utf-8")
 
@@ -74,22 +85,22 @@ def monat(d: dt.date) -> str:
     return f"{MONATE[d.month - 1]} {d.year}"
 
 
-def ort_html(r: dict, namen: dict[str, str], laender: dict[str, str]) -> str:
+def ort_html(r: dict, namen: dict[str, str], laender: dict[str, str], v: str = "../") -> str:
     if r["ort"].startswith("land:"):
         return esc(laender[r["ort"][5:]])
     name = esc(namen[r["ort"]])
     # Verweis in den Abschnitt der Staedteseite, in dem die Regel steht
-    return f'<a href="../stadt/{r["ort"]}#{r["anker"]}">{name}</a>'
+    return f'<a href="{v}stadt/{r["ort"]}#{r["anker"]}">{name}</a>'
 
 
-def zeile(r: dict, namen: dict[str, str], laender: dict[str, str]) -> str:
+def zeile(r: dict, namen: dict[str, str], laender: dict[str, str], v: str = "../") -> str:
     quelle = urlparse(r["quelle"]).hostname or "Quelle"
     unsicher = (
         ' <strong class="unsicher">(unsicher)</strong>' if r["sicherheit"] == "niedrig" else ""
     )
     verbot = ", ".join(VERBOT[v] for v in r["verbot"])
     return (
-        f"<tr><td>{ort_html(r, namen, laender)}</td>"
+        f"<tr><td>{ort_html(r, namen, laender, v)}</td>"
         f"<td><strong>{esc(r['titel'])}</strong>{unsicher}<br>{esc(r['text'])}</td>"
         f"<td>{esc(verbot)}<br>{esc(r['wann'])}</td>"
         f"<td>{esc(r['rechtsgrundlage'])}<br>"
@@ -239,6 +250,215 @@ def einzel(regeln, namen, laender, online, pfad, art, titel, h1, unterzeile, ein
     return seite(pfad, titel, beschr, h1, unterzeile, "\n".join(body), stand_text(regeln), online)
 
 
+LAND_ARTEN = {"zustaendigkeit": "Zuständigkeit", "bussgeld": "Bußgeld"}
+MAX_BUSSGELD = "das Gesetz erlaubt bis zu 30.000 Euro"
+
+
+def quelle_html(r: dict) -> str:
+    host = urlparse(r["quelle"]).hostname or "Quelle"
+    return (
+        f"Grundlage: {esc(r['rechtsgrundlage'])}. "
+        f'Quelle: <a href="{esc(r["quelle"])}" rel="noopener">{esc(host)}</a>, '
+        f"Sicherheit {esc(r['sicherheit'])}, Stand {monat(r['stand'])}."
+    )
+
+
+def regel_block(r: dict) -> str:
+    unsicher = (
+        ' <strong class="unsicher">(unsicher)</strong>' if r["sicherheit"] == "niedrig" else ""
+    )
+    return (
+        f"<h3>{esc(r['titel'])}{unsicher}</h3>\n<p>{esc(r['text'])}</p>\n"
+        f'<p class="stand">{quelle_html(r)}</p>'
+    )
+
+
+def landesseite(land, slug, regeln, namen, staedte, hilfe, online):
+    fuer = esc("das Saarland" if land == "Saarland" else land)
+    im = esc("im Saarland" if land == "Saarland" else f"in {land}")
+    mein = [r for r in regeln if r["ort"] == f"land:{slug}"]
+    zust = [r for r in mein if r["art"] in ZUSTAENDIGKEIT]
+    recht = [r for r in mein if r["art"] not in ZUSTAENDIGKEIT]
+    mit = [s for s in staedte if s.get("fertig") and s["land"] == land]
+    orte = {s["slug"] for s in mit}
+    stadtregeln = [r for r in regeln if r["ort"] in orte and r["verbot"] != ["keine"]]
+    body = [
+        f"<p>Neben § 5 KCanG, der bundesweit gilt, regeln die Länder, wer Verstöße ahndet, "
+        f"mit welchem Betrag, und wo zusätzlich das Rauchen verboten ist. Hier steht, was wir "
+        f"für {fuer} belegen konnten.</p>",
+        f'<p class="hinweis"><strong>Hinweis:</strong> {esc(HAFTUNG)}</p>',
+        '<h2 id="zustaendigkeit-und-bussgeld">Zuständigkeit und Bußgeld</h2>',
+    ]
+    body += [regel_block(r) for r in sorted(zust, key=lambda r: r["art"], reverse=True)]
+    if not any(r["art"] == "bussgeld" or "30.000" in r["text"] for r in zust):
+        body.append(
+            f"<p>Einen Bußgeldkatalog mit Beträgen konnten wir für {fuer} nicht belegen; "
+            f"{MAX_BUSSGELD}.</p>"
+        )
+    if not zust:
+        body.insert(-1, f"<p>Wer zuständig ist, haben wir für {fuer} nicht belegen können.</p>")
+    body.append('<h2 id="rauchverbote-und-landesrecht">Rauchverbote und weiteres Landesrecht</h2>')
+    if recht:
+        body += [regel_block(r) for r in recht]
+    else:
+        body.append(
+            f"<p>Besondere Rauchverbote oder Erlasse für Cannabis {im} haben wir "
+            "nicht gefunden. Das heißt nicht, dass es keine gibt.</p>"
+        )
+    body.append('<h2 id="staedte">Städte mit Seite</h2>')
+    if mit:
+        liste = "\n".join(
+            f'<li><a href="../../stadt/{s["slug"]}">{esc(s["name"])}</a></li>' for s in mit
+        )
+        body.append(f"<ul>\n{liste}\n</ul>")
+        if stadtregeln:
+            arten: dict[str, int] = {}
+            for r in stadtregeln:
+                arten[r["art"]] = arten.get(r["art"], 0) + 1
+            teile = ", ".join(f"{n} {ART_NAME[a]}" for a, n in sorted(arten.items()))
+            body.append(
+                f"<p>In diesen Städten haben wir {len(stadtregeln)} Zusatzregeln gefunden "
+                f"({teile}), "
+                'zu lesen unter <a href="../../zusatzverbote/">Zusätzliche Verbote</a>.</p>'
+            )
+    else:
+        body.append(f"<p>Für {fuer} gibt es noch keine Städteseite.</p>")
+    stelle = hilfe["landesstellen"].get(slug)
+    body.append('<h2 id="hilfe">Hilfe im Land</h2>')
+    if stelle:
+        body.append(
+            f"<p>Die Landesstelle für Suchtfragen ist Anlaufstelle und Dachverband der Suchthilfe "
+            f'in {esc(land)}: <a href="{esc(stelle)}" rel="noopener">Webseite</a>. '
+            'Bundesweite Angebote stehen unter <a href="../../hilfe/">Hilfe</a>.</p>'
+        )
+    else:
+        body.append(
+            f"<p>Für {fuer} nennt die Deutsche Hauptstelle für Suchtfragen keine Webseite "
+            'der Landesstelle; <a href="../../hilfe/">Hilfe</a> nennt bundesweite Angebote und '
+            "das Suchthilfeverzeichnis für Beratungsstellen vor Ort.</p>"
+        )
+    belegt = len(zust) + len(recht)
+    return seite(
+        f"land/{slug}/",
+        f"Cannabis {im}: Landesrecht",
+        f"Landesrecht zum Kiffen {im}: Zuständigkeit, Bußgeld, Rauchverbote und Hilfe. "
+        "Mit Quellen, ohne Gewähr.",
+        f"Cannabis {im}: Landesrecht",
+        f"Bußgelder, Zuständigkeit und Rauchverbote nach Landesrecht {im}.",
+        "\n".join(body),
+        stand_text(mein) if belegt else stand_text(regeln),
+        online,
+    )
+
+
+def landuebersicht(regeln, staedte, online):
+    kopf = (
+        "<tr><th>Land</th><th>Zuständigkeit belegt</th><th>Bußgeldbetrag belegt</th>"
+        "<th>Landesrecht belegt</th><th>Städte mit Seite</th></tr>"
+    )
+    zeilen = []
+    for land, slug in LAENDER.items():
+        mein = [r for r in regeln if r["ort"] == f"land:{slug}"]
+        z = "ja" if any(r["art"] == "zustaendigkeit" for r in mein) else "nein"
+        b = "ja" if any(r["art"] == "bussgeld" for r in mein) else "nein"
+        lr = "ja" if any(r["art"] == "landesrecht" for r in mein) else "nein"
+        n = sum(1 for s in staedte if s.get("fertig") and s["land"] == land)
+        zeilen.append(
+            f'<tr><td><a href="{slug}/">{esc(land)}</a></td>'
+            f"<td>{z}</td><td>{b}</td><td>{lr}</td><td>{n}</td></tr>"
+        )
+    stadtstaaten = [s for s in staedte if s.get("fertig") and s["land"] in STADTSTAATEN]
+    liste = ", ".join(f'<a href="../stadt/{s["slug"]}">{esc(s["name"])}</a>' for s in stadtstaaten)
+    body = [
+        "<p>Das Konsumcannabisgesetz gilt bundesweit; wer Verstöße verfolgt, mit welchem Betrag "
+        "und welche zusätzlichen Rauchverbote gelten, regeln die Länder. Die Tabelle zeigt, "
+        "wofür wir eine Quelle gefunden haben. „Nein“ heißt: nicht als eigener Eintrag; "
+        "manche Bußgeldeinträge nennen die zuständige Stelle mit.</p>",
+        f'<p class="hinweis"><strong>Hinweis:</strong> {esc(HAFTUNG)}</p>',
+        '<div class="tabellen"><table><thead>'
+        + kopf
+        + "</thead><tbody>\n"
+        + "\n".join(zeilen)
+        + "\n</tbody></table></div>",
+        f"<p>Die Stadtstaaten haben keine eigene Landesseite; ihre Regeln stehen auf der "
+        f"Städteseite: {liste}.</p>",
+    ]
+    return seite(
+        "land/",
+        "Cannabis in den Bundesländern: Landesrecht",
+        "Zuständigkeit, Bußgeld und Rauchverbote nach Landesrecht in den 13 Flächenländern, "
+        "mit Quellen. Ohne Gewähr.",
+        "Die Bundesländer",
+        "Landesrecht zum Cannabiskonsum: Bußgelder, Zuständigkeit, Rauchverbote.",
+        "\n".join(body),
+        stand_text(regeln),
+        online,
+    )
+
+
+def hilfeseite(hilfe, laender, online):
+    teile = []
+    for a in hilfe["angebot"]:
+        zeilen = []
+        if a.get("telefon"):
+            tel = a["telefon"]
+            zeilen.append(f'Telefon: <a href="tel:{tel.replace(" ", "")}">{esc(tel)}</a>')
+        if a.get("adresse"):
+            zeilen.append(
+                f'Im Netz: <a href="{esc(a["adresse"])}" rel="noopener">{esc(a["adresse"])}</a>'
+            )
+        if a.get("zeiten"):
+            zeilen.append(f"Zeiten: {esc(a['zeiten'])}")
+        if a.get("kosten"):
+            zeilen.append(f"Kosten: {esc(a['kosten'])}")
+        zeilen.append(f"Träger: {esc(a['traeger'])}")
+        teile.append(
+            f'<h3 id="{a["id"]}">{esc(a["name"])}</h3>\n<p>{esc(a["text"])}</p>\n<ul>\n'
+            + "\n".join(f"<li>{z}</li>" for z in zeilen)
+            + f'\n</ul>\n<p class="stand">Quelle: <a href="{esc(a["quelle"])}" rel="noopener">'
+            f"{esc(urlparse(a['quelle']).hostname or '')}</a></p>"
+        )
+    stellen = hilfe["landesstellen"]
+    zeilen = []
+    for slug, name in sorted(((s, n) for s, n in laender.items()), key=lambda x: x[1]):
+        if slug in stellen:
+            zeilen.append(f'<li><a href="{esc(stellen[slug])}" rel="noopener">{esc(name)}</a></li>')
+    zeilen += [
+        f'<li>{esc(n)}: <a href="{esc(stellen[s])}" rel="noopener">Landesstelle</a></li>'
+        for s, n in (("berlin", "Berlin"), ("bremen", "Bremen"), ("hamburg", "Hamburg"))
+    ]
+    stand = dt.date.fromisoformat(str(hilfe["stand"]))
+    body = [
+        "<p>Wer weniger oder nichts mehr konsumieren will, oder sich um jemanden sorgt, "
+        "findet hier Angebote öffentlicher Stellen. Wir haben jede Nummer und jede Zeit an der "
+        "Seite des Trägers gelesen; vor einem Anruf lohnt ein Blick auf die verlinkte Quelle, "
+        "denn Zeiten ändern sich.</p>",
+        '<p class="hinweis"><strong>In akuter Gefahr</strong> wählen Sie den Notruf 112. '
+        "BubatzBlick ist ein privates Projekt, keine Beratungsstelle und keine Rechtsauskunft.</p>",
+        '<h2 id="bundesweit">Bundesweite Angebote</h2>',
+        *teile,
+        '<h2 id="im-land">Landesstellen für Suchtfragen</h2>',
+        "<p>Die Landesstellen sind Anlaufstellen und Dachverbände der Suchthilfe in den Ländern. "
+        'Die Liste folgt der <a href="'
+        + esc(stellen["quelle"])
+        + '" rel="noopener">Übersicht der Deutschen Hauptstelle für Suchtfragen</a>; '
+        "für das Saarland nennt sie keine Webseite.</p>",
+        "<ul>\n" + "\n".join(zeilen) + "\n</ul>",
+        '<p>Die Landesseiten verweisen darauf: <a href="../land/">Die Bundesländer</a>.</p>',
+    ]
+    return seite(
+        "hilfe/",
+        "Hilfe bei Cannabiskonsum und Rauchstopp",
+        "Beratung, Telefon und Rauchentwöhnung bei Cannabiskonsum: bundesweite Angebote "
+        "öffentlicher Stellen und Landesstellen für Suchtfragen.",
+        "Hilfe bei Cannabiskonsum und Rauchstopp",
+        "Beratung, Telefon und Rauchentwöhnung, bundesweit und im Land.",
+        "\n".join(body),
+        monat(stand),
+        online,
+    )
+
+
 def alle() -> dict[str, str]:
     regeln, namen, laender = laden()
     cfg = {
@@ -292,6 +512,15 @@ def alle() -> dict[str, str]:
             stand_text(regeln),
             on("erklaerung/"),
         )
+    staedte = tomllib.loads(STAEDTE.read_text(encoding="utf-8"))["stadt"]
+    hilfe = tomllib.loads(HILFE.read_text(encoding="utf-8"))
+    if "land/" in cfg:
+        o = on("land/")
+        out["land/"] = landuebersicht(regeln, staedte, o)
+        for land, slug in LAENDER.items():
+            out[f"land/{slug}/"] = landesseite(land, slug, regeln, namen, staedte, hilfe, o)
+    if "hilfe/" in cfg:
+        out["hilfe/"] = hilfeseite(hilfe, laender, on("hilfe/"))
     return out
 
 

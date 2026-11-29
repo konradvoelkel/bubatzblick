@@ -1,14 +1,14 @@
 <!doctype html>
-<!-- Erzeugt aus seiten/seiten.toml durch deploy/bin/build_seiten.py (`make seiten`).
-     Geruest einer geplanten Seite: noindex, nicht verlinkt. Nicht von Hand aendern. -->
+<!-- Erzeugt aus regeln/regeln.toml durch deploy/bin/build_regeln.py (`make seiten`).
+     Nicht von Hand aendern. -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<title>Die Bundesländer (in Vorbereitung) | BubatzBlick</title>
+<title>Cannabis in den Bundesländern: Landesrecht | BubatzBlick</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex">
-<meta name="description" content="Landesrecht zum Cannabiskonsum: Bußgelder, Zuständigkeit, Rauchverbote. (in Vorbereitung)">
+<meta name="description" content="Zuständigkeit, Bußgeld und Rauchverbote nach Landesrecht in den 13 Flächenländern, mit Quellen. Ohne Gewähr.">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
@@ -86,6 +86,10 @@
                               svg.deutschland circle { r: 7; }
                               svg.deutschland a.ohne-handy text,
                               svg.deutschland a.ohne-handy line { display: none; } }
+
+  td { vertical-align: top; }
+  .unsicher { color: #8e2a20; }
+  .tabellen { overflow-x: auto; }
 </style>
 </head>
 <body>
@@ -93,17 +97,28 @@
   <div>
     <h1>Die Bundesländer</h1>
     <p>Landesrecht zum Cannabiskonsum: Bußgelder, Zuständigkeit, Rauchverbote.</p>
+    <p class="stand">Stand der Recherche: November 2026</p>
   </div>
 </div></header>
 <main>
-<p class="hinweis"><strong>In Vorbereitung.</strong> Diese Seite ist noch nicht fertig.</p>
-<h2>Für wen</h2>
-<p>Alle; Einstieg zu den 13 Landesseiten.</p>
-<h2>Geplanter Inhalt</h2>
-<ul>
-<li>Tabelle der 13 Flächenländer mit Bußgeldrahmen, zuständiger Stelle und Zonenanteil</li>
-<li>Berlin, Hamburg und Bremen verweisen auf ihre Städteseiten</li>
-</ul>
+<p>Das Konsumcannabisgesetz gilt bundesweit; wer Verstöße verfolgt, mit welchem Betrag und welche zusätzlichen Rauchverbote gelten, regeln die Länder. Die Tabelle zeigt, wofür wir eine Quelle gefunden haben. „Nein“ heißt: nicht als eigener Eintrag; manche Bußgeldeinträge nennen die zuständige Stelle mit.</p>
+<p class="hinweis"><strong>Hinweis:</strong> Diese Liste erhebt keinen Anspruch auf Vollständigkeit oder Aktualität. Sie fasst zusammen, was wir bei der Recherche zu den Städteseiten gefunden haben; Satzungen und Hausordnungen ändern sich. Maßgeblich ist immer die verlinkte Quelle, und keine Rechtsauskunft.</p>
+<div class="tabellen"><table><thead><tr><th>Land</th><th>Zuständigkeit belegt</th><th>Bußgeldbetrag belegt</th><th>Landesrecht belegt</th><th>Städte mit Seite</th></tr></thead><tbody>
+<tr><td><a href="baden-wuerttemberg/">Baden-Württemberg</a></td><td>nein</td><td>ja</td><td>ja</td><td>5</td></tr>
+<tr><td><a href="bayern/">Bayern</a></td><td>nein</td><td>ja</td><td>ja</td><td>5</td></tr>
+<tr><td><a href="brandenburg/">Brandenburg</a></td><td>ja</td><td>ja</td><td>ja</td><td>1</td></tr>
+<tr><td><a href="hessen/">Hessen</a></td><td>ja</td><td>ja</td><td>ja</td><td>4</td></tr>
+<tr><td><a href="mecklenburg-vorpommern/">Mecklenburg-Vorpommern</a></td><td>ja</td><td>nein</td><td>nein</td><td>1</td></tr>
+<tr><td><a href="niedersachsen/">Niedersachsen</a></td><td>nein</td><td>ja</td><td>ja</td><td>4</td></tr>
+<tr><td><a href="nordrhein-westfalen/">Nordrhein-Westfalen</a></td><td>nein</td><td>ja</td><td>ja</td><td>11</td></tr>
+<tr><td><a href="rheinland-pfalz/">Rheinland-Pfalz</a></td><td>nein</td><td>ja</td><td>nein</td><td>1</td></tr>
+<tr><td><a href="saarland/">Saarland</a></td><td>nein</td><td>nein</td><td>nein</td><td>1</td></tr>
+<tr><td><a href="sachsen/">Sachsen</a></td><td>nein</td><td>ja</td><td>nein</td><td>3</td></tr>
+<tr><td><a href="sachsen-anhalt/">Sachsen-Anhalt</a></td><td>ja</td><td>ja</td><td>nein</td><td>1</td></tr>
+<tr><td><a href="schleswig-holstein/">Schleswig-Holstein</a></td><td>ja</td><td>nein</td><td>ja</td><td>1</td></tr>
+<tr><td><a href="thueringen/">Thüringen</a></td><td>ja</td><td>nein</td><td>nein</td><td>1</td></tr>
+</tbody></table></div>
+<p>Die Stadtstaaten haben keine eigene Landesseite; ihre Regeln stehen auf der Städteseite: <a href="../stadt/berlin">Berlin</a>, <a href="../stadt/hamburg">Hamburg</a>, <a href="../stadt/bremen">Bremen</a>.</p>
 </main>
 <footer>BubatzBlick · <a href="../">Zur Karte</a> · <a href="../stadt/">Alle Städte</a></footer>
 </body>

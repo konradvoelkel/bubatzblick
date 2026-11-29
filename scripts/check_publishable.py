@@ -63,6 +63,9 @@ ERLAUBT: dict[tuple[str, str], str] = {
     # Quell-URL der Stadt Essen (media.essen.de/media/wwwessende/...), kein lokaler Pfad.
     ("config/fussgaengerzonen.*", "Pfad einer Arbeitsumgebung"): "URL der Stadt Essen",
     ("viewer/zusatzverbote/index.html", "Pfad einer Arbeitsumgebung"): "Quell-URLs aus regeln.toml",
+    ("viewer/land/nordrhein-westfalen/index.html", "Pfad einer Arbeitsumgebung"): (
+        "Quell-URL des NRW-Erlasses aus regeln.toml"
+    ),
     ("viewer/hochschulen/index.html", "Pfad einer Arbeitsumgebung"): "Quell-URLs aus regeln.toml",
     ("viewer/stadion/index.html", "Pfad einer Arbeitsumgebung"): "Quell-URLs aus regeln.toml",
     (

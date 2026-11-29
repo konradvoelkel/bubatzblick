@@ -112,6 +112,7 @@ def seiten() -> list[tuple[str, str]]:
     daten = tomllib.loads(QUELLE.read_text(encoding="utf-8"))["seite"]
     staedte = tomllib.loads(STAEDTE.read_text(encoding="utf-8"))["stadt"]
     out: list[tuple[str, str]] = []
+    land_aktiv = any(s.get("aktiv") and s["pfad"] == "land/" for s in daten)
     for s in daten:
         if s.get("aktiv"):
             continue
@@ -132,6 +133,8 @@ def seiten() -> list[tuple[str, str]]:
     if unbekannt:
         raise SystemExit(f"staedte.toml: Land ohne Landesseite: {sorted(unbekannt)}")
     for land, slug in LAENDER.items():
+        if land_aktiv:
+            break
         mit = [st for st in staedte if st.get("fertig") and st["land"] == land]
         v = ziel(f"land/{slug}/")[1]
         liste = "\n".join(

@@ -122,6 +122,8 @@ inhalt = [
 
 [[seite]]
 pfad = "hilfe/"
+aktiv = true  # gebaut von deploy/bin/build_regeln.py
+online = false
 titel = "Hilfe bei Cannabiskonsum und Rauchstopp"
 unterzeile = "Beratung, Telefon und Rauchentwöhnung, bundesweit und im Land."
 zielgruppe = "Menschen, die weniger oder nichts mehr konsumieren wollen, und Angehörige."
@@ -162,6 +164,8 @@ inhalt = [
 
 [[seite]]
 pfad = "land/"
+aktiv = true  # gebaut von deploy/bin/build_regeln.py
+online = false
 titel = "Die Bundesländer"
 unterzeile = "Landesrecht zum Cannabiskonsum: Bußgelder, Zuständigkeit, Rauchverbote."
 zielgruppe = "Alle; Einstieg zu den 13 Landesseiten."
