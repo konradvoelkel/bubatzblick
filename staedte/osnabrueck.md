@@ -87,6 +87,10 @@ Nicht auf Spielplätzen und auf dem Gelände der Hochschule, tagsüber nicht in 
 in Gegenwart von Minderjährigen. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende
 Einrichtungen kennt die Karte nicht.
 
+### Wo kann man in Osnabrück ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

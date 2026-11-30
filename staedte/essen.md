@@ -87,6 +87,10 @@ Die Parkordnung verbietet es nicht. Mehr als die Hälfte des Parks liegt aber in
 Spielplatzes, einer Kita oder einer Sportanlage, und in Gegenwart von Kindern und Jugendlichen gilt
 das Verbot überall.
 
+### Wo kann man in Essen ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

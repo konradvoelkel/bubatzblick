@@ -80,6 +80,10 @@ im Lennebergwald ({{wald:Lennebergwald}}). Tagsüber nicht in den Fußgängerzon
 Gegenwart von Minderjährigen und nicht gegen ein Hausrecht. Weiß heißt nicht sicher erlaubt: Hecken,
 Bäume und fehlende Einrichtungen kennt die Karte nicht.
 
+### Wo kann man in Mainz ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

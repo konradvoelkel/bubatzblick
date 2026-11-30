@@ -701,6 +701,11 @@ gleich zur Karte der Stadt.</p>
 UNGESTOERT_MIN_HA = 2.0  # Mindestflaeche
 UNGESTOERT_MAX_ZONE = 0.15  # hoechstens dieser Anteil in einer Verbotszone
 UNGESTOERT_ARTEN = ("park", "wald")
+# Namen, die auf einen nicht frei zugaenglichen oder kein Park-Ort deuten (Konrad, 2026-11-30)
+UNGESTOERT_AUSSCHLUSS = (
+    "friedhof", "messe", "flughafen", "klinik", "botanisch", "arboretum", "nsg", "naturschutz",
+    "platz", "zoo", "tierpark", "pumpwerk", "freibad", "campingplatz",
+)  # fmt: skip
 
 
 def ungestoert_md(stadt: dict, d: dict) -> str:
@@ -708,10 +713,13 @@ def ungestoert_md(stadt: dict, d: dict) -> str:
 
     Methode, keine Meinung: Flaeche ab 2 ha, hoechstens 15 % in einer Verbotszone, bis zu drei
     Orte nach wenig Zone, dann viel Flaeche. `ungestoert_veto` in der Stadt-JSON nimmt Orte von
-    Hand heraus (Parkordnung verbietet Rauchen, nachts geschlossen). Beschreibt nur, wo § 5 KCanG
-    nach der Rechnung nicht greift; keine Empfehlung, kein Aufruf zum Konsum.
+    Hand heraus, ebenso staedte/ungestoert.toml (Parkordnung verbietet Rauchen, nachts
+    geschlossen). Beschreibt nur, wo § 5 KCanG nach der Rechnung nicht greift; keine Empfehlung,
+    kein Aufruf zum Konsum.
     """
     veto = set(d.get("ungestoert_veto", []))
+    handveto = tomllib.loads((QUELLE / "ungestoert.toml").read_text(encoding="utf-8"))
+    veto |= set(handveto.get(stadt["slug"], {}).get("veto", []))
     kandidaten = [
         (art, m)
         for art in UNGESTOERT_ARTEN
@@ -719,6 +727,7 @@ def ungestoert_md(stadt: dict, d: dict) -> str:
         if m["flaeche_ha"] >= UNGESTOERT_MIN_HA
         and (m["anteil_zone"] or 0) <= UNGESTOERT_MAX_ZONE
         and m["name"] not in veto
+        and not any(w in m["name"].lower() for w in UNGESTOERT_AUSSCHLUSS)
     ]
     kandidaten.sort(key=lambda am: (am[1]["anteil_zone"] or 0, -am[1]["flaeche_ha"]))
     name = stadt["name"]

@@ -100,6 +100,10 @@ heißt nicht sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die
 Am Königsufer liegt keine Sichtweiten-Zone. Es bleibt das Verbot in Gegenwart von Kindern und
 Jugendlichen, und an anderen Stellen des Ufers liegen Spielplätze und Sportanlagen in der Nähe.
 
+### Wo kann man in Dresden ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

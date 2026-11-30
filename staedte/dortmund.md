@@ -90,6 +90,10 @@ Ja, die Stadt Dortmund hat eine veröffentlicht (Link oben). Diese Karte hier ka
 etwa bei den Fußgängerzonen oder bei Einrichtungen, die in OpenStreetMap anders oder gar nicht
 eingetragen sind; im Zweifel gilt, was vor Ort ausgeschildert ist.
 
+### Wo kann man in Dortmund ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

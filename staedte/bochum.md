@@ -89,6 +89,10 @@ Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
 Wo keine Zone liegt und keine Kinder oder Jugendlichen dabei sind, verbietet es § 5 KCanG nicht.
 In den Lokalen und auf ihren Terrassen kann der Wirt es per Hausrecht untersagen.
 
+### Wo kann man in Bochum ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

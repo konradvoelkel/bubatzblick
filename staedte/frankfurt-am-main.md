@@ -109,6 +109,10 @@ die Karte nicht.
 Nein. Die Hausordnung der Goethe-Universität verbietet Cannabis auf dem ganzen Gelände, auch
 dort, wo die Karte keine Zone zeigt.
 
+### Wo kann man in Frankfurt ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

@@ -157,6 +157,10 @@ Fast nirgends: {{park:Görlitzer Park}} des Parks liegen in Sichtweite eines Spi
 Sportanlage. Auf den wenigen freien Ecken verbietet § 5 KCanG den Konsum in unmittelbarer
 Gegenwart von Kindern und Jugendlichen.
 
+### Wo kann man in Berlin ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

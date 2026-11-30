@@ -122,6 +122,10 @@ Wo Kinder und Jugendliche mitfeiern, nein, und das ist an Karneval fast überall
 Fußgängerzonen der Altstadt gilt außerdem bis 20 Uhr das Verbot für Fußgängerzonen. Die
 Glasverbote der Stadt regeln Cannabis nicht.
 
+### Wo kann man in Köln ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

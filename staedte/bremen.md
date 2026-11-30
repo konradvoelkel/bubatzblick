@@ -106,6 +106,10 @@ Einrichtungen kennt die Karte nicht.
 Nein. Die Parkordnung verbietet Cannabis im ganzen Bürgerpark und im Stadtwald, auch dort, wo die
 Karte keine Zone zeigt.
 
+### Wo kann man in Bremen ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

@@ -1,0 +1,34 @@
+# Orte, die auf den Stadtseiten nicht unter "ungestoert kiffen" genannt werden (Konrad, 2026-11-30):
+# private oder kostenpflichtige Anlagen, Parkordnung mit Rauchverbot, nachts geschlossen.
+# Je Stadt (slug) eine Liste von Namen genau wie in staedte/<slug>.json. Namen mit Friedhof,
+# Messe, Klinik, Botanisch usw. schliesst build_staedte.py ohnehin aus (UNGESTOERT_AUSSCHLUSS).
+
+[duesseldorf]
+veto = ["Schlosspark Heltorf", "Schlosspark Kalkum", "Heltorfer Mark"]
+
+[essen]
+veto = ["Hügelpark"]
+
+[erfurt]
+veto = ["Park und Schloss Molsdorf"]
+
+[heidelberg]
+veto = ["Schlossgarten"]
+
+[mannheim]
+veto = ["Museumspark"]
+
+[potsdam]
+veto = ["Gutspark Groß Glienicke", "Schloßpark Kartzow"]
+
+[schwerin]
+veto = ["Gutspark Wendenhof"]
+
+[kassel]
+veto = ["Bergpark Wilhelmshöhe"]
+
+[stuttgart]
+veto = ["Freizeitpark"]
+
+[hannover]
+veto = ["Westfalenhof", "Gärten im Wandel"]

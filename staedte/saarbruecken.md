@@ -84,6 +84,10 @@ in den Fußgängerzonen, nicht auf Schulhöfen, die als Spielplatz offen sind, n
 Minderjährigen. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die
 Karte nicht.
 
+### Wo kann man in Saarbrücken ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

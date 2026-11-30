@@ -93,6 +93,10 @@ Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
 Der größte Teil des Schlossgartens liegt in keiner Sichtweiten-Zone, und die Gartenordnung verbietet
 es nicht. In Gegenwart von Kindern und Jugendlichen gilt das Verbot überall.
 
+### Wo kann man in Karlsruhe ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

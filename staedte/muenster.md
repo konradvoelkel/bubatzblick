@@ -91,6 +91,10 @@ sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
 Auf großen Teilen der Wiesen verbietet es § 5 KCanG nicht; rot sind die Bereiche um Spielplätze und
 Sportanlagen. In Gegenwart von Kindern und Jugendlichen gilt das Verbot überall.
 
+### Wo kann man in Münster ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

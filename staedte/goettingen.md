@@ -80,6 +80,10 @@ Zone). Nicht auf Spiel- und Bolzplätzen, tagsüber nicht in der Fußgängerzone
 Gegenwart von Minderjährigen. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende
 Einrichtungen kennt die Karte nicht.
 
+### Wo kann man in Göttingen ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

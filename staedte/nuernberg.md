@@ -120,6 +120,10 @@ fehlende Einrichtungen kennt die Karte nicht.
 Nein. In der Verbotszone der Stadt ist Cannabis rund um die Uhr verboten, auch für Patientinnen und
 Patienten, und schon das Mitführen zum Konsum vor Ort.
 
+### Wo kann man in Nürnberg ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

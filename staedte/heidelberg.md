@@ -160,6 +160,10 @@ Bereiche um die Spielplätze und die Beachvolleyballfelder. Auch auf dem freien 
 § 5 KCanG den Konsum in unmittelbarer Gegenwart von Kindern und Jugendlichen, und die sind an
 warmen Tagen oft da.
 
+### Wo kann man in Heidelberg ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

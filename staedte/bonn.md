@@ -98,6 +98,10 @@ Einrichtungen kennt die Karte nicht.
 Nein. Tagsüber liegt er in der Fußgängerzone, und die Stadt hat das Kiffen dort während der
 Öffnungszeiten bis in den späten Abend verboten.
 
+### Wo kann man in Bonn ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

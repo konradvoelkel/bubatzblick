@@ -110,6 +110,10 @@ Auf dem größten Teil liegt keine Sichtweiten-Zone, und nach Auskunft des Lande
 grundsätzlich erlaubt. Rot sind die Bereiche um Spielplätze und Sportanlagen; in Gegenwart von
 Kindern und Jugendlichen gilt das Verbot überall.
 
+### Wo kann man in Stuttgart ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

@@ -85,6 +85,10 @@ einer Zone). Tagsüber nicht in der Holstenstraße, nie in Gegenwart von Minderj
 Gaststätten. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die
 Karte nicht.
 
+### Wo kann man in Kiel ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

@@ -94,6 +94,10 @@ fehlende Einrichtungen kennt die Karte nicht.
 Auf den großen Wiesen liegt keine Sichtweiten-Zone. Rot sind die Bereiche um Spielplätze und
 Sportanlagen, und in Gegenwart von Kindern und Jugendlichen gilt das Verbot überall.
 
+### Wo kann man in Leipzig ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

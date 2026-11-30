@@ -72,6 +72,10 @@ Nach § 5 KCanG außerhalb der roten Flächen, etwa auf großen Teilen des Lousb
 den Fußgängerzonen, auch nicht in der Pontstraße, nie in Gegenwart von Minderjährigen. Weiß heißt nicht
 sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
 
+### Wo kann man in Aachen ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

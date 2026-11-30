@@ -121,6 +121,10 @@ Ja, das Verbot der Schlösserverwaltung gilt seit dem Urteil von 2025 nicht mehr
 Zonen um Spielplätze und Sportanlagen, die {{park:Englischer Garten}} des Parks abdecken, die
 Biergärten und das Verbot in Gegenwart von Kindern und Jugendlichen.
 
+### Wo kann man in München ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

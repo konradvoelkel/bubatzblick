@@ -116,6 +116,10 @@ Wo am Ufer keine Sportanlage und kein Spielplatz in Sichtweite liegt, verbietet 
 die Zonen zeigt die Karte. In Gegenwart von Kindern und Jugendlichen gilt das Verbot überall, und
 das Maschseefest hat keine eigene Regel, die wir gefunden haben.
 
+### Wo kann man in Hannover ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

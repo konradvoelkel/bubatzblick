@@ -82,6 +82,10 @@ Tagsüber nicht in den Fußgängerzonen der Innenstadt, nie in Gegenwart von Min
 gegen ein Hausrecht, wie auf dem Gelände der Hochschule RheinMain. Weiß heißt nicht sicher erlaubt:
 Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
 
+### Wo kann man in Wiesbaden ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

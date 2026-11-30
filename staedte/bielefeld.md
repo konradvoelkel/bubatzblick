@@ -87,6 +87,10 @@ die Karte nicht.
 Kaum irgendwo: Der Platz liegt fast ganz in der Sichtweite von Spielplatz und Skatepark, und dort
 sind viele Kinder und Jugendliche unterwegs.
 
+### Wo kann man in Bielefeld ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

@@ -80,6 +80,10 @@ einer Zone). Nicht berauscht in städtischen Grünanlagen, tagsüber nicht in de
 Gegenwart von Minderjährigen, gerauchtes Cannabis außerdem nicht in Biergärten und auf Volksfesten.
 Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
 
+### Wo kann man in Regensburg ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

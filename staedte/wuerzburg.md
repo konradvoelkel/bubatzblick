@@ -96,6 +96,10 @@ Tagsüber nicht: Die Brücke gehört zur Fußgängerzone, dort ist Konsum von 7 
 Sichtweiten-Zone liegt nicht auf ihr; abends verbietet es § 5 KCanG also nicht, solange keine
 Minderjährigen dabei sind.
 
+### Wo kann man in Würzburg ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

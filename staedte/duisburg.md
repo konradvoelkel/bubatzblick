@@ -93,6 +93,10 @@ Ja, die Stadt Duisburg hat eine veröffentlicht (Link oben). Sie misst von einem
 aus statt vom Eingang, und Gebäude nehmen dort keine Sicht; diese Karte hier kann deshalb von ihr
 abweichen. Im Zweifel gilt, was vor Ort ausgeschildert ist.
 
+### Wo kann man in Duisburg ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

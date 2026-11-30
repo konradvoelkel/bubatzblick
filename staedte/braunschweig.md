@@ -87,6 +87,10 @@ Zone) oder im Wald. Nicht auf Spiel- und Bolzplätzen, tagsüber nicht in den Fu
 Innenstadt, nie in Gegenwart von Minderjährigen. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und
 fehlende Einrichtungen kennt die Karte nicht.
 
+### Wo kann man in Braunschweig ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

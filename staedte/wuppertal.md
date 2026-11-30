@@ -91,6 +91,10 @@ Auf rund zwei Dritteln der Strecke verbietet es § 5 KCanG nicht; rot sind die A
 Spielplätzen und Sportanlagen. Auf der Trasse sind viele Familien und Kinder unterwegs, und in ihrer
 Gegenwart gilt das Verbot überall.
 
+### Wo kann man in Wuppertal ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
