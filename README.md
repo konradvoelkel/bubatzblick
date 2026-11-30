@@ -6,7 +6,7 @@ Ein Rust-Binary (`bubatz`) rechnet die Pipeline, das Ergebnis ist eine statische
 Karte (`zonen.pmtiles` + MapLibre) mit täglicher Aktualisierung.
 
 Lizenz Code AGPL-3.0-or-later (`LICENSE`); Texte und Recherche CC BY-NC-SA 4.0
-(`LICENSE-INHALTE.md`, nicht kommerziell; kommerzielle Lizenz auf Anfrage). Kartendaten ©
+(`LICENSE-INHALTE.md`, nicht kommerziell). Kartendaten ©
 OpenStreetMap-Mitwirkende, ODbL. Sicherheitslücken per E-Mail, nicht als Issue (`SECURITY.md`).
 Mitarbeit: `CONTRIBUTING.md`.
 

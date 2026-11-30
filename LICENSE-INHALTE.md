@@ -8,8 +8,8 @@ International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4
 © BubatzBlick (Konrad Völkel, Kontakt siehe Impressum auf <https://bubatzblick.de/impressum/>).
 Namensnennung: „BubatzBlick, bubatzblick.de“, mit Link und Hinweis auf diese Lizenz.
 
-**Kommerzielle Nutzung ist nicht erlaubt.** Wer die Inhalte kommerziell nutzen will, bekommt auf
-Anfrage eine gesonderte Lizenz (E-Mail an die Adresse im Impressum).
+**Kommerzielle Nutzung ist nicht erlaubt.** Eine Ausnahme gibt es nur durch eine vorherige,
+ausdrückliche schriftliche Vereinbarung mit dem Rechteinhaber.
 
 ## Was darunter fällt
 

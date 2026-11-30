@@ -145,9 +145,8 @@ allein die gesetzliche Sichtweite.
   (E-Mail an die Adresse im [Impressum](impressum/)).
 - Die Texte und die Recherche (Regeln mit Quellen, Städte- und Landesseiten) stehen unter
   [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de): Namensnennung
-  „BubatzBlick“, nicht kommerziell, Weitergabe unter gleichen Bedingungen. Für kommerzielle
-  Nutzung gibt es auf Anfrage eine gesonderte Lizenz (E-Mail an die Adresse im
-  [Impressum](impressum/)). Gesetzestexte, Zitate und die OSM-Daten sind davon ausgenommen.
+  „BubatzBlick“, nicht kommerziell, Weitergabe unter gleichen Bedingungen. Eine kommerzielle
+  Nutzung der Texte ist nicht erlaubt. Gesetzestexte, Zitate und die OSM-Daten sind davon ausgenommen.
 - Die Software (Berechnung und diese Seite) ist freie Software unter der
   [AGPL-3.0-or-later](https://www.gnu.org/licenses/agpl-3.0.de.html); der
   Quellcode liegt auf [GitHub](https://github.com/konradvoelkel/bubatzblick).
@@ -163,9 +162,8 @@ Die Kartenkacheln unter `tiles.bubatzblick.de` sind für diese Seite da. Fremde 
 Apps sollen sie nicht direkt einbinden, und automatisierte Massenabrufe werden gesperrt; das
 Projekt trägt die Abrufkosten selbst und kann sie für Dritte nicht tragen. Wer die Zonen
 nachnutzen will, bekommt das vollständige Kachelarchiv (ODbL, mit Namensnennung und
-Weitergabe unter gleichen Bedingungen) auf Anfrage und kann es selbst ausliefern;
-für Erweiterungen und kommerzielle Nutzung der Texte genügt eine E-Mail an die Adresse im
-[Impressum](impressum/).
+Weitergabe unter gleichen Bedingungen) auf Anfrage (E-Mail an die Adresse im
+[Impressum](impressum/)) und kann es selbst ausliefern.
 
 ## Häufige Fragen
 

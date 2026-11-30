@@ -11,6 +11,16 @@ Karte selbst.
 
 ### Hinzugefügt
 
+- Städteseiten: „Wo kann man in X ungestört kiffen?“ auf allen 42 Seiten; Orte wie Friedhöfe, Messen,
+  Kliniken und Naturschutzgebiete schließt der Bau nach dem Namen aus, weitere von Hand
+  (`staedte/ungestoert.toml`). „Häufige Fragen“ sprachlich vereinheitlicht; die Antwort auf „Wie genau ist
+  das?“ kommt aus dem Bau (`[[genauigkeit]]`).
+- Karte: Das Fenster zu „Mein Standort“ nennt jetzt „Hier liegt eine Verbotszone / keine Zone (nach unserer
+  Rechnung)“ und die Genauigkeit des Standorts; „Ausschnitt teilen“ öffnet das Teilen-Menü des Geräts, wo es
+  eines gibt; auf dem Telefon ist das Menü zugeklappt eine einzelne Zeile (Suche und „Menü“), das bisherige
+  Bedienfeld ist kürzer.
+- Lizenz der Inhalte: Texte und Recherche stehen unter CC BY-NC-SA 4.0 (`LICENSE-INHALTE.md`), der Code
+  bleibt AGPL-3.0-or-later; „Über“ nennt die Nutzungsbedingungen für die Kacheln.
 - Seiten neben `/stadt/`: `/erklaerung/` (100-Meter-Regel), `/zusatzverbote/`, `/hochschulen/` und
   `/stadion/` aus `regeln/regeln.toml` (174 Regeln mit Quelle, Stand und Sicherheit), `/land/` mit 13
   Landesseiten (Zuständigkeit, Bußgeldkataloge, Rauchverbote) und `/hilfe/` (Beratungsangebote öffentlicher
