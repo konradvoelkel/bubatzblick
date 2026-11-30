@@ -92,3 +92,10 @@ def test_herkunft_wie_in_security_txt() -> None:
     assert m, "security.txt ohne Canonical"
     u = urlsplit(m.group(1))
     assert f"{u.scheme}://{u.netloc}" == herkunft(sitemap_adressen())
+
+
+def test_indexnow_schluesseldatei_stimmt() -> None:
+    """IndexNow: viewer/<Schluessel>.txt enthaelt genau den Schluessel (scripts/indexnow.py)."""
+    dateien = [p for p in VIEWER.glob("*.txt") if re.fullmatch(r"[0-9a-f]{32}", p.stem)]
+    assert len(dateien) == 1
+    assert dateien[0].read_text(encoding="utf-8").strip() == dateien[0].stem
