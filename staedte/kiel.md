@@ -67,9 +67,11 @@ Kinder, und in ihrer Gegenwart gilt das Verbot ohnehin.
 ## Was sonst noch gilt
 
 In Schleswig-Holstein sind die örtlichen Ordnungsbehörden für Verstöße gegen die Konsumverbote
-zuständig, in Kiel also die Stadt ([Landesportal Schleswig-Holstein](https://www.schleswig-holstein.de/DE/fachinhalte/V/verbraucherschutz/cannabis/cannabis_mllev)). Die
-Beträge im Bußgeldkatalog des Landes haben wir nicht nachlesen können; das Gesetz erlaubt bis zu
-30.000 Euro. Seit Oktober 2026 ist gerauchtes Cannabis im Land außerdem in Gebäuden wie Gaststätten,
+zuständig, in Kiel also die Stadt ([Landesportal Schleswig-Holstein](https://www.schleswig-holstein.de/DE/fachinhalte/V/verbraucherschutz/cannabis/cannabis_mllev)). Nach dem
+Bußgeldkatalog des Landes kostet Konsum in Gegenwart von Minderjährigen 1.000 Euro und Konsum an
+Schulen, Spielplätzen, Jugendeinrichtungen, Sportstätten oder in der Fußgängerzone 500 Euro; wer
+innerhalb von drei Jahren erneut belangt wird, zahlt das Doppelte
+([Bußgeldkatalog, Amtsblatt Nr. 31/2024](https://umwelt-online.de/recht/lebensmt/laender/sh/kcang_bussgeld.htm)). Seit Oktober 2026 ist gerauchtes Cannabis im Land außerdem in Gebäuden wie Gaststätten,
 Behörden und Hochschulen verboten
 ([Gesetzesänderung](https://www.umwelt-online.de/recht/arbeitss/arbeitsrecht/laender/sh/z26_0088.htm)).
 Eigene Verbotszonen für Cannabis hat Kiel nicht (Stand {{stand}}).

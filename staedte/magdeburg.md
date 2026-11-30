@@ -70,9 +70,10 @@ einen Spielplatz.
 ## Was sonst noch gilt
 
 In Sachsen-Anhalt ahndet nicht die Stadt Verstöße gegen die Konsumverbote, sondern eine
-Landesbehörde; Polizei und Ordnungsamt geben sie dorthin ab. Die Landesregierung nennt bis zu 500
-Euro, etwa vor Schulen und Spielplätzen, und bis zu 1.000 Euro in Gegenwart von Minderjährigen
-([Staatskanzlei, September 2024](https://presse.sachsen-anhalt.de/wp-content/uploads/pdf/staatskanzlei_10_09_2024_Pressemitteilung_konsumcannabisgesetz-kabinett-legt-zustaendige-behoerde-zur-ahndung-von-ordnungswidrigkeiten-fest.pdf)).
+Landesbehörde; Polizei und Ordnungsamt geben sie dorthin ab. Der Bußgeldkatalog des Landes sieht für
+Konsum an verbotenen Orten nach § 5 Abs. 2 KCanG 100 bis 500 Euro vor, für Konsum in Gegenwart von
+Minderjährigen 300 bis 1.000 Euro
+([Bußgeldkatalog, MBl. LSA Nr. 28/2024](https://verbraucherschutz.sachsen-anhalt.de/arbeitsschutz/konsumcannabisgesetz)).
 Von August 2024 bis März 2026 hat das Landesverwaltungsamt 18 Bußgeldbescheide erlassen, die meisten
 wegen Konsum an verbotenen Orten, zwischen 50 und 650 Euro; 650 Euro waren es für Konsum in Gegenwart
 von Minderjährigen

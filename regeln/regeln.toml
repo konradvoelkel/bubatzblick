@@ -153,7 +153,7 @@ rechtsgrundlage = "Beschluss der Landesregierung"
 quelle = "https://presse.sachsen-anhalt.de/wp-content/uploads/pdf/staatskanzlei_10_09_2024_Pressemitteilung_konsumcannabisgesetz-kabinett-legt-zustaendige-behoerde-zur-ahndung-von-ordnungswidrigkeiten-fest.pdf"
 stand = 2026-11-27
 sicherheit = "hoch"
-text = "Nicht die Stadt, sondern eine Landesbehörde ahndet Verstöße, seit August 2024 das Landesverwaltungsamt; die Landesregierung nannte 2024 bis zu 500 Euro, in Gegenwart von Minderjährigen bis zu 1.000 Euro."
+text = "Nicht die Stadt, sondern eine Landesbehörde ahndet Verstöße, seit August 2024 das Landesverwaltungsamt; die Beträge stehen im Bußgeldkatalog des Landes."
 
 [[regel]]
 id = "land-sachsen-anhalt-bussgelder"
@@ -2257,7 +2257,7 @@ rechtsgrundlage = "Angabe des Landes Schleswig-Holstein"
 quelle = "https://www.schleswig-holstein.de/DE/fachinhalte/V/verbraucherschutz/cannabis/cannabis_mllev"
 stand = 2026-11-27
 sicherheit = "mittel"
-text = "In Schleswig-Holstein sind die örtlichen Ordnungsbehörden für Verstöße gegen die Konsumverbote zuständig, in den Städten also die Stadt. Die Beträge im Bußgeldkatalog des Landes sind nicht belegt; das Gesetz erlaubt bis zu 30.000 Euro."
+text = "In Schleswig-Holstein sind die örtlichen Ordnungsbehörden für Verstöße gegen die Konsumverbote zuständig, in den Städten also die Stadt. Die Beträge stehen im Bußgeldkatalog des Landes."
 
 [[regel]]
 id = "land-schleswig-holstein-rauchverbot-gebaeude"
@@ -2465,3 +2465,29 @@ quelle = "https://www.saarland.de/SharedDocs/Downloads/DE/masfg/gesundheit/dld_b
 stand = 2026-11-30
 sicherheit = "hoch"
 text = "Konsum nach § 5 Abs. 1 (in Gegenwart von Minderjährigen) kostet 1.000 Euro, Konsum nach § 5 Abs. 2 (Schulen, Spielplätze, Jugendeinrichtungen, Sportstätten, Fußgängerzone, Anbauvereinigungen) 400 Euro, Konsum im militärischen Bereich nach § 5 Abs. 3 250 Euro, jeweils für Personen ab 14 Jahren. Das Verwarnungsgeld beträgt in Ausnahmefällen regelmäßig 50 Euro. Für die Verfolgung war nach dem Katalog (Stand Dezember 2024) das Gesundheitsministerium zuständig; der Katalog ist eine Richtlinie."
+
+[[regel]]
+id = "land-sachsen-anhalt-bussgeldkatalog"
+ort = "land:sachsen-anhalt"
+art = "bussgeld"
+titel = "Sachsen-Anhalt: Bußgeldkatalog Konsumcannabis"
+verbot = ["keine"]
+wann = "bei Konsum an verbotenen Orten"
+rechtsgrundlage = "Bußgeldkatalog Konsumcannabis, Bekanntmachung des Ministeriums für Arbeit, Soziales, Gesundheit und Gleichstellung vom 2. Juli 2024 (MBl. LSA Nr. 28/2024 vom 22. Juli 2024, S. 501)"
+quelle = "https://verbraucherschutz.sachsen-anhalt.de/arbeitsschutz/konsumcannabisgesetz"
+stand = 2026-11-30
+sicherheit = "hoch"
+text = "Konsum nach § 5 Abs. 1 KCanG (in Gegenwart von Minderjährigen) kostet 300 bis 1.000 Euro, Konsum nach § 5 Abs. 2 KCanG (Schulen, Spielplätze, Jugendeinrichtungen, Sportstätten, Fußgängerzone, Anbauvereinigungen) 100 bis 500 Euro, jeweils für Personen ab 14 Jahren; für den militärischen Bereich (§ 5 Abs. 3) nennt der Katalog keinen Satz. Bei fahrlässigem Handeln soll im Regelfall von der Hälfte der Sätze ausgegangen werden. Der Katalog ist eine Richtlinie."
+
+[[regel]]
+id = "land-schleswig-holstein-bussgeldkatalog"
+ort = "land:schleswig-holstein"
+art = "bussgeld"
+titel = "Schleswig-Holstein: Bußgeldkatalog Konsumcannabis"
+verbot = ["keine"]
+wann = "bei Konsum an verbotenen Orten"
+rechtsgrundlage = "Bußgeldkatalog Konsumcannabis, Erlass des Ministeriums für Landwirtschaft, ländliche Räume, Europa und Verbraucherschutz vom 5. Juli 2024 (Amtsbl. Schl.-H. Nr. 31 vom 29. Juli 2024, S. 1120)"
+quelle = "https://umwelt-online.de/recht/lebensmt/laender/sh/kcang_bussgeld.htm"
+stand = 2026-11-30
+sicherheit = "hoch"
+text = "Konsum nach § 5 Abs. 1 KCanG (in Gegenwart von Minderjährigen) kostet 1.000 Euro, nach § 5 Abs. 2 KCanG (Schulen, Spielplätze, Jugendeinrichtungen, Sportstätten, Fußgängerzone, Anbauvereinigungen) 500 Euro, nach § 5 Abs. 3 KCanG (militärischer Bereich) 300 Euro, jeweils für Personen ab 14 Jahren. Die Sätze gelten für den vorsätzlichen Erstverstoß; wer innerhalb von drei Jahren erneut belangt wurde, zahlt das Doppelte, bei Fahrlässigkeit gilt die Hälfte. Der Katalog ist eine Richtlinie."
