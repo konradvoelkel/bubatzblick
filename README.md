@@ -5,8 +5,9 @@ ganz Deutschland, aus OpenStreetMap — [bubatzblick.de](https://bubatzblick.de)
 Ein Rust-Binary (`bubatz`) rechnet die Pipeline, das Ergebnis ist eine statische
 Karte (`zonen.pmtiles` + MapLibre) mit täglicher Aktualisierung.
 
-Lizenz AGPL-3.0-or-later (`LICENSE`). Kartendaten © OpenStreetMap-Mitwirkende,
-ODbL. Sicherheitslücken per E-Mail, nicht als Issue (`SECURITY.md`).
+Lizenz Code AGPL-3.0-or-later (`LICENSE`); Texte und Recherche CC BY-NC-SA 4.0
+(`LICENSE-INHALTE.md`, nicht kommerziell; kommerzielle Lizenz auf Anfrage). Kartendaten ©
+OpenStreetMap-Mitwirkende, ODbL. Sicherheitslücken per E-Mail, nicht als Issue (`SECURITY.md`).
 Mitarbeit: `CONTRIBUTING.md`.
 
 ## Verfahren
