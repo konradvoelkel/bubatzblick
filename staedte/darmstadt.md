@@ -84,10 +84,7 @@ gefunden. Eigene Verbotszonen für Cannabis außer am Stadion hat Darmstadt nich
 
 ### Wo darf man in Darmstadt kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Park Rosenhöhe ({{park:Park Rosenhöhe}} in einer
-Zone) und im Westwald ({{wald:Westwald}}). Tagsüber nicht in der Fußgängerzone, nicht am Böllenfalltor bei Veranstaltungen,
-nie in Gegenwart von Minderjährigen und nicht gegen ein Hausrecht. Weiß heißt nicht sicher erlaubt:
-Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Park Rosenhöhe ({{park:Park Rosenhöhe}} in einer Zone) und im Westwald ({{wald:Westwald}}). Verboten bleibt es tagsüber in der Fußgängerzone, am Böllenfalltor bei Veranstaltungen und überall in Gegenwart von Minderjährigen; ein Hausrecht kann mehr verbieten.
 
 ### Wo kann man in Darmstadt ungestört kiffen?
 
@@ -95,8 +92,4 @@ Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

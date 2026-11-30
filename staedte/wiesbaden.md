@@ -77,10 +77,7 @@ Verbotszonen für Cannabis hat Wiesbaden nicht (Stand {{stand}}).
 
 ### Wo darf man in Wiesbaden kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Kurpark ({{park:Kurpark}} in einer Zone).
-Tagsüber nicht in den Fußgängerzonen der Innenstadt, nie in Gegenwart von Minderjährigen und nicht
-gegen ein Hausrecht, wie auf dem Gelände der Hochschule RheinMain. Weiß heißt nicht sicher erlaubt:
-Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Kurpark ({{park:Kurpark}} in einer Zone). Verboten bleibt es tagsüber in den Fußgängerzonen der Innenstadt und überall in Gegenwart von Minderjährigen; ein Hausrecht kann mehr verbieten, etwa auf dem Gelände der Hochschule RheinMain.
 
 ### Wo kann man in Wiesbaden ungestört kiffen?
 
@@ -88,8 +85,4 @@ Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

@@ -104,11 +104,7 @@ Eigene Verbotszonen für Cannabis hat Hannover nicht (Stand {{stand}}).
 
 ### Wo darf man in Hannover kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa in weiten Teilen der Eilenriede ({{ort:Eilenriede}}
-in einer Zone) und des Großen Gartens in Herrenhausen ({{garten:Großer Garten}}). Nicht auf Spiel-
-und Bolzplätzen, tagsüber nicht in den Fußgängerzonen, nie in Gegenwart von Minderjährigen und nicht
-gegen ein Hausrecht. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt
-die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel in weiten Teilen der Eilenriede ({{ort:Eilenriede}} in einer Zone) und des Großen Gartens in Herrenhausen ({{garten:Großer Garten}}). Verboten bleibt es auf Spiel- und Bolzplätzen, tagsüber in den Fußgängerzonen und überall in Gegenwart von Minderjährigen; ein Hausrecht kann mehr verbieten.
 
 ### Darf man am Maschsee kiffen?
 
@@ -122,8 +118,4 @@ das Maschseefest hat keine eigene Regel, die wir gefunden haben.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

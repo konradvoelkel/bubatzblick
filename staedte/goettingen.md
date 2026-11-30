@@ -75,10 +75,7 @@ Deutschen Zentrums für Luft- und Raumfahrt liegt zu {{hochschule:DLR-Standort G
 
 ### Wo darf man in Göttingen kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Stadtwald ({{wald:Göttinger Stadtwald}} in einer
-Zone). Nicht auf Spiel- und Bolzplätzen, tagsüber nicht in der Fußgängerzone der Innenstadt, nie in
-Gegenwart von Minderjährigen. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende
-Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Stadtwald ({{wald:Göttinger Stadtwald}} in einer Zone). Verboten bleibt es auf Spiel- und Bolzplätzen, tagsüber in der Fußgängerzone der Innenstadt und überall in Gegenwart von Minderjährigen.
 
 ### Wo kann man in Göttingen ungestört kiffen?
 
@@ -86,8 +83,4 @@ Einrichtungen kennt die Karte nicht.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

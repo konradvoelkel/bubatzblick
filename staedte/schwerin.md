@@ -69,10 +69,7 @@ Spielplätzen und Sportstätten oder in der Fußgängerzone 500 bis 750 Euro. Da
 
 ### Wo darf man in Schwerin kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Burggarten ({{ort:Burggarten}} in einer Zone),
-solange er offen ist. Nicht auf Spielanlagen, tagsüber nicht in der Fußgängerzone der Altstadt, nie in
-Gegenwart von Minderjährigen. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende
-Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Burggarten ({{ort:Burggarten}} in einer Zone), solange er offen ist. Verboten bleibt es auf Spielanlagen, tagsüber in der Fußgängerzone der Altstadt und überall in Gegenwart von Minderjährigen.
 
 ### Wo kann man in Schwerin ungestört kiffen?
 
@@ -80,8 +77,4 @@ Einrichtungen kennt die Karte nicht.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

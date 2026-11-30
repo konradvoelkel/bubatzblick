@@ -84,10 +84,7 @@ Eigene Verbotszonen für Cannabis hat Magdeburg nicht (Stand {{stand}}).
 
 ### Wo darf man in Magdeburg kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa in großen Teilen des Rotehornparks
-({{park:Rotehornpark}} in einer Zone). Nicht auf öffentlichen Spielplätzen, tagsüber nicht in der
-Fußgängerzone, nie in Gegenwart von Minderjährigen. Weiß heißt nicht sicher erlaubt: Hecken, Bäume
-und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel in großen Teilen des Rotehornparks ({{park:Rotehornpark}} in einer Zone). Verboten bleibt es auf öffentlichen Spielplätzen, tagsüber in der Fußgängerzone und überall in Gegenwart von Minderjährigen.
 
 ### Wo kann man in Magdeburg ungestört kiffen?
 
@@ -95,8 +92,4 @@ und fehlende Einrichtungen kennt die Karte nicht.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

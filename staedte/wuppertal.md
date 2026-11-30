@@ -80,10 +80,7 @@ Cannabis im Gebäude und draußen auf dem Gelände verboten
 
 ### Wo darf man in Wuppertal kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa in den Wäldern ({{wald_zone}} in einer Zone) und im
-Mirker Hain ({{ort:Mirker Hain}}). Tagsüber nicht in den Fußgängerzonen in Elberfeld und Barmen, nie
-in Gegenwart von Minderjährigen und nicht gegen ein Hausrecht. Weiß heißt nicht sicher erlaubt:
-Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel in den Wäldern ({{wald_zone}} in einer Zone) und im Mirker Hain ({{ort:Mirker Hain}}). Verboten bleibt es tagsüber in den Fußgängerzonen in Elberfeld und Barmen und überall in Gegenwart von Minderjährigen; ein Hausrecht kann mehr verbieten.
 
 ### Darf man auf der Nordbahntrasse kiffen?
 
@@ -97,8 +94,4 @@ Gegenwart gilt das Verbot überall.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

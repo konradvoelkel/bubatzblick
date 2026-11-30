@@ -78,11 +78,7 @@ Saarbrücken nicht (Stand {{stand}}).
 
 ### Wo darf man in Saarbrücken kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im St. Johanner Stadtwald
-({{wald:St. Johanner Stadtwald}} in einer Zone) oder abends auf dem St. Johanner Markt. Tagsüber nicht
-in den Fußgängerzonen, nicht auf Schulhöfen, die als Spielplatz offen sind, nie in Gegenwart von
-Minderjährigen. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die
-Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im St. Johanner Stadtwald ({{wald:St. Johanner Stadtwald}} in einer Zone) oder abends auf dem St. Johanner Markt. Verboten bleibt es tagsüber in den Fußgängerzonen, auf Schulhöfen, die als Spielplatz offen sind, und überall in Gegenwart von Minderjährigen.
 
 ### Wo kann man in Saarbrücken ungestört kiffen?
 
@@ -90,8 +86,4 @@ Karte nicht.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

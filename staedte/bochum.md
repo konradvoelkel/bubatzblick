@@ -79,10 +79,8 @@ ausdrücklich auch medizinisches Cannabis
 
 ### Wo darf man in Bochum kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Weitmarer Holz ({{wald:Weitmarer Holz}} in einer
-Zone) und in weiten Teilen des Westparks ({{park:Westpark}}). Tagsüber nicht in den Fußgängerzonen,
-nie in Gegenwart von Minderjährigen und nicht gegen ein Hausrecht. Weiß heißt nicht sicher erlaubt:
-Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Weitmarer Holz ({{wald:Weitmarer Holz}} in einer
+Zone) und in weiten Teilen des Westparks ({{park:Westpark}}). Verboten bleibt es tagsüber in den Fußgängerzonen und überall in Gegenwart von Minderjährigen; ein Hausrecht kann mehr verbieten.
 
 ### Darf man im Bermudadreieck kiffen?
 
@@ -95,8 +93,4 @@ In den Lokalen und auf ihren Terrassen kann der Wirt es per Hausrecht untersagen
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

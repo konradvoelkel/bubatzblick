@@ -146,10 +146,8 @@ Eigene Verbotszonen für Cannabis haben Senat und Bezirke nicht festgelegt (Stan
 
 ### Wo darf man in Berlin kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Spandauer Forst ({{wald:Spandauer Forst}} in
-einer Zone) und in den Müggelbergen ({{wald:Müggelberge}}). Tagsüber nicht in den Fußgängerzonen,
-nie in Gegenwart von Minderjährigen und nicht gegen ein Hausrecht. Weiß heißt nicht sicher erlaubt:
-Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Spandauer Forst ({{wald:Spandauer Forst}} in
+einer Zone) und in den Müggelbergen ({{wald:Müggelberge}}). Verboten bleibt es tagsüber in den Fußgängerzonen und überall in Gegenwart von Minderjährigen; ein Hausrecht kann mehr verbieten.
 
 ### Darf man im Görlitzer Park kiffen?
 
@@ -163,8 +161,4 @@ Gegenwart von Kindern und Jugendlichen.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

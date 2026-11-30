@@ -109,11 +109,7 @@ Alten Botanischen Garten gibt es nicht (Stand {{stand}}).
 
 ### Wo darf man in München kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Hofgarten ({{ort:Hofgarten}} in einer Zone) und
-im Schlosspark Nymphenburg ({{park:Schlosspark Nymphenburg}}). Nicht in der lila Zone am Alten
-Botanischen Garten, tagsüber nicht in der Fußgängerzone der Altstadt, nie in Gegenwart von
-Minderjährigen, gerauchtes Cannabis außerdem nicht in Biergärten und auf Volksfesten. Weiß heißt
-nicht sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Hofgarten ({{ort:Hofgarten}} in einer Zone) und im Schlosspark Nymphenburg ({{park:Schlosspark Nymphenburg}}). Verboten bleibt es in der lila Zone am Alten Botanischen Garten, tagsüber in der Fußgängerzone der Altstadt und überall in Gegenwart von Minderjährigen; gerauchtes Cannabis ist außerdem in Biergärten und auf Volksfesten untersagt.
 
 ### Darf man im Englischen Garten kiffen?
 
@@ -127,8 +123,4 @@ Biergärten und das Verbot in Gegenwart von Kindern und Jugendlichen.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

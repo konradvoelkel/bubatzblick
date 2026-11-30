@@ -734,7 +734,7 @@ def ungestoert_md(stadt: dict, d: dict) -> str:
     if not kandidaten:
         return (
             f"In {name} liegt jeder Park und jeder Wald ab 2 Hektar zu mehr als 15 % in einer "
-            "Verbotszone. Kaum ein größerer Ort bleibt also frei; die Karte zeigt, wo."
+            "Verbotszone. Die Karte zeigt, wo trotzdem Platz bleibt."
         )
     nennung = []
     for _art, m in kandidaten[:3]:
@@ -743,12 +743,24 @@ def ungestoert_md(stadt: dict, d: dict) -> str:
         nennung.append(f"{m['name']} ({zahl(m['flaeche_ha'], 1)}\u00a0ha, {zone_text})")
     liste = ", ".join(nennung[:-1]) + (" und " if len(nennung) > 1 else "") + nennung[-1]
     return (
-        f"Nach unserer Rechnung liegen in {name} zum Beispiel {liste} fast ganz außerhalb der "
-        "Verbotszonen; gemeint sind Parks und Wälder ab 2 Hektar, von denen höchstens 15 % in "
-        "einer Zone liegen. Das ist eine Beschreibung der Karte, keine Empfehlung: Weiß heißt "
-        "nicht sicher erlaubt, denn Hecken, Bäume und Kinder in der Nähe löst das Verbot "
-        "trotzdem aus, und nie vor Minderjährigen. Unterwegs sind höchstens 25 Gramm erlaubt "
-        "(§ 3 KCanG)."
+        f"Nach unserer Rechnung bleiben in {name} zum Beispiel {liste} fast ganz frei von "
+        "Verbotszonen. Gemeint sind Parks und Wälder ab 2 Hektar, in denen höchstens 15 % der "
+        "Fläche in einer Zone liegen. Das beschreibt nur die Karte, keine Empfehlung: Auch dort "
+        "gilt das Verbot in Gegenwart von Minderjährigen, und Parkordnungen oder Landesrecht "
+        "können das Rauchen trotzdem untersagen."
+    )
+
+
+def genauigkeit_md(w: dict) -> str:
+    """Gemeinsame Antwort auf "Wie genau ist das?" mit Hinweis auf Korrekturen in OSM."""
+    return (
+        "Die Karte wird täglich aus OpenStreetMap gerechnet, Gebäude gelten als Sichthindernis; "
+        f"die Zahlen auf dieser Seite sind vom {w['stand']}. Weiß heißt nicht sicher erlaubt: "
+        "Hecken, Bäume und Einrichtungen, die in OpenStreetMap fehlen, kennt die Karte nicht. "
+        "Eine Orientierungshilfe, keine Rechtsauskunft "
+        "([wie gerechnet wird](../technik/)).\n\n"
+        '<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag '
+        "darauf auf der Karte; bitte nur eintragen, was es vor Ort gibt.</p>"
     )
 
 
@@ -773,6 +785,7 @@ def baue(stadt: dict) -> pathlib.Path:
     src = einsetzen((QUELLE / f"{slug}.md").read_text(encoding="utf-8"), w, f"staedte/{slug}.md")
     src = src.replace("[[kategorien]]", kategorien_tabelle(d))
     src = src.replace("[[ungestoert]]", ungestoert_md(stadt, d))
+    src = src.replace("[[genauigkeit]]", genauigkeit_md(w))
     if "[[landesrecht]]" in src:
         src = src.replace("[[landesrecht]]", landesrecht_md(stadt))
         from build_seiten import LAENDER  # erst hier: build_seiten importiert dieses Modul

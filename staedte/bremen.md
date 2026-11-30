@@ -95,11 +95,8 @@ Verbotszonen für Cannabis hat Bremen nicht (Stand {{stand}}).
 
 ### Wo darf man in Bremen kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa auf der Wiese am Werdersee
-({{ort:Werdersee (Wiese und Badestelle)}} in einer Zone). Nicht im Bürgerpark, dessen Parkordnung
-Cannabis verbietet, nicht auf dem Gelände der Universität, tagsüber nicht in den Fußgängerzonen und
-nie in Gegenwart von Minderjährigen. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende
-Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel auf der Wiese am Werdersee
+({{ort:Werdersee (Wiese und Badestelle)}} in einer Zone). Verboten bleibt es im Bürgerpark, dessen Parkordnung Cannabis untersagt, auf dem Gelände der Universität, tagsüber in den Fußgängerzonen, und überall in Gegenwart von Minderjährigen.
 
 ### Darf man im Bürgerpark kiffen?
 
@@ -112,8 +109,4 @@ Karte keine Zone zeigt.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

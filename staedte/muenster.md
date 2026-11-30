@@ -81,10 +81,7 @@ Sportstätte ohnehin eine Verbotszone.
 
 ### Wo darf man in Münster kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Schlossgarten ({{park:Schlossgarten}} in einer
-Zone), aber nicht im Botanischen Garten daneben, dessen Hausordnung Cannabis verbietet. Tagsüber
-nicht in den Fußgängerzonen der Altstadt und nie in Gegenwart von Minderjährigen. Weiß heißt nicht
-sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Schlossgarten ({{park:Schlossgarten}} in einer Zone), aber nicht im Botanischen Garten daneben, dessen Hausordnung Cannabis verbietet. Verboten bleibt es tagsüber in den Fußgängerzonen der Altstadt und überall in Gegenwart von Minderjährigen.
 
 ### Darf man am Aasee kiffen?
 
@@ -97,8 +94,4 @@ Sportanlagen. In Gegenwart von Kindern und Jugendlichen gilt das Verbot überall
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

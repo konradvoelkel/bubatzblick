@@ -109,11 +109,7 @@ ist die Stadt. Weitere Verbotszonen der Stadt außer der am Hauptbahnhof gibt es
 
 ### Wo darf man in Nürnberg kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa in weiten Teilen des Volksparks Dutzendteich
-({{park:Volkspark Dutzendteich}} in einer Zone). Nicht in der lila Zone am Hauptbahnhof, tagsüber
-nicht in den Fußgängerzonen der Altstadt, nie in Gegenwart von Minderjährigen, gerauchtes Cannabis
-außerdem nicht in Biergärten und auf Volksfesten. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und
-fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel in weiten Teilen des Volksparks Dutzendteich ({{park:Volkspark Dutzendteich}} in einer Zone). Verboten bleibt es in der lila Zone am Hauptbahnhof, tagsüber in den Fußgängerzonen der Altstadt und überall in Gegenwart von Minderjährigen; gerauchtes Cannabis ist außerdem in Biergärten und auf Volksfesten untersagt.
 
 ### Darf man am Hauptbahnhof kiffen?
 
@@ -126,8 +122,4 @@ Patienten, und schon das Mitführen zum Konsum vor Ort.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

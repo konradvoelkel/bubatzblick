@@ -123,10 +123,7 @@ das Rauchen von Tabak, also auch von Joints mit Tabak. [[landesrecht]] Zuständi
 
 ### Wo darf man in Düsseldorf kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa am Elbsee ({{see:Elbsee}} in einer Zone) und auf
-den Rheinwiesen in Oberkassel ({{ort:Rheinwiesen Oberkassel}}). Tagsüber nicht in den Fußgängerzonen
-der Altstadt, nie in Gegenwart von Minderjährigen und nicht gegen ein Hausrecht. Weiß heißt nicht
-sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel am Elbsee ({{see:Elbsee}} in einer Zone) und auf den Rheinwiesen in Oberkassel ({{ort:Rheinwiesen Oberkassel}}). Verboten bleibt es tagsüber in den Fußgängerzonen der Altstadt und überall in Gegenwart von Minderjährigen; ein Hausrecht kann mehr verbieten.
 
 ### Gilt das Verbot auch am Rhein?
 
@@ -140,8 +137,4 @@ und Feste wie die Rheinkirmes ändern das.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

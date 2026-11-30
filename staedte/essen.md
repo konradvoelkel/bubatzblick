@@ -76,10 +76,7 @@ Hafenstraße und die Hausordnung von Zollverein nennen Cannabis nicht.
 
 ### Wo darf man in Essen kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Baldeneyer Wald am See ({{wald:Baldeneyer Wald}}
-in einer Zone). Tagsüber nicht in den Fußgängerzonen der Innenstadt, nie in Gegenwart von
-Minderjährigen und nicht gegen ein Hausrecht. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und
-fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Baldeneyer Wald am See ({{wald:Baldeneyer Wald}} in einer Zone). Verboten bleibt es tagsüber in den Fußgängerzonen der Innenstadt und überall in Gegenwart von Minderjährigen; ein Hausrecht kann mehr verbieten.
 
 ### Darf man im Grugapark kiffen?
 
@@ -93,8 +90,4 @@ das Verbot überall.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

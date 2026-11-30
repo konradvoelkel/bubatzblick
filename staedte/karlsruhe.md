@@ -82,11 +82,7 @@ zu {{hochschule:Pädagogische Hochschule Karlsruhe}} in einer Zone, die Hochschu
 
 ### Wo darf man in Karlsruhe kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Hardtwald ({{wald:Hardtwald}} in einer Zone) und
-auf dem Schlossplatz ({{platz:Schlossplatz}}). Tagsüber nicht in Fußgängerbereichen wie der
-Kaiserstraße, nie in Gegenwart von Minderjährigen, gerauchtes Cannabis außerdem nicht an
-Haltestellen, auf Spielplätzen, Schulgeländen und in Freibädern. Weiß heißt nicht sicher erlaubt:
-Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Hardtwald ({{wald:Hardtwald}} in einer Zone) und auf dem Schlossplatz ({{platz:Schlossplatz}}). Verboten bleibt es tagsüber in Fußgängerbereichen wie der Kaiserstraße und überall in Gegenwart von Minderjährigen; gerauchtes Cannabis ist außerdem an Haltestellen, auf Spielplätzen, Schulgeländen und in Freibädern untersagt.
 
 ### Darf man im Schlossgarten kiffen?
 
@@ -99,8 +95,4 @@ es nicht. In Gegenwart von Kindern und Jugendlichen gilt das Verbot überall.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

@@ -87,10 +87,7 @@ Eigene Verbotszonen für Cannabis hat Potsdam nicht (Stand {{stand}}).
 
 ### Wo darf man in Potsdam kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa in großen Teilen des Parks Sanssouci
-({{park:Park Sanssouci}} in einer Zone), solange er offen ist. Tagsüber nicht in der Brandenburger
-Straße, nie in Gegenwart von Minderjährigen und nicht gegen ein Hausrecht. Weiß heißt nicht sicher
-erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel in großen Teilen des Parks Sanssouci ({{park:Park Sanssouci}} in einer Zone), solange er offen ist. Verboten bleibt es tagsüber in der Brandenburger Straße und überall in Gegenwart von Minderjährigen; ein Hausrecht kann mehr verbieten.
 
 ### Wo kann man in Potsdam ungestört kiffen?
 
@@ -98,8 +95,4 @@ erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

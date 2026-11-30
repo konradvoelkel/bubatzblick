@@ -80,10 +80,7 @@ das Gesetz erlaubt bis zu 30.000 Euro. Eigene Verbotszonen für Cannabis hat Erf
 
 ### Wo darf man in Erfurt kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Steigerwald ({{wald:Steigerwald}} in einer Zone).
-Nicht auf Kinderspielplätzen, nicht im egapark, tagsüber nicht in den Fußgängerzonen, nie in
-Gegenwart von Minderjährigen. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende
-Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Steigerwald ({{wald:Steigerwald}} in einer Zone). Verboten bleibt es auf Kinderspielplätzen, im egapark, tagsüber in den Fußgängerzonen, und überall in Gegenwart von Minderjährigen.
 
 ### Wo kann man in Erfurt ungestört kiffen?
 
@@ -91,8 +88,4 @@ Einrichtungen kennt die Karte nicht.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

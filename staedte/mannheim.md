@@ -87,11 +87,7 @@ Verbotszonen für Cannabis hat Mannheim nicht (Stand {{stand}}).
 
 ### Wo darf man in Mannheim kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Waldpark am Rhein ({{wald:Waldpark}} in einer
-Zone). Nicht im Luisenpark und im Herzogenriedpark, deren Nutzungsordnung Cannabis verbietet,
-tagsüber nicht in den Fußgängerzonen, nie in Gegenwart von Minderjährigen, gerauchtes Cannabis
-außerdem nicht an Haltestellen, auf Spielplätzen, Schulgeländen und in Freibädern. Weiß heißt nicht
-sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Waldpark am Rhein ({{wald:Waldpark}} in einer Zone). Verboten bleibt es im Luisenpark und im Herzogenriedpark, deren Nutzungsordnung Cannabis untersagt, tagsüber in den Fußgängerzonen, und überall in Gegenwart von Minderjährigen; gerauchtes Cannabis ist außerdem an Haltestellen, auf Spielplätzen, Schulgeländen und in Freibädern untersagt.
 
 ### Gibt es eine amtliche Karte?
 
@@ -105,8 +101,4 @@ eingetragen sind; im Zweifel gilt, was vor Ort ausgeschildert ist.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

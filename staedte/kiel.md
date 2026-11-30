@@ -80,10 +80,7 @@ Eigene Verbotszonen für Cannabis hat Kiel nicht (Stand {{stand}}).
 
 ### Wo darf man in Kiel kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa an großen Teilen der Kiellinie ({{ort:Kiellinie}} in
-einer Zone). Tagsüber nicht in der Holstenstraße, nie in Gegenwart von Minderjährigen und nicht in
-Gaststätten. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die
-Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel an großen Teilen der Kiellinie ({{ort:Kiellinie}} in einer Zone). Verboten bleibt es tagsüber in der Holstenstraße und überall in Gegenwart von Minderjährigen; in Gaststätten ist es ebenfalls untersagt.
 
 ### Wo kann man in Kiel ungestört kiffen?
 
@@ -91,8 +88,4 @@ Karte nicht.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

@@ -82,10 +82,8 @@ Eigene Verbotszonen für Cannabis hat Braunschweig nicht (Stand {{stand}}).
 
 ### Wo darf man in Braunschweig kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa am Kohlmarkt nach 20 Uhr ({{ort:Kohlmarkt}} in einer
-Zone) oder im Wald. Nicht auf Spiel- und Bolzplätzen, tagsüber nicht in den Fußgängerzonen der
-Innenstadt, nie in Gegenwart von Minderjährigen. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und
-fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel am Kohlmarkt nach 20 Uhr ({{ort:Kohlmarkt}} in einer
+Zone) oder im Wald. Verboten bleibt es auf Spiel- und Bolzplätzen, tagsüber in den Fußgängerzonen der Innenstadt und überall in Gegenwart von Minderjährigen.
 
 ### Wo kann man in Braunschweig ungestört kiffen?
 
@@ -93,8 +91,4 @@ fehlende Einrichtungen kennt die Karte nicht.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

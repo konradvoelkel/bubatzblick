@@ -86,11 +86,8 @@ Fußgängerzone.
 
 ### Wo darf man in Augsburg kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Siebentischwald ({{wald:Siebentischwald}} in einer
-Zone) und im Hofgarten. Nicht auf dem Friedensplatz in Oberhausen, tagsüber nicht in den Fußgängerzonen,
-nie in Gegenwart von Minderjährigen, gerauchtes Cannabis außerdem nicht in Biergärten und auf
-Volksfesten. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die Karte
-nicht.
+Außerhalb der roten Flächen, zum Beispiel im Siebentischwald ({{wald:Siebentischwald}} in einer
+Zone) und im Hofgarten. Verboten bleibt es auf dem Friedensplatz in Oberhausen, tagsüber in den Fußgängerzonen, und überall in Gegenwart von Minderjährigen; gerauchtes Cannabis ist außerdem in Biergärten und auf Volksfesten untersagt.
 
 ### Wo kann man in Augsburg ungestört kiffen?
 
@@ -98,8 +95,4 @@ nicht.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

@@ -147,11 +147,7 @@ haben sie nicht veröffentlicht.
 
 ### Wo darf man in Heidelberg kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa auf dem Philosophenweg ({{ort:Philosophenweg}} in
-einer Zone) und an der Thingstätte ({{ort:Thingstätte}}). Tagsüber nicht in der Hauptstraße und den
-anderen Fußgängerbereichen, nie in Gegenwart von Minderjährigen, gerauchtes Cannabis außerdem nicht
-an Haltestellen, auf Spielplätzen, Schulgeländen und in Freibädern. Weiß heißt nicht sicher erlaubt:
-Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel auf dem Philosophenweg ({{ort:Philosophenweg}} in einer Zone) und an der Thingstätte ({{ort:Thingstätte}}). Verboten bleibt es tagsüber in der Hauptstraße und den anderen Fußgängerbereichen und überall in Gegenwart von Minderjährigen; gerauchtes Cannabis ist außerdem an Haltestellen, auf Spielplätzen, Schulgeländen und in Freibädern untersagt.
 
 ### Darf man auf der Neckarwiese kiffen?
 
@@ -166,8 +162,4 @@ warmen Tagen oft da.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

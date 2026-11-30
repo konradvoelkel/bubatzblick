@@ -75,10 +75,7 @@ Land; beschlossen ist es noch nicht. Eigene Verbotszonen für Cannabis hat Mainz
 
 ### Wo darf man in Mainz kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Stadtpark ({{park:Stadtpark}} in einer Zone) und
-im Lennebergwald ({{wald:Lennebergwald}}). Tagsüber nicht in den Fußgängerzonen der Altstadt, nie in
-Gegenwart von Minderjährigen und nicht gegen ein Hausrecht. Weiß heißt nicht sicher erlaubt: Hecken,
-Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Stadtpark ({{park:Stadtpark}} in einer Zone) und im Lennebergwald ({{wald:Lennebergwald}}). Verboten bleibt es tagsüber in den Fußgängerzonen der Altstadt und überall in Gegenwart von Minderjährigen; ein Hausrecht kann mehr verbieten.
 
 ### Wo kann man in Mainz ungestört kiffen?
 
@@ -86,8 +83,4 @@ Bäume und fehlende Einrichtungen kennt die Karte nicht.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

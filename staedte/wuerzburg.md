@@ -85,15 +85,15 @@ Kinder sind dort trotzdem überall.
 
 ### Wo darf man in Würzburg kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Guttenberger Forst
-({{wald:Guttenberger Forst}} in einer Zone). Tagsüber nicht in der Fußgängerzone der Innenstadt, nie
-in Gegenwart von Minderjährigen, gerauchtes Cannabis außerdem nicht in Biergärten und auf Volksfesten.
-Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Guttenberger Forst ({{wald:Guttenberger Forst}} in
+einer Zone). Verboten bleibt es tagsüber in der Fußgängerzone der Innenstadt und überall in
+Gegenwart von Minderjährigen; gerauchtes Cannabis ist außerdem in Biergärten und auf Volksfesten
+untersagt.
 
 ### Darf man auf der Alten Mainbrücke kiffen?
 
 Tagsüber nicht: Die Brücke gehört zur Fußgängerzone, dort ist Konsum von 7 bis 20 Uhr verboten. Eine
-Sichtweiten-Zone liegt nicht auf ihr; abends verbietet es § 5 KCanG also nicht, solange keine
+Sichtweiten-Zone liegt nicht auf ihr; abends verbietet § 5 KCanG es dort nicht, solange keine
 Minderjährigen dabei sind.
 
 ### Wo kann man in Würzburg ungestört kiffen?
@@ -102,8 +102,4 @@ Minderjährigen dabei sind.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

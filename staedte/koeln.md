@@ -110,17 +110,16 @@ Eigene Verbotszonen für Cannabis über die Spielplätze hinaus hat Köln nicht 
 
 ### Wo darf man in Köln kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa im Königsforst ({{wald:Königsforst}} in einer Zone)
-und in weiten Teilen des Äußeren Grüngürtels ({{park:Äußerer Grüngürtel}}). Nicht auf Spiel- und
-Bolzplätzen, tagsüber nicht in den Fußgängerzonen, nie in Gegenwart von Minderjährigen und nicht
-gegen ein Hausrecht. Weiß heißt nicht sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt
-die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel im Königsforst ({{wald:Königsforst}} in einer Zone) und
+in weiten Teilen des Äußeren Grüngürtels ({{park:Äußerer Grüngürtel}}). Verboten bleibt es auf
+Spiel- und Bolzplätzen, tagsüber in den Fußgängerzonen und überall in Gegenwart von Minderjährigen;
+ein Hausrecht kann mehr verbieten.
 
 ### Darf man an Karneval kiffen?
 
-Wo Kinder und Jugendliche mitfeiern, nein, und das ist an Karneval fast überall. In den
-Fußgängerzonen der Altstadt gilt außerdem bis 20 Uhr das Verbot für Fußgängerzonen. Die
-Glasverbote der Stadt regeln Cannabis nicht.
+Nicht dort, wo Kinder und Jugendliche mitfeiern, und das ist an Karneval fast überall. In den
+Fußgängerzonen der Altstadt gilt außerdem bis 20 Uhr das Konsumverbot. Die Glasverbote der Stadt
+regeln Cannabis nicht.
 
 ### Wo kann man in Köln ungestört kiffen?
 
@@ -128,8 +127,4 @@ Glasverbote der Stadt regeln Cannabis nicht.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]

@@ -98,11 +98,7 @@ Eigene Verbotszonen für Cannabis hat Stuttgart nicht (Stand {{stand}}).
 
 ### Wo darf man in Stuttgart kiffen?
 
-Nach § 5 KCanG außerhalb der roten Flächen, etwa in weiten Teilen des Rosensteinparks
-({{park:Rosensteinpark}} in einer Zone). Tagsüber nicht in den Fußgängerzonen, nie in Gegenwart von
-Minderjährigen, nicht gegen ein Hausrecht wie auf dem Wasen, gerauchtes Cannabis außerdem nicht an
-Haltestellen, auf Spielplätzen, Schulgeländen und in Freibädern. Weiß heißt nicht sicher erlaubt:
-Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
+Außerhalb der roten Flächen, zum Beispiel in weiten Teilen des Rosensteinparks ({{park:Rosensteinpark}} in einer Zone). Verboten bleibt es tagsüber in den Fußgängerzonen und überall in Gegenwart von Minderjährigen; ein Hausrecht kann mehr verbieten, etwa auf dem Wasen. Gerauchtes Cannabis ist außerdem an Haltestellen, auf Spielplätzen, Schulgeländen und in Freibädern untersagt.
 
 ### Darf man im Schlossgarten kiffen?
 
@@ -116,8 +112,4 @@ Kindern und Jugendlichen gilt das Verbot überall.
 
 ### Wie genau ist das?
 
-Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom
-{{stand}}. Eine Orientierungshilfe, keine Rechtsauskunft ([wie gerechnet wird](../about.html)).
-
-<p class="hinweis">Fehlt eine Einrichtung? Korrekturen in OpenStreetMap stehen am Tag darauf auf der
-Karte; bitte nur eintragen, was es vor Ort gibt.</p>
+[[genauigkeit]]
