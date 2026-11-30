@@ -109,7 +109,10 @@ const TITEL = new Map(KATEGORIEN);
     panelToggle.setAttribute("aria-expanded", String(offen));
     // "Mehr" versprach Hilfe und lieferte Filter; der Knopf nennt stattdessen,
     // was hinter ihm liegt.
-    panelToggle.textContent = offen ? "Ausblenden" : "Kategorien & Infos";
+    // Auf dem Telefon steht der Knopf neben dem Suchfeld und heißt Menü.
+    panelToggle.textContent = schmal.matches
+      ? (offen ? "\u2715 Schließen" : "\u2630 Menü")
+      : (offen ? "Ausblenden" : "Kategorien & Infos");
   };
   // Auf breiten Schirmen sind die Kategorien schon aufgeklappt: eingeklappt
   // laegen sie drei Ebenen tief (Bedienfeld -> Knopf -> details).
@@ -128,7 +131,10 @@ const TITEL = new Map(KATEGORIEN);
   // von einer echten Eingabe unterscheiden. Er setzte `panelBeruehrt` und
   // schaltete damit die Breitenlogik ab -- auf dem Telefon blieb das Feld
   // offen und verdeckte die Karte.
-  schmal.addEventListener("change", e => { if (!panelBeruehrt) breiteAnwenden(e.matches); });
+  schmal.addEventListener("change", e => {
+    if (!panelBeruehrt) breiteAnwenden(e.matches);
+    else panelOffen(panelToggle.getAttribute("aria-expanded") === "true");
+  });
   // Bis die Ortssuche unten ihren Handler hat (nach dem Kartenaufbau), schickte
   // Enter das Formular nativ ab: die Seite lud neu und verlor den Ausschnitt.
   document.getElementById("suche").addEventListener("submit", e => e.preventDefault());

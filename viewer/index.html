@@ -250,7 +250,25 @@
     /* Auf dem Telefon zaehlt jede Zeile: der Erklaersatz zum Teilen steckt
        dort im `title` der Knoepfe, die Knoepfe selbst sagen genug. */
     #werkzeuge-hinweis { display: none; }
-    #panel-toggle { font-size: .6875rem; padding: 2px 6px; }
+    /* Der Knopf ist der einzige Weg zum Rest und muss man sehen: gefuellt, gross, mit
+       Symbol (Anwendertest auf dem Telefon: "man kapiert nicht, wo man klicken muss"). */
+    #panel-toggle { font-size: .875rem; padding: 6px 12px; min-block-size: 44px; white-space: nowrap;
+                    background: var(--marke); color: var(--grund); font-weight: 600; }
+    /* Zugeklappt bleibt nur eine Zeile: Suchfeld und Knopf. Die Legende steht im
+       aufgeklappten Menue; die Fenster zu Standort und Klick nennen ihre Farbe selbst. */
+    #panel:has(#panel-toggle[aria-expanded="false"]) {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 0 6px; padding: 6px 8px; overflow: visible; }
+    #panel:has(#panel-toggle[aria-expanded="false"]) > search { order: 1; flex: 1; min-width: 0; }
+    #panel:has(#panel-toggle[aria-expanded="false"]) #panel-kopf { order: 2; margin: 0; }
+    #panel:has(#panel-toggle[aria-expanded="false"]) #panel-kopf h1,
+    #panel:has(#panel-toggle[aria-expanded="false"]) #farblegende,
+    #panel:has(#panel-toggle[aria-expanded="false"]) #panel-inhalt,
+    #panel:has(#panel-toggle[aria-expanded="false"]) #kurzhinweis,
+    #panel:has(#panel-toggle[aria-expanded="false"]) #werkzeuge,
+    #panel:has(#panel-toggle[aria-expanded="false"]) #suche-hinweis { display: none; }
+    #panel:has(#panel-toggle[aria-expanded="false"]) #suche { margin-top: 0; }
+    #panel:has(#panel-toggle[aria-expanded="false"]) #suche-treffer,
+    #panel:has(#panel-toggle[aria-expanded="false"]) #meldung { order: 3; flex-basis: 100%; }
   }
 </style>
 </head>
