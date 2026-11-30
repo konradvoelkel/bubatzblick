@@ -240,4 +240,6 @@ Lizenzen); das Archiv gibt es auf Anfrage.
 - [Die Bundesländer](land/): Zuständigkeit, Bußgeld und Rauchverbote nach Landesrecht.
 - [Hilfe bei Cannabiskonsum](hilfe/): Beratung, Telefon und Rauchstopp.
 - [Technik](technik/): wie die Zonen berechnet werden, Zahlen und Betrieb.
+- [Blogbeitrag „Wo man nicht kiffen darf“](https://www.konradvoelkel.com/posts/bubatzblick-karte): wie die
+  Karte entstanden ist, was sie nicht weiß und wie viel davon KI ist.
 - [Datenschutz](datenschutz/) und [Impressum und Kontakt](impressum/).
