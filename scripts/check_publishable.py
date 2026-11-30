@@ -64,6 +64,9 @@ ERLAUBT: dict[tuple[str, str], str] = {
     ("config/fussgaengerzonen.*", "Pfad einer Arbeitsumgebung"): "URL der Stadt Essen",
     ("viewer/zusatzverbote/index.html", "Pfad einer Arbeitsumgebung"): "Quell-URLs aus regeln.toml",
     ("staedte/laender.toml", "Pfad einer Arbeitsumgebung"): "Quell-URL des NRW-Erlasses",
+    ("viewer/989fda53dbf57508bafe86706efe7a1d.txt", "Cloudflare-Zonenkennung"): (
+        "IndexNow-Schluessel: muss laut Protokoll oeffentlich als Datei liegen, ist keine Zonenkennung"
+    ),
     ("viewer/fussgaengerzonen/index.html", "Pfad einer Arbeitsumgebung"): (
         "Quell-URL einer Stadt aus config/fussgaengerzonen.toml"
     ),
