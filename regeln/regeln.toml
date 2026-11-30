@@ -2203,7 +2203,7 @@ rechtsgrundlage = "KCanG-Zuständigkeitsverordnung Mecklenburg-Vorpommern"
 quelle = "https://umwelt-online.de/recht/lebensmt/laender/mv/kcangzust.htm"
 stand = 2026-11-27
 sicherheit = "mittel"
-text = "In Mecklenburg-Vorpommern ist die Stadt für Verstöße gegen die Konsumverbote zuständig. Die Beträge im Bußgeldkatalog des Landes sind nicht belegt; das Gesetz erlaubt bis zu 30.000 Euro."
+text = "In Mecklenburg-Vorpommern ist die Stadt für Verstöße gegen die Konsumverbote zuständig. Beträge: siehe den Eintrag zum Bußgeldkatalog; das Gesetz erlaubt bis zu 30.000 Euro."
 
 [[regel]]
 id = "land-schleswig-holstein-nichtraucher-spielplatz"
@@ -2439,3 +2439,29 @@ stand = 2026-11-27
 sicherheit = "hoch"
 anker = "was-sonst-noch-gilt"
 text = "Im Tivoli verbietet die Stadionordnung Konsum, Besitz und Weitergabe von Cannabis."
+
+[[regel]]
+id = "land-mecklenburg-vorpommern-bussgeld"
+ort = "land:mecklenburg-vorpommern"
+art = "bussgeld"
+titel = "Mecklenburg-Vorpommern: Bußgeldkatalog Konsumcannabis"
+verbot = ["keine"]
+wann = "bei Konsum an verbotenen Orten"
+rechtsgrundlage = "Bußgeldkatalog Konsumcannabis des Landes (Amtsbl. M-V Nr. 46/2024, S. 952)"
+quelle = "https://puffa.fish/locations/rostock/"
+stand = 2026-11-30
+sicherheit = "mittel"
+text = "Nach Angabe von puffa.fish kostet Konsum vor Minderjährigen 750 bis 1.000 Euro, in Sichtweite von Schulen, Spielplätzen oder Sportstätten und in der Fußgängerzone 500 bis 750 Euro. Den Katalog selbst haben wir nicht gelesen."
+
+[[regel]]
+id = "land-saarland-bussgeld"
+ort = "land:saarland"
+art = "bussgeld"
+titel = "Saarland: Bußgeldkatalog Konsumcannabis"
+verbot = ["keine"]
+wann = "bei Konsum an verbotenen Orten"
+rechtsgrundlage = "Bußgeldkatalog Konsumcannabis des Ministeriums für Arbeit, Soziales, Frauen und Gesundheit, Verwaltungsvorschrift vom 21. November 2024 (Amtsbl. I Nr. 47 vom 5. Dezember 2024)"
+quelle = "https://www.saarland.de/SharedDocs/Downloads/DE/masfg/gesundheit/dld_bussgeldkatalog_cannabis.pdf?__blob=publicationFile&v=2"
+stand = 2026-11-30
+sicherheit = "hoch"
+text = "Konsum nach § 5 Abs. 1 (in Gegenwart von Minderjährigen) kostet 1.000 Euro, Konsum nach § 5 Abs. 2 (Schulen, Spielplätze, Jugendeinrichtungen, Sportstätten, Fußgängerzone, Anbauvereinigungen) 400 Euro, Konsum im militärischen Bereich nach § 5 Abs. 3 250 Euro, jeweils für Personen ab 14 Jahren. Das Verwarnungsgeld beträgt in Ausnahmefällen regelmäßig 50 Euro. Für die Verfolgung war nach dem Katalog (Stand Dezember 2024) das Gesundheitsministerium zuständig; der Katalog ist eine Richtlinie."

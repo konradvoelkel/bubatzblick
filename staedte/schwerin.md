@@ -60,7 +60,9 @@ In Mecklenburg-Vorpommern ist die Stadt für Verstöße gegen die Konsumverbote 
 ([Zuständigkeitsverordnung](https://umwelt-online.de/recht/lebensmt/laender/mv/kcangzust.htm)). Sie
 hatte 2024 eingewandt, ihr Ordnungsdienst sei schon „voll ausgelastet“
 ([Nordkurier, September 2024](https://www.nordkurier.de/regional/schwerin/cannabis-kontrollen-nicht-umsetzbar-schwerin-kritisiert-fehlende-hilfe-2898459)).
-Die Beträge im Bußgeldkatalog des Landes haben wir nicht nachlesen können; das Gesetz erlaubt bis zu
+Den Bußgeldkatalog des Landes haben wir nicht selbst nachlesen können; laut
+[puffa.fish](https://puffa.fish/locations/rostock/) kostet Konsum vor Minderjährigen 750 bis 1.000 Euro, in Sichtweite von Schulen,
+Spielplätzen und Sportstätten oder in der Fußgängerzone 500 bis 750 Euro. Das Gesetz erlaubt bis zu
 30.000 Euro. Eigene Verbotszonen für Cannabis hat Schwerin nicht (Stand {{stand}}).
 
 ## Häufige Fragen
