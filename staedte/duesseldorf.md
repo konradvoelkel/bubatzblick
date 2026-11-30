@@ -117,10 +117,7 @@ Die Karnevals-Allgemeinverfügung der Stadt regelt Glas in der Altstadt, Cannabi
 
 Eigene Verbotszonen der Stadt, wie es sie in München oder Nürnberg gibt, hat Düsseldorf nicht
 (Stand {{stand}}). Auf Spielplätzen verbietet das Nichtraucherschutzgesetz des Landes zusätzlich
-das Rauchen von Tabak, also auch von Joints mit Tabak. Ein Verstoß gegen § 5 Abs. 2 kostet in
-Nordrhein-Westfalen 50 bis 500 Euro, in Gegenwart von Minderjährigen 300 bis 1.000 Euro
-([Bußgeldkatalog NRW](https://www.mags.nrw/system/files/media/document/file/anlage_bussgeldkatalog.pdf)).
-Zuständig ist das Ordnungsamt; nach eigener Auskunft im Rat sind die Fallzahlen „insgesamt gering“.
+das Rauchen von Tabak, also auch von Joints mit Tabak. [[landesrecht]] Zuständig ist das Ordnungsamt; nach eigener Auskunft im Rat sind die Fallzahlen „insgesamt gering“.
 
 ## Häufige Fragen
 
@@ -136,6 +133,10 @@ sicher erlaubt: Hecken, Bäume und fehlende Einrichtungen kennt die Karte nicht.
 Auf der Rheinuferpromenade tagsüber ja, weil sie eine Fußgängerzone ist. Auf den Rheinwiesen in
 Oberkassel liegt der größte Teil außerhalb der Zonen; Spielplätze und Sportanlagen in der Nähe
 und Feste wie die Rheinkirmes ändern das.
+
+### Wo kann man in Düsseldorf ungestört kiffen?
+
+[[ungestoert]]
 
 ### Wie genau ist das?
 

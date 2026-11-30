@@ -101,13 +101,7 @@ Cannabis nicht; das Stadion ist als Sportstätte ohnehin eine Verbotszone.
 
 ## Was sonst noch gilt
 
-Bayern hat feste Bußgelder: Konsum in einer Verbotszone nach § 5 KCanG, auch in der
-Fußgängerzone, kostet 500 Euro, in Gegenwart von Kindern und Jugendlichen 1.000 Euro
-([Bußgeldkatalog Bayern](https://www.gesetze-bayern.de/Content/Document/BayVV_2125_G_14409/true)).
-Das bayerische Gesundheitsschutzgesetz verbietet außerdem, Cannabis zu rauchen, zu erhitzen oder zu
-verdampfen: in Biergärten und auf den Terrassen von Gaststätten, auf Volksfesten wie dem Nürnberger
-Volksfest, auf dem Gelände von Spielplätzen, Schulen und Kitas, bis zu 1.500 Euro
-([Gesundheitsschutzgesetz](https://www.gesetze-bayern.de/Content/Document/BayGSG/true)). Zuständig
+[[landesrecht]] Das Verbot gilt auch auf dem Nürnberger Volksfest und auf den Terrassen von Gaststätten. Zuständig
 ist die Stadt. Weitere Verbotszonen der Stadt außer der am Hauptbahnhof gibt es nicht (Stand
 {{stand}}).
 

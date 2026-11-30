@@ -78,10 +78,7 @@ ihren Liegenschaften
 
 ## Was sonst noch gilt
 
-Ein Verstoß gegen § 5 Abs. 2 kostet in Sachsen 100 bis 500 Euro, in Gegenwart von Minderjährigen
-300 bis 1.000 Euro
-([Bußgeldkatalog Sachsen](https://www.revosax.sachsen.de/vorschrift/20903-Bussgeldkatalog-Konsumcannabis)).
-Zuständig ist die Stadt. Ein Rauchverbot im Freien kennt das Sächsische Nichtraucherschutzgesetz
+[[landesrecht]] Zuständig ist die Stadt. Ein Rauchverbot im Freien kennt das Sächsische Nichtraucherschutzgesetz
 nur auf dem umfriedeten Gelände von Schulen und Jugendeinrichtungen. Von April bis September 2024
 zählte die Polizei in Dresden 98 Verstöße gegen das Cannabisgesetz, darunter drei Menschen, die in
 einer Verbotszone kifften, alle in Fußgängerzonen

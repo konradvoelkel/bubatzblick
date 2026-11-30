@@ -74,10 +74,7 @@ Weihnachtsmarkt, Schoduvel und Magnifest haben wir keine eigene Regel zu Cannabi
 
 ## Was sonst noch gilt
 
-Ein Verstoß gegen § 5 Abs. 2 kostet in Niedersachsen 20 bis 500 Euro, in Gegenwart von
-Minderjährigen 20 bis 1.000 Euro
-([Bußgeldkatalog Niedersachsen](https://www.stk.niedersachsen.de/download/216928/028-Anlage_-_Bussgeldkatalog_Cannabis.pdf.pdf));
-zuständig ist die Stadt. Die Waffenverbotszone im Friedrich-Wilhelm-Viertel regelt Cannabis nicht
+[[landesrecht]] Zuständig ist die Stadt. Die Waffenverbotszone im Friedrich-Wilhelm-Viertel regelt Cannabis nicht
 ([Verordnung](https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/3_18_Waffenverbotszone.pdf)).
 Eigene Verbotszonen für Cannabis hat Braunschweig nicht (Stand {{stand}}).
 

@@ -78,12 +78,7 @@ Cannabis gemeint ist, sagt sie nicht
 
 ## Was sonst noch gilt
 
-Seit Juni 2026 ist gerauchtes Cannabis in Baden-Württemberg auch auf Spielplätzen, Schulgeländen und
-Kita-Grundstücken, an allen Haltestellen und in Freibädern und Zoos verboten, bis zu 200 Euro
-([Land Baden-Württemberg](https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/neue-regeln-fuer-raucherinnen-und-raucher-vom-1-juni-an-1)).
-
-Einen Bußgeldkatalog für das Cannabisgesetz hat das Land nicht; das Gesetz erlaubt bis zu 30.000
-Euro. Die Polizei in Mannheim nannte im Juni 2026 Bußgelder von 300 bis 1.000 Euro als üblich,
+[[landesrecht]] Die Polizei in Mannheim nannte im Juni 2026 Bußgelder von 300 bis 1.000 Euro als üblich,
 nachdem sie an einem Abend in der Innenstadt neun Verstöße gegen das Cannabisgesetz festgestellt
 hatte ([Polizeipräsidium Mannheim](https://www.presseportal.de/blaulicht/pm/14915/6303080)). Eigene
 Verbotszonen für Cannabis hat Mannheim nicht (Stand {{stand}}).

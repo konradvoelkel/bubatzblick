@@ -80,11 +80,7 @@ Regel zu Cannabis haben wir für die Universität nicht gefunden.
 
 ## Was sonst noch gilt
 
-In Nordrhein-Westfalen kostet ein Verstoß 50 bis 500 Euro, vor Minderjährigen 300 bis 1.000 Euro
-([Land NRW](https://www.mags.nrw/regeln-und-bussgelder-zur-cannabiskontrolle)). Auf Volksfesten
-müssen die Veranstalter Verstöße verhindern, notfalls mit einem Verbot
-([Erlass, Mai 2024](https://www.mags.nrw/system/files/media/document/file/erlass_konsumverbot_auf_volksfesten_presse.pdf)).
-Dauerhafte eigene Verbotszonen für Cannabis hat Bonn nicht, nur die zeitlich begrenzten auf Märkten
+[[landesrecht]] Dauerhafte eigene Verbotszonen für Cannabis hat Bonn nicht, nur die zeitlich begrenzten auf Märkten
 (Stand {{stand}}).
 
 ## Häufige Fragen

@@ -86,18 +86,13 @@ Vorflächen und Parkplätzen
 
 ## Was sonst noch gilt
 
-Seit Juni 2026 ist gerauchtes Cannabis in Baden-Württemberg auch auf Spielplätzen, Schulgeländen und
-Kita-Grundstücken, an allen Haltestellen und in Freibädern und Zoos verboten, also auch in der
-Wilhelma, bis zu 200 Euro
-([Land Baden-Württemberg](https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/neue-regeln-fuer-raucherinnen-und-raucher-vom-1-juni-an-1)).
-Auf Spielplätzen verbietet die Polizeiverordnung der Stadt schon den Aufenthalt unter dem Einfluss
+[[landesrecht]] Das Rauchverbot gilt auch in der Wilhelma. Auf Spielplätzen verbietet die Polizeiverordnung der Stadt schon den Aufenthalt unter dem Einfluss
 berauschender Mittel, mit Geldbuße bis 5.000 Euro
 ([Polizeiverordnung, § 3](https://www.stuttgart.de/medien/ibs/1-1.pdf)); die Grünflächensatzung
 verbietet dort außerdem das Rauchen
 ([Grünflächensatzung, § 5](https://www.stuttgart.de/medien/ibs/1-13.pdf)).
 
-Einen Bußgeldkatalog für das Cannabisgesetz hat das Land nicht; das Gesetz erlaubt bis zu 30.000
-Euro. Eigene Verbotszonen für Cannabis hat Stuttgart nicht (Stand {{stand}}).
+Eigene Verbotszonen für Cannabis hat Stuttgart nicht (Stand {{stand}}).
 
 ## Häufige Fragen
 

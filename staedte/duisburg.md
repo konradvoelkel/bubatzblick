@@ -75,11 +75,7 @@ Vorplatz und den Parkplätzen
 
 ## Was sonst noch gilt
 
-In Nordrhein-Westfalen kostet ein Verstoß 50 bis 500 Euro, vor Minderjährigen 300 bis 1.000 Euro
-([Land NRW](https://www.mags.nrw/regeln-und-bussgelder-zur-cannabiskontrolle)). Auf Volksfesten
-müssen die Veranstalter Verstöße verhindern, notfalls mit einem Verbot
-([Erlass, Mai 2024](https://www.mags.nrw/system/files/media/document/file/erlass_konsumverbot_auf_volksfesten_presse.pdf)).
-Der Weihnachtsmarkt liegt auf der Königstraße, also in der Fußgängerzone. Eigene Verbotszonen für
+[[landesrecht]] Der Weihnachtsmarkt liegt auf der Königstraße, also in der Fußgängerzone. Eigene Verbotszonen für
 Cannabis außer den Spiel- und Bolzplätzen hat Duisburg nicht (Stand {{stand}}).
 
 ## Häufige Fragen

@@ -1,14 +1,14 @@
 <!doctype html>
-<!-- Erzeugt aus seiten/seiten.toml durch deploy/bin/build_seiten.py (`make seiten`).
-     Geruest einer geplanten Seite: noindex, nicht verlinkt. Nicht von Hand aendern. -->
+<!-- Erzeugt aus regeln/regeln.toml durch deploy/bin/build_regeln.py (`make seiten`).
+     Nicht von Hand aendern. -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<title>Spielplätze und die Verbotszonen (in Vorbereitung) | BubatzBlick</title>
+<title>Spielplätze und die Verbotszonen | BubatzBlick</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex">
-<meta name="description" content="Wie viele Spielplätze es gibt und wie viel Fläche sie für das Kiffverbot belegen. (in Vorbereitung)">
+<meta name="description" content="Spielplätze je Quadratkilometer in 42 Städten und die Fläche, die sie für das Kiffverbot belegen.">
 <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../../img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
@@ -46,7 +46,7 @@
   figcaption { margin-top: .4em; font-size: .9em; color: var(--text-schwach); }
   table { border-collapse: collapse; width: 100%; }
   th, td { text-align: start; padding: 6px 10px; border-bottom: 1px solid var(--linie-tabelle);
-           vertical-align: top; }
+           vertical-align: top; overflow-wrap: anywhere; }
   code { font-size: .9em; background: var(--code); padding: 1px 4px; border-radius: 3px;
          overflow-wrap: anywhere; }
   pre { overflow-x: auto; background: var(--code); padding: 10px; border-radius: 6px; }
@@ -86,6 +86,21 @@
                               svg.deutschland circle { r: 7; }
                               svg.deutschland a.ohne-handy text,
                               svg.deutschland a.ohne-handy line { display: none; } }
+
+  td { vertical-align: top; overflow-wrap: anywhere; }
+  .unsicher { color: #8e2a20; }
+  .tabellen table { font-size: .92em; }
+  /* Tabellenseiten breiter als Textseiten; der Fliesstext bleibt bei 42em. */
+  header .inner, main, footer { max-width: 64em; }
+  main > p, main > h2, main > h3, main > ul, main > blockquote, main > details > p,
+  main > details > summary { max-width: 42em; }
+  main a.knopf { border: 1px solid var(--linie); border-radius: 999px; padding: .2em .8em;
+                 text-decoration: none; background: var(--papier); }
+  main a.knopf:hover { border-color: var(--marke); }
+  details { margin: 1em 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  /* Scrollbalken nur, wo die Tabelle wirklich nicht passt (schmale Bildschirme). */
+  @media (max-width: 40em) { .tabellen { overflow-x: auto; } }
 </style>
 </head>
 <body>
@@ -93,18 +108,64 @@
   <div>
     <h1>Spielplätze und die Verbotszonen</h1>
     <p>Wie viele Spielplätze es gibt und wie viel Fläche sie für das Kiffverbot belegen.</p>
+    <p class="stand">Stand der Recherche: November 2026</p>
+    <nav><a href="../../" class="knopf">Zur Karte</a>
+      <a href="../../stadt/" class="knopf">Alle Städte</a></nav>
   </div>
 </div></header>
 <main>
-<p class="hinweis"><strong>In Vorbereitung.</strong> Diese Seite ist noch nicht fertig.</p>
-<h2>Für wen</h2>
-<p>Eltern, Konsumierende, Kommunalpolitik.</p>
-<h2>Geplanter Inhalt</h2>
-<ul>
-<li>Anzahl und Zonenfläche bundesweit, je Land, die Städte mit den meisten Spielplätzen je Quadratkilometer</li>
-<li>Rauchverbote auf Spielplätzen nach Landesrecht und Ortsrecht, Hinweis auf die Landesseiten</li>
-</ul>
+<p>Kinderspielplätze sind nach § 5 Abs. 2 Nr. 2 KCanG Verbotsorte. Weil sie klein und zahlreich sind, verteilen sie die Zonen über die ganze Stadt. Die Tabelle ordnet unsere 42 Städte nach Spielplätzen je Quadratkilometer.</p>
+<p class="hinweis">Zahlen für die 42 Städte mit eigener Seite (Stand der jeweiligen Städteseite), nicht für ganz Deutschland. Jede Art ist für sich gezählt, Überlappungen zählen mehrfach.</p>
+<div class="tabellen"><table><thead><tr><th>Stadt</th><th>Spielplätze</th><th>je km²</th><th>Zonenfläche</th><th>Anteil Stadtfläche</th></tr></thead><tbody>
+<tr><td><a href="../../stadt/muenchen">München</a></td><td class="zahl">3 160</td><td class="zahl">10,2</td><td class="zahl">39,2&nbsp;km²</td><td class="zahl">12,6&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/berlin">Berlin</a></td><td class="zahl">5 572</td><td class="zahl">6,2</td><td class="zahl">83,4&nbsp;km²</td><td class="zahl">9,3&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/stuttgart">Stuttgart</a></td><td class="zahl">923</td><td class="zahl">4,5</td><td class="zahl">18,3&nbsp;km²</td><td class="zahl">8,8&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/augsburg">Augsburg</a></td><td class="zahl">626</td><td class="zahl">4,3</td><td class="zahl">8,4&nbsp;km²</td><td class="zahl">5,7&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/duesseldorf">Düsseldorf</a></td><td class="zahl">906</td><td class="zahl">4,2</td><td class="zahl">14,4&nbsp;km²</td><td class="zahl">6,6&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/mainz">Mainz</a></td><td class="zahl">405</td><td class="zahl">4,1</td><td class="zahl">6,6&nbsp;km²</td><td class="zahl">6,8&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/dortmund">Dortmund</a></td><td class="zahl">1 123</td><td class="zahl">4,0</td><td class="zahl">19,1&nbsp;km²</td><td class="zahl">6,8&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/essen">Essen</a></td><td class="zahl">837</td><td class="zahl">4,0</td><td class="zahl">16,4&nbsp;km²</td><td class="zahl">7,8&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/regensburg">Regensburg</a></td><td class="zahl">318</td><td class="zahl">3,9</td><td class="zahl">5,6&nbsp;km²</td><td class="zahl">6,9&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/koeln">Köln</a></td><td class="zahl">1 567</td><td class="zahl">3,9</td><td class="zahl">23,3&nbsp;km²</td><td class="zahl">5,8&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/karlsruhe">Karlsruhe</a></td><td class="zahl">670</td><td class="zahl">3,9</td><td class="zahl">12,5&nbsp;km²</td><td class="zahl">7,2&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/hamburg">Hamburg</a></td><td class="zahl">2 855</td><td class="zahl">3,8</td><td class="zahl">48,7&nbsp;km²</td><td class="zahl">6,5&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/hannover">Hannover</a></td><td class="zahl">753</td><td class="zahl">3,7</td><td class="zahl">17,1&nbsp;km²</td><td class="zahl">8,4&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/bochum">Bochum</a></td><td class="zahl">535</td><td class="zahl">3,7</td><td class="zahl">11,0&nbsp;km²</td><td class="zahl">7,5&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/dresden">Dresden</a></td><td class="zahl">1 181</td><td class="zahl">3,6</td><td class="zahl">18,2&nbsp;km²</td><td class="zahl">5,5&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/leipzig">Leipzig</a></td><td class="zahl">1 057</td><td class="zahl">3,5</td><td class="zahl">17,4&nbsp;km²</td><td class="zahl">5,8&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/bonn">Bonn</a></td><td class="zahl">480</td><td class="zahl">3,4</td><td class="zahl">8,9&nbsp;km²</td><td class="zahl">6,3&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/frankfurt-am-main">Frankfurt am Main</a></td><td class="zahl">842</td><td class="zahl">3,4</td><td class="zahl">15,6&nbsp;km²</td><td class="zahl">6,3&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/mannheim">Mannheim</a></td><td class="zahl">457</td><td class="zahl">3,2</td><td class="zahl">8,7&nbsp;km²</td><td class="zahl">6,0&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/kiel">Kiel</a></td><td class="zahl">341</td><td class="zahl">2,9</td><td class="zahl">6,5&nbsp;km²</td><td class="zahl">5,5&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/potsdam">Potsdam</a></td><td class="zahl">537</td><td class="zahl">2,9</td><td class="zahl">8,5&nbsp;km²</td><td class="zahl">4,5&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/goettingen">Göttingen</a></td><td class="zahl">314</td><td class="zahl">2,7</td><td class="zahl">5,6&nbsp;km²</td><td class="zahl">4,8&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/nuernberg">Nürnberg</a></td><td class="zahl">489</td><td class="zahl">2,6</td><td class="zahl">9,8&nbsp;km²</td><td class="zahl">5,2&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/freiburg-im-breisgau">Freiburg im Breisgau</a></td><td class="zahl">374</td><td class="zahl">2,4</td><td class="zahl">6,8&nbsp;km²</td><td class="zahl">4,4&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/heidelberg">Heidelberg</a></td><td class="zahl">258</td><td class="zahl">2,4</td><td class="zahl">4,4&nbsp;km²</td><td class="zahl">4,1&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/wuppertal">Wuppertal</a></td><td class="zahl">396</td><td class="zahl">2,4</td><td class="zahl">8,3&nbsp;km²</td><td class="zahl">5,0&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/kassel">Kassel</a></td><td class="zahl">249</td><td class="zahl">2,3</td><td class="zahl">6,3&nbsp;km²</td><td class="zahl">5,9&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/wuerzburg">Würzburg</a></td><td class="zahl">200</td><td class="zahl">2,3</td><td class="zahl">4,3&nbsp;km²</td><td class="zahl">4,9&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/braunschweig">Braunschweig</a></td><td class="zahl">427</td><td class="zahl">2,2</td><td class="zahl">9,4&nbsp;km²</td><td class="zahl">4,9&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/osnabrueck">Osnabrück</a></td><td class="zahl">264</td><td class="zahl">2,2</td><td class="zahl">6,0&nbsp;km²</td><td class="zahl">5,0&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/bremen">Bremen</a></td><td class="zahl">702</td><td class="zahl">2,2</td><td class="zahl">15,5&nbsp;km²</td><td class="zahl">4,8&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/aachen">Aachen</a></td><td class="zahl">343</td><td class="zahl">2,1</td><td class="zahl">6,7&nbsp;km²</td><td class="zahl">4,1&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/bielefeld">Bielefeld</a></td><td class="zahl">524</td><td class="zahl">2,0</td><td class="zahl">13,2&nbsp;km²</td><td class="zahl">5,1&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/duisburg">Duisburg</a></td><td class="zahl">466</td><td class="zahl">2,0</td><td class="zahl">9,9&nbsp;km²</td><td class="zahl">4,3&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/schwerin">Schwerin</a></td><td class="zahl">234</td><td class="zahl">1,8</td><td class="zahl">4,5&nbsp;km²</td><td class="zahl">3,4&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/darmstadt">Darmstadt</a></td><td class="zahl">218</td><td class="zahl">1,8</td><td class="zahl">4,2&nbsp;km²</td><td class="zahl">3,4&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/chemnitz">Chemnitz</a></td><td class="zahl">391</td><td class="zahl">1,8</td><td class="zahl">7,8&nbsp;km²</td><td class="zahl">3,5&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/muenster">Münster</a></td><td class="zahl">523</td><td class="zahl">1,7</td><td class="zahl">10,5&nbsp;km²</td><td class="zahl">3,5&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/magdeburg">Magdeburg</a></td><td class="zahl">288</td><td class="zahl">1,4</td><td class="zahl">6,2&nbsp;km²</td><td class="zahl">3,1&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/wiesbaden">Wiesbaden</a></td><td class="zahl">282</td><td class="zahl">1,4</td><td class="zahl">6,3&nbsp;km²</td><td class="zahl">3,1&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/saarbruecken">Saarbrücken</a></td><td class="zahl">208</td><td class="zahl">1,2</td><td class="zahl">4,6&nbsp;km²</td><td class="zahl">2,8&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/erfurt">Erfurt</a></td><td class="zahl">311</td><td class="zahl">1,2</td><td class="zahl">6,2&nbsp;km²</td><td class="zahl">2,3&nbsp;%</td></tr>
+</tbody></table></div>
+<h2 id="rauchverbote">Rauchverbote auf Spielplätzen</h2>
+<p>Neben § 5 KCanG verbieten viele Länder und Städte das Rauchen auf Spielplätzen, was auch Joints mit Tabak trifft. Was wir dazu gefunden haben, steht bei den <a href="../../zusatzverbote/#parks-und-spielplaetze">Zusatzregeln für Parks und Spielplätze</a> und auf den <a href="../../land/">Landesseiten</a>.</p>
 </main>
-<footer>BubatzBlick · <a href="../../">Zur Karte</a> · <a href="../../stadt/">Alle Städte</a></footer>
+<footer>BubatzBlick · <a href="../../">Zur Karte</a> · <a href="../../stadt/">Alle Städte</a> ·
+<a href="../../erklaerung/">100-Meter-Regel</a> · <a href="../../zusatzverbote/">Zusatzverbote</a> ·
+<a href="../../land/">Bundesländer</a> · <a href="../../hilfe/">Hilfe</a> ·
+<a href="../../about.html">Über</a> · <a href="../../impressum/">Impressum</a></footer>
 </body>
 </html>

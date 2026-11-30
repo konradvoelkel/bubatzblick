@@ -78,11 +78,7 @@ Cannabis und Cannabis-Produkte“
 
 ## Was sonst noch gilt
 
-Seit Juni 2026 ist gerauchtes Cannabis in Baden-Württemberg auch auf Spielplätzen, Schulgeländen und
-Kita-Grundstücken, an allen Haltestellen und in Freibädern und Zoos verboten, bis zu 200 Euro
-([Land Baden-Württemberg](https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/neue-regeln-fuer-raucherinnen-und-raucher-vom-1-juni-an-1)).
-Einen Bußgeldkatalog für das Cannabisgesetz hat das Land nicht; das Gesetz erlaubt bis zu 30.000
-Euro. Eigene Verbotszonen für Cannabis hat Freiburg nicht (Stand {{stand}}).
+[[landesrecht]] Eigene Verbotszonen für Cannabis hat Freiburg nicht (Stand {{stand}}).
 
 ## Häufige Fragen
 
@@ -92,6 +88,10 @@ Nach § 5 KCanG außerhalb der roten Flächen, etwa im Mooswald ({{wald:Mooswald
 Nicht auf Spielplätzen, an Haltestellen und auf dem Gelände der Universität, tagsüber nicht in der
 Fußgängerzone, nie in Gegenwart von Minderjährigen. Weiß heißt nicht sicher erlaubt: Hecken, Bäume
 und fehlende Einrichtungen kennt die Karte nicht.
+
+### Wo kann man in Freiburg ungestört kiffen?
+
+[[ungestoert]]
 
 ### Wie genau ist das?
 

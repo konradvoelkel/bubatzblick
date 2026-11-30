@@ -28,7 +28,8 @@ def _entwuerfe() -> list[str]:
 def _stubs() -> list[tuple[str, pathlib.Path]]:
     pfade = [p for p, _ in build_seiten.seiten()]
     pfade += [p for p in _entwuerfe() if p not in pfade]
-    pfade += [p for p in build_regeln.alle() if p not in pfade]
+    entwuerfe = set(_entwuerfe())
+    pfade += [p for p in build_regeln.alle() if p not in pfade and p in entwuerfe]
     return [(pfad, build_seiten.ziel(pfad)[0]) for pfad in pfade]
 
 
@@ -77,7 +78,18 @@ def test_stubs_sind_von_keiner_seite_verlinkt() -> None:
 
 def test_regelseiten_sind_aktuell_und_entwurf() -> None:
     seiten = build_regeln.alle()
-    erwartet = {"zusatzverbote/", "hochschulen/", "stadion/", "erklaerung/", "hilfe/", "land/"}
+    erwartet = {
+        "zusatzverbote/",
+        "hochschulen/",
+        "stadion/",
+        "erklaerung/",
+        "hilfe/",
+        "land/",
+        "kategorie/",
+        "kategorie/spielplatz/",
+        "kategorie/schule/",
+        "fussgaengerzonen/",
+    }
     erwartet |= {f"land/{slug}/" for slug in build_seiten.LAENDER.values()}
     assert set(seiten) == erwartet
     for pfad, text in seiten.items():
@@ -85,5 +97,7 @@ def test_regelseiten_sind_aktuell_und_entwurf() -> None:
         assert datei.read_text(encoding="utf-8") == text, f"{pfad}: make seiten ausfuehren"
         if pfad in _entwuerfe():
             assert 'content="noindex"' in text and "canonical" not in text, pfad
-        if pfad not in {"erklaerung/", "hilfe/"}:
+        if pfad not in {"erklaerung/", "hilfe/"} and not pfad.startswith(
+            ("kategorie/", "fussgaengerzonen/")
+        ):
             assert "keinen Anspruch auf Vollständigkeit oder Aktualität" in text, pfad

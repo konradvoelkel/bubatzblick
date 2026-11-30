@@ -124,11 +124,7 @@ Das Rauchverbot des Landes gilt in Bier-, Wein- und Festzelten nicht.
 
 ## Was sonst noch gilt
 
-Seit Juni 2026 ist gerauchtes Cannabis in Baden-Württemberg auch auf Spielplätzen, Schulgeländen und
-Kita-Grundstücken, an allen Haltestellen, in Freibädern, Zoos und öffentlich zugänglichen
-Innenräumen verboten, bis zu 200 Euro
-([Land Baden-Württemberg](https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/neue-regeln-fuer-raucherinnen-und-raucher-vom-1-juni-an-1)).
-Auf den städtischen Spielplätzen, zu denen auch Bolzplätze, Skateanlagen und Pumptracks zählen,
+[[landesrecht]] Es gilt auch in öffentlich zugänglichen Innenräumen. Auf den städtischen Spielplätzen, zu denen auch Bolzplätze, Skateanlagen und Pumptracks zählen,
 verbietet außerdem die Spielplatzsatzung Rauchen und Alkohol
 ([Spielplatzsatzung](https://www.heidelberg.de/site/Heidelberg2021/get/documents_E-852777139/heidelberg/Objektdatenbank/30/PDF/30_pdf_ortsr_7-10_Benutzung_Kinderspielplaetze.pdf)).
 
@@ -141,8 +137,7 @@ Regel trotzdem darauf anwendet, haben wir nicht herausgefunden. Auf ihrer Seite 
 [Konsumverbotszonen](https://www.heidelberg.de/HD/Rathaus/konsumverbotszonen+cannabis.html)
 erwähnt die Stadt sie nicht.
 
-Einen Bußgeldkatalog für das Cannabisgesetz hat das Land nicht; das Gesetz erlaubt bis zu 30.000
-Euro. Im benachbarten Mannheim, das zum selben Polizeipräsidium gehört, nannte die Polizei im Juni
+Im benachbarten Mannheim, das zum selben Polizeipräsidium gehört, nannte die Polizei im Juni
 2026 Bußgelder von 300 bis 1.000 Euro als üblich
 ([Polizeipräsidium Mannheim](https://www.presseportal.de/blaulicht/pm/14915/6303080)). In Heidelberg
 kontrollieren der Kommunale Ordnungsdienst und die Polizei; Zahlen zu Verstößen gegen § 5 KCanG

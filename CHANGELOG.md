@@ -11,6 +11,16 @@ Karte selbst.
 
 ### Hinzugefügt
 
+- Seiten neben `/stadt/`: `/erklaerung/` (100-Meter-Regel), `/zusatzverbote/`, `/hochschulen/` und
+  `/stadion/` aus `regeln/regeln.toml` (174 Regeln mit Quelle, Stand und Sicherheit), `/land/` mit 13
+  Landesseiten (Zuständigkeit, Bußgeldkataloge, Rauchverbote) und `/hilfe/` (Beratungsangebote öffentlicher
+  Stellen, Nummern an der Originalseite gelesen). Bau durch `deploy/bin/build_regeln.py`, alle in
+  Sitemap und Fußzeilen; die Kurztexte zum Landesrecht auf 32 Städteseiten stehen in
+  `staedte/laender.toml` (`[[landesrecht]]`), ein Test hält sie zu den Landesregeln konsistent.
+- Städteseiten: Abschnitt „Wo kann man in X ungestört kiffen?“ (Parks und Wälder ab 2 ha mit höchstens
+  15 % Zone, Veto-Liste `ungestoert_veto` in der Stadt-JSON), zunächst Magdeburg, Freiburg, Düsseldorf.
+- Bilder der 16 Städte mit amtlich ergänzten Fußgängerzonen neu gerendert (Ebene sichtbar, Stand der
+  Ergänzungen vom November 2026).
 - Über-Seite geteilt: `/technik/` (Rechnung, Zahlen, Betrieb; in der Sitemap), `/datenschutz/` und
   `/impressum/` (beide `noindex, nofollow, noai, noimageai`, ohne canonical). Quellen in
   `seiten/*.md`, Bau durch `deploy/bin/build_about.py`. Alte Anker auf `about.html` leitet

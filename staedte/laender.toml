@@ -1,0 +1,38 @@
+# Kurztexte zum Landesrecht, die auf den Staedteseiten als [[landesrecht]] erscheinen
+# (deploy/bin/build_staedte.py). Eine Quelle statt Dutzender Abschreibungen: aendert sich ein
+# Betrag, aendert er sich hier und in regeln/regeln.toml (Landesseite), nicht in 30 Staedteseiten.
+# Nur Laender mit mehreren Staedteseiten; Markdown, ein Absatz.
+
+[nordrhein-westfalen]
+kurz = """In Nordrhein-Westfalen kostet ein Verstoß gegen § 5 Abs. 2 50 bis 500 Euro, in Gegenwart von
+Minderjährigen 300 bis 1.000 Euro ([Land NRW](https://www.mags.nrw/regeln-und-bussgelder-zur-cannabiskontrolle)).
+Auf Volksfesten müssen die Veranstalter Verstöße verhindern, notfalls mit einem Verbot
+([Erlass, Mai 2024](https://www.mags.nrw/system/files/media/document/file/erlass_konsumverbot_auf_volksfesten_presse.pdf))."""
+
+[bayern]
+kurz = """Bayern hat feste Bußgelder: Konsum in einer Verbotszone nach § 5 KCanG, auch in der Fußgängerzone,
+kostet 500 Euro, in Gegenwart von Kindern und Jugendlichen 1.000 Euro; beim zweiten Mal innerhalb von drei
+Jahren das Doppelte ([Bußgeldkatalog Bayern](https://www.gesetze-bayern.de/Content/Document/BayVV_2125_G_14409/true)).
+Das Gesundheitsschutzgesetz verbietet außerdem, Cannabis zu rauchen, zu erhitzen oder zu verdampfen: in
+Biergärten, auf Volksfesten und auf dem Gelände von Spielplätzen, Schulen und Kitas, bis zu 1.500 Euro
+([Gesundheitsschutzgesetz](https://www.gesetze-bayern.de/Content/Document/BayGSG/true))."""
+
+[hessen]
+kurz = """Hessen hat feste Bußgelder: Konsum in einer Verbotszone, auch in der Fußgängerzone, kostet 500 Euro, in
+Gegenwart von Kindern und Jugendlichen 1.000 Euro; beim zweiten Mal innerhalb von drei Jahren das Doppelte
+([Bußgeldkatalog Hessen](https://www.rv.hessenrecht.hessen.de/bshe/document/VVHE-VVHE000020483))."""
+
+[niedersachsen]
+kurz = """Ein Verstoß gegen § 5 Abs. 2 kostet in Niedersachsen 20 bis 500 Euro, in Gegenwart von Minderjährigen
+20 bis 1.000 Euro
+([Bußgeldkatalog Niedersachsen](https://www.stk.niedersachsen.de/download/216928/028-Anlage_-_Bussgeldkatalog_Cannabis.pdf.pdf))."""
+
+[sachsen]
+kurz = """Ein Verstoß gegen § 5 Abs. 2 kostet in Sachsen 100 bis 500 Euro, in Gegenwart von Minderjährigen 300 bis
+1.000 Euro ([Bußgeldkatalog Sachsen](https://revosax.sachsen.de/vorschrift_gesamt/20903/47218.html))."""
+
+[baden-wuerttemberg]
+kurz = """Einen Bußgeldkatalog für das Cannabisgesetz hat das Land nicht; das Gesetz erlaubt bis zu 30.000 Euro.
+Seit Juni 2026 ist gerauchtes Cannabis in Baden-Württemberg auch auf Spielplätzen, Schulgeländen und
+Kita-Grundstücken, an allen Haltestellen und in Freibädern und Zoos verboten, bis zu 200 Euro
+([Land Baden-Württemberg](https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/neue-regeln-fuer-raucherinnen-und-raucher-vom-1-juni-an-1))."""

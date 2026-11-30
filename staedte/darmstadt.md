@@ -77,10 +77,7 @@ Hochschulen sind nach § 5 KCanG keine Verbotsorte. Die Stadtmitte der **TU Darm
 
 ## Was sonst noch gilt
 
-Hessen hat feste Bußgelder: Konsum in einer Verbotszone, auch in der Fußgängerzone, kostet 500 Euro,
-in Gegenwart von Kindern und Jugendlichen 1.000 Euro
-([Bußgeldkatalog Hessen](https://www.rv.hessenrecht.hessen.de/bshe/document/VVHE-VVHE000020483)).
-Zuständig ist die Stadt. Für Heinerfest und Schlossgrabenfest haben wir keine eigene Regel zu Cannabis
+[[landesrecht]] Zuständig ist die Stadt. Für Heinerfest und Schlossgrabenfest haben wir keine eigene Regel zu Cannabis
 gefunden. Eigene Verbotszonen für Cannabis außer am Stadion hat Darmstadt nicht (Stand {{stand}}).
 
 ## Häufige Fragen

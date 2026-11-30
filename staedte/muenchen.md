@@ -102,11 +102,7 @@ Cannabis sagt sie nichts
 
 ## Was sonst noch gilt
 
-Bayern hat feste Bußgelder: Konsum in einer Verbotszone nach § 5 KCanG, auch in der
-Fußgängerzone, kostet 500 Euro, in Gegenwart von Kindern und Jugendlichen 1.000 Euro; beim zweiten
-Mal innerhalb von drei Jahren das Doppelte
-([Bußgeldkatalog Bayern](https://www.gesetze-bayern.de/Content/Document/BayVV_2125_G_14409/true)).
-Zuständig ist in München das Kreisverwaltungsreferat. Weitere Verbotszonen der Stadt außer dem
+[[landesrecht]] Zuständig ist in München das Kreisverwaltungsreferat. Weitere Verbotszonen der Stadt außer dem
 Alten Botanischen Garten gibt es nicht (Stand {{stand}}).
 
 ## Häufige Fragen

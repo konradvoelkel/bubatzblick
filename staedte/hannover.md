@@ -95,10 +95,7 @@ Eine Regel des Landes für Volksfeste gibt es nicht.
 
 ## Was sonst noch gilt
 
-Ein Verstoß gegen § 5 Abs. 2 kostet in Niedersachsen 20 bis 500 Euro, in Gegenwart von
-Minderjährigen 20 bis 1.000 Euro
-([Bußgeldkatalog Niedersachsen](https://www.stk.niedersachsen.de/download/216928/028-Anlage_-_Bussgeldkatalog_Cannabis.pdf.pdf));
-zuständig ist die Stadt, nicht die Region Hannover. Ein Modellprojekt für den Verkauf von Cannabis
+[[landesrecht]] Zuständig ist die Stadt, nicht die Region Hannover. Ein Modellprojekt für den Verkauf von Cannabis
 in Geschäften hat die zuständige Bundesanstalt 2025 abgelehnt
 ([Stadt Hannover, 2025](https://www.hannover.de/Service/Presse-Medien/Landeshauptstadt-Hannover/Meldungsarchiv-f%C3%BCr-das-Jahr-2025/Bundesbeh%C3%B6rde-lehnt-Cannabis-Modellprojekt-in-Hannover-ab)).
 Eigene Verbotszonen für Cannabis hat Hannover nicht (Stand {{stand}}).

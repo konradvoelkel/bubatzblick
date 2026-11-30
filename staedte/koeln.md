@@ -101,10 +101,7 @@ Köln das Kiffen auf den Tribünen
 
 ## Was sonst noch gilt
 
-Ein Verstoß gegen § 5 Abs. 2 kostet in Nordrhein-Westfalen 50 bis 500 Euro, in Gegenwart von
-Minderjährigen 300 bis 1.000 Euro
-([Land NRW](https://www.mags.nrw/regeln-und-bussgelder-zur-cannabiskontrolle)); zuständig ist die
-Stadt. Bei Kontrollen auf Spiel- und Bolzplätzen in den Osterferien 2025 traf das Ordnungsamt acht
+[[landesrecht]] Zuständig ist die Stadt. Bei Kontrollen auf Spiel- und Bolzplätzen in den Osterferien 2025 traf das Ordnungsamt acht
 kiffende Personen an, bei 1.322 Kontrollen
 ([Stadt Köln](https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/27544/index.html)).
 Eigene Verbotszonen für Cannabis über die Spielplätze hinaus hat Köln nicht (Stand {{stand}}).

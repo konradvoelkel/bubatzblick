@@ -1,14 +1,14 @@
 <!doctype html>
-<!-- Erzeugt aus seiten/seiten.toml durch deploy/bin/build_seiten.py (`make seiten`).
-     Geruest einer geplanten Seite: noindex, nicht verlinkt. Nicht von Hand aendern. -->
+<!-- Erzeugt aus regeln/regeln.toml durch deploy/bin/build_regeln.py (`make seiten`).
+     Nicht von Hand aendern. -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<title>Schulen und die Verbotszonen (in Vorbereitung) | BubatzBlick</title>
+<title>Schulen und die Verbotszonen | BubatzBlick</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex">
-<meta name="description" content="Wie viele Schulen es gibt und wie viel Fläche sie für das Kiffverbot belegen. (in Vorbereitung)">
+<meta name="description" content="Schulen je Quadratkilometer in 42 Städten und die Fläche, die sie für das Kiffverbot belegen.">
 <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../../img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
@@ -46,7 +46,7 @@
   figcaption { margin-top: .4em; font-size: .9em; color: var(--text-schwach); }
   table { border-collapse: collapse; width: 100%; }
   th, td { text-align: start; padding: 6px 10px; border-bottom: 1px solid var(--linie-tabelle);
-           vertical-align: top; }
+           vertical-align: top; overflow-wrap: anywhere; }
   code { font-size: .9em; background: var(--code); padding: 1px 4px; border-radius: 3px;
          overflow-wrap: anywhere; }
   pre { overflow-x: auto; background: var(--code); padding: 10px; border-radius: 6px; }
@@ -86,6 +86,21 @@
                               svg.deutschland circle { r: 7; }
                               svg.deutschland a.ohne-handy text,
                               svg.deutschland a.ohne-handy line { display: none; } }
+
+  td { vertical-align: top; overflow-wrap: anywhere; }
+  .unsicher { color: #8e2a20; }
+  .tabellen table { font-size: .92em; }
+  /* Tabellenseiten breiter als Textseiten; der Fliesstext bleibt bei 42em. */
+  header .inner, main, footer { max-width: 64em; }
+  main > p, main > h2, main > h3, main > ul, main > blockquote, main > details > p,
+  main > details > summary { max-width: 42em; }
+  main a.knopf { border: 1px solid var(--linie); border-radius: 999px; padding: .2em .8em;
+                 text-decoration: none; background: var(--papier); }
+  main a.knopf:hover { border-color: var(--marke); }
+  details { margin: 1em 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  /* Scrollbalken nur, wo die Tabelle wirklich nicht passt (schmale Bildschirme). */
+  @media (max-width: 40em) { .tabellen { overflow-x: auto; } }
 </style>
 </head>
 <body>
@@ -93,18 +108,64 @@
   <div>
     <h1>Schulen und die Verbotszonen</h1>
     <p>Wie viele Schulen es gibt und wie viel Fläche sie für das Kiffverbot belegen.</p>
+    <p class="stand">Stand der Recherche: November 2026</p>
+    <nav><a href="../../" class="knopf">Zur Karte</a>
+      <a href="../../stadt/" class="knopf">Alle Städte</a></nav>
   </div>
 </div></header>
 <main>
-<p class="hinweis"><strong>In Vorbereitung.</strong> Diese Seite ist noch nicht fertig.</p>
-<h2>Für wen</h2>
-<p>Eltern, Lehrkräfte, Konsumierende.</p>
-<h2>Geplanter Inhalt</h2>
-<ul>
-<li>Anzahl und Zonenfläche bundesweit, je Land, Städte im Vergleich</li>
-<li>Schulgelände und Rauchverbote nach Landesrecht</li>
-</ul>
+<p>Schulen sind nach § 5 Abs. 2 Nr. 1 KCanG Verbotsorte, in Sichtweite und bis 100 Meter vom Eingang. Die Tabelle ordnet unsere 42 Städte nach Schulen je Quadratkilometer.</p>
+<p class="hinweis">Zahlen für die 42 Städte mit eigener Seite (Stand der jeweiligen Städteseite), nicht für ganz Deutschland. Jede Art ist für sich gezählt, Überlappungen zählen mehrfach.</p>
+<div class="tabellen"><table><thead><tr><th>Stadt</th><th>Schulen</th><th>je km²</th><th>Zonenfläche</th><th>Anteil Stadtfläche</th></tr></thead><tbody>
+<tr><td><a href="../../stadt/essen">Essen</a></td><td class="zahl">325</td><td class="zahl">1,5</td><td class="zahl">9,8&nbsp;km²</td><td class="zahl">4,7&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/muenchen">München</a></td><td class="zahl">472</td><td class="zahl">1,5</td><td class="zahl">18,2&nbsp;km²</td><td class="zahl">5,9&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/stuttgart">Stuttgart</a></td><td class="zahl">269</td><td class="zahl">1,3</td><td class="zahl">8,9&nbsp;km²</td><td class="zahl">4,3&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/berlin">Berlin</a></td><td class="zahl">1 080</td><td class="zahl">1,2</td><td class="zahl">54,9&nbsp;km²</td><td class="zahl">6,1&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/bonn">Bonn</a></td><td class="zahl">153</td><td class="zahl">1,1</td><td class="zahl">6,5&nbsp;km²</td><td class="zahl">4,6&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/regensburg">Regensburg</a></td><td class="zahl">85</td><td class="zahl">1,1</td><td class="zahl">3,2&nbsp;km²</td><td class="zahl">4,0&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/mannheim">Mannheim</a></td><td class="zahl">137</td><td class="zahl">0,9</td><td class="zahl">4,5&nbsp;km²</td><td class="zahl">3,1&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/duesseldorf">Düsseldorf</a></td><td class="zahl">205</td><td class="zahl">0,9</td><td class="zahl">8,9&nbsp;km²</td><td class="zahl">4,1&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/koeln">Köln</a></td><td class="zahl">378</td><td class="zahl">0,9</td><td class="zahl">15,0&nbsp;km²</td><td class="zahl">3,7&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/frankfurt-am-main">Frankfurt am Main</a></td><td class="zahl">229</td><td class="zahl">0,9</td><td class="zahl">9,5&nbsp;km²</td><td class="zahl">3,8&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/wuppertal">Wuppertal</a></td><td class="zahl">154</td><td class="zahl">0,9</td><td class="zahl">5,4&nbsp;km²</td><td class="zahl">3,2&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/bochum">Bochum</a></td><td class="zahl">122</td><td class="zahl">0,8</td><td class="zahl">5,8&nbsp;km²</td><td class="zahl">4,0&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/osnabrueck">Osnabrück</a></td><td class="zahl">97</td><td class="zahl">0,8</td><td class="zahl">3,8&nbsp;km²</td><td class="zahl">3,1&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/kassel">Kassel</a></td><td class="zahl">85</td><td class="zahl">0,8</td><td class="zahl">4,6&nbsp;km²</td><td class="zahl">4,3&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/nuernberg">Nürnberg</a></td><td class="zahl">148</td><td class="zahl">0,8</td><td class="zahl">6,9&nbsp;km²</td><td class="zahl">3,7&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/augsburg">Augsburg</a></td><td class="zahl">115</td><td class="zahl">0,8</td><td class="zahl">4,2&nbsp;km²</td><td class="zahl">2,9&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/wuerzburg">Würzburg</a></td><td class="zahl">68</td><td class="zahl">0,8</td><td class="zahl">2,2&nbsp;km²</td><td class="zahl">2,5&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/leipzig">Leipzig</a></td><td class="zahl">231</td><td class="zahl">0,8</td><td class="zahl">9,9&nbsp;km²</td><td class="zahl">3,3&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/dortmund">Dortmund</a></td><td class="zahl">213</td><td class="zahl">0,8</td><td class="zahl">9,7&nbsp;km²</td><td class="zahl">3,4&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/braunschweig">Braunschweig</a></td><td class="zahl">145</td><td class="zahl">0,8</td><td class="zahl">5,4&nbsp;km²</td><td class="zahl">2,8&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/hamburg">Hamburg</a></td><td class="zahl">555</td><td class="zahl">0,7</td><td class="zahl">35,0&nbsp;km²</td><td class="zahl">4,7&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/karlsruhe">Karlsruhe</a></td><td class="zahl">124</td><td class="zahl">0,7</td><td class="zahl">4,6&nbsp;km²</td><td class="zahl">2,6&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/dresden">Dresden</a></td><td class="zahl">231</td><td class="zahl">0,7</td><td class="zahl">12,0&nbsp;km²</td><td class="zahl">3,6&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/darmstadt">Darmstadt</a></td><td class="zahl">85</td><td class="zahl">0,7</td><td class="zahl">3,1&nbsp;km²</td><td class="zahl">2,5&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/freiburg-im-breisgau">Freiburg im Breisgau</a></td><td class="zahl">105</td><td class="zahl">0,7</td><td class="zahl">3,9&nbsp;km²</td><td class="zahl">2,5&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/duisburg">Duisburg</a></td><td class="zahl">157</td><td class="zahl">0,7</td><td class="zahl">8,0&nbsp;km²</td><td class="zahl">3,5&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/mainz">Mainz</a></td><td class="zahl">65</td><td class="zahl">0,7</td><td class="zahl">2,8&nbsp;km²</td><td class="zahl">2,9&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/hannover">Hannover</a></td><td class="zahl">133</td><td class="zahl">0,7</td><td class="zahl">8,4&nbsp;km²</td><td class="zahl">4,1&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/kiel">Kiel</a></td><td class="zahl">77</td><td class="zahl">0,6</td><td class="zahl">5,0&nbsp;km²</td><td class="zahl">4,2&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/bremen">Bremen</a></td><td class="zahl">198</td><td class="zahl">0,6</td><td class="zahl">10,8&nbsp;km²</td><td class="zahl">3,3&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/heidelberg">Heidelberg</a></td><td class="zahl">66</td><td class="zahl">0,6</td><td class="zahl">2,4&nbsp;km²</td><td class="zahl">2,2&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/bielefeld">Bielefeld</a></td><td class="zahl">145</td><td class="zahl">0,6</td><td class="zahl">7,3&nbsp;km²</td><td class="zahl">2,8&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/wiesbaden">Wiesbaden</a></td><td class="zahl">113</td><td class="zahl">0,6</td><td class="zahl">5,1&nbsp;km²</td><td class="zahl">2,5&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/aachen">Aachen</a></td><td class="zahl">81</td><td class="zahl">0,5</td><td class="zahl">3,8&nbsp;km²</td><td class="zahl">2,3&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/chemnitz">Chemnitz</a></td><td class="zahl">106</td><td class="zahl">0,5</td><td class="zahl">6,0&nbsp;km²</td><td class="zahl">2,7&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/magdeburg">Magdeburg</a></td><td class="zahl">96</td><td class="zahl">0,5</td><td class="zahl">4,1&nbsp;km²</td><td class="zahl">2,0&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/goettingen">Göttingen</a></td><td class="zahl">50</td><td class="zahl">0,4</td><td class="zahl">2,8&nbsp;km²</td><td class="zahl">2,4&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/muenster">Münster</a></td><td class="zahl">124</td><td class="zahl">0,4</td><td class="zahl">5,7&nbsp;km²</td><td class="zahl">1,9&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/saarbruecken">Saarbrücken</a></td><td class="zahl">68</td><td class="zahl">0,4</td><td class="zahl">3,2&nbsp;km²</td><td class="zahl">1,9&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/potsdam">Potsdam</a></td><td class="zahl">73</td><td class="zahl">0,4</td><td class="zahl">3,7&nbsp;km²</td><td class="zahl">2,0&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/schwerin">Schwerin</a></td><td class="zahl">49</td><td class="zahl">0,4</td><td class="zahl">1,8&nbsp;km²</td><td class="zahl">1,3&nbsp;%</td></tr>
+<tr><td><a href="../../stadt/erfurt">Erfurt</a></td><td class="zahl">92</td><td class="zahl">0,3</td><td class="zahl">4,1&nbsp;km²</td><td class="zahl">1,5&nbsp;%</td></tr>
+</tbody></table></div>
+<h2 id="schulgelaende">Schulgelände und Rauchverbote</h2>
+<p>Auf dem Schulgelände selbst gelten Schul- und Nichtraucherschutzgesetze der Länder, teils mit Verbot auch für gerauchtes Cannabis. Die Landesseiten sagen, was wir dazu gefunden haben: <a href="../../land/">Die Bundesländer</a>.</p>
 </main>
-<footer>BubatzBlick · <a href="../../">Zur Karte</a> · <a href="../../stadt/">Alle Städte</a></footer>
+<footer>BubatzBlick · <a href="../../">Zur Karte</a> · <a href="../../stadt/">Alle Städte</a> ·
+<a href="../../erklaerung/">100-Meter-Regel</a> · <a href="../../zusatzverbote/">Zusatzverbote</a> ·
+<a href="../../land/">Bundesländer</a> · <a href="../../hilfe/">Hilfe</a> ·
+<a href="../../about.html">Über</a> · <a href="../../impressum/">Impressum</a></footer>
 </body>
 </html>

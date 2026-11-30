@@ -268,7 +268,9 @@ def rahmen(
 <footer>BubatzBlick – Bubatzkarte 2.0 · Version {version()} ·
 Daten © OpenStreetMap-Mitwirkende (ODbL) · Stand {stand} ·
 <a href="../">Zur Karte</a> · <a href="./">Alle Städte</a> ·
-<a href="../impressum/">Impressum</a></footer>
+<a href="../erklaerung/">100-Meter-Regel</a> · <a href="../zusatzverbote/">Zusatzverbote</a> ·
+<a href="../land/">Bundesländer</a> · <a href="../hilfe/">Hilfe</a> ·
+<a href="../about.html">Über</a> · <a href="../impressum/">Impressum</a></footer>
 </body>
 </html>
 """
@@ -483,6 +485,15 @@ def seite(stadt: dict, d: dict, body: str) -> str:
         ],
     }
     karte = f"../#{12 if d['stadtflaeche_osm_km2'] > 150 else 13}/{a['lat']}/{a['lon']}"
+    from build_seiten import LAENDER  # erst hier: build_seiten importiert dieses Modul
+
+    knoepfe = [
+        (karte, f"{name} auf der Karte"),
+        ("./", "Alle Städte"),
+        ("../about.html", "Wie gerechnet wird"),
+    ]
+    if stadt["land"] in LAENDER:
+        knoepfe.append((f"../land/{LAENDER[stadt['land']]}/", f"Recht in {stadt['land']}"))
     return kopf(
         titel,
         beschreibung,
@@ -494,11 +505,7 @@ def seite(stadt: dict, d: dict, body: str) -> str:
     ) + rahmen(
         f"Kiffen in {name}",
         "Wo das Konsumverbot nach § 5 KCanG gilt, berechnet aus OpenStreetMap.",
-        [
-            (karte, f"{name} auf der Karte"),
-            ("./", "Alle Städte"),
-            ("../about.html", "Wie gerechnet wird"),
-        ],
+        knoepfe,
         body,
         d["stand"]["datum_lang"],
         f"Zahlen vom {d['stand']['datum_lang']} · Recherche zu Regeln vor Ort: "
@@ -677,13 +684,75 @@ gleich zur Karte der Stadt.</p>
         + rahmen(
             "Kiffen in deutschen Städten",
             "Wie viel der Stadtfläche in Sichtweite liegt, berechnet aus OpenStreetMap.",
-            [("../", "Zur Karte"), ("../about.html", "Wie gerechnet wird")],
+            [
+                ("../", "Zur Karte"),
+                ("../about.html", "Wie gerechnet wird"),
+                ("../erklaerung/", "100-Meter-Regel"),
+                ("../land/", "Bundesländer"),
+            ],
             body,
             neueste["datum_lang"],
         ),
         encoding="utf-8",
     )
     return out
+
+
+UNGESTOERT_MIN_HA = 2.0  # Mindestflaeche
+UNGESTOERT_MAX_ZONE = 0.15  # hoechstens dieser Anteil in einer Verbotszone
+UNGESTOERT_ARTEN = ("park", "wald")
+
+
+def ungestoert_md(stadt: dict, d: dict) -> str:
+    """Antwort auf "Wo kann man in X ungestört kiffen?": Parks und Wälder mit wenig Zone.
+
+    Methode, keine Meinung: Flaeche ab 2 ha, hoechstens 15 % in einer Verbotszone, bis zu drei
+    Orte nach wenig Zone, dann viel Flaeche. `ungestoert_veto` in der Stadt-JSON nimmt Orte von
+    Hand heraus (Parkordnung verbietet Rauchen, nachts geschlossen). Beschreibt nur, wo § 5 KCanG
+    nach der Rechnung nicht greift; keine Empfehlung, kein Aufruf zum Konsum.
+    """
+    veto = set(d.get("ungestoert_veto", []))
+    kandidaten = [
+        (art, m)
+        for art in UNGESTOERT_ARTEN
+        for m in d["merkmale"].get(art, [])
+        if m["flaeche_ha"] >= UNGESTOERT_MIN_HA
+        and (m["anteil_zone"] or 0) <= UNGESTOERT_MAX_ZONE
+        and m["name"] not in veto
+    ]
+    kandidaten.sort(key=lambda am: (am[1]["anteil_zone"] or 0, -am[1]["flaeche_ha"]))
+    name = stadt["name"]
+    if not kandidaten:
+        return (
+            f"In {name} liegt jeder Park und jeder Wald ab 2 Hektar zu mehr als 15 % in einer "
+            "Verbotszone. Kaum ein größerer Ort bleibt also frei; die Karte zeigt, wo."
+        )
+    nennung = []
+    for _art, m in kandidaten[:3]:
+        zone = m["anteil_zone"] or 0
+        zone_text = "keine Zone" if zone == 0 else f"{prozent(zone, 1)} in einer Zone"
+        nennung.append(f"{m['name']} ({zahl(m['flaeche_ha'], 1)}\u00a0ha, {zone_text})")
+    liste = ", ".join(nennung[:-1]) + (" und " if len(nennung) > 1 else "") + nennung[-1]
+    return (
+        f"Nach unserer Rechnung liegen in {name} zum Beispiel {liste} fast ganz außerhalb der "
+        "Verbotszonen; gemeint sind Parks und Wälder ab 2 Hektar, von denen höchstens 15 % in "
+        "einer Zone liegen. Das ist eine Beschreibung der Karte, keine Empfehlung: Weiß heißt "
+        "nicht sicher erlaubt, denn Hecken, Bäume und Kinder in der Nähe löst das Verbot "
+        "trotzdem aus, und nie vor Minderjährigen. Unterwegs sind höchstens 25 Gramm erlaubt "
+        "(§ 3 KCanG)."
+    )
+
+
+def landesrecht_md(stadt: dict) -> str:
+    """Kurztext zum Landesrecht aus staedte/laender.toml, mit Verweis auf die Landesseite."""
+    from build_seiten import LAENDER  # erst hier: build_seiten importiert dieses Modul
+
+    texte = tomllib.loads((QUELLE / "laender.toml").read_text(encoding="utf-8"))
+    slug = LAENDER.get(stadt["land"])
+    if slug not in texte:
+        raise SystemExit(f"staedte/laender.toml: kein Kurztext für {stadt['land']}")
+    kurz = " ".join(texte[slug]["kurz"].split())
+    return kurz
 
 
 def baue(stadt: dict) -> pathlib.Path:
@@ -694,6 +763,17 @@ def baue(stadt: dict) -> pathlib.Path:
     w = werte(d)
     src = einsetzen((QUELLE / f"{slug}.md").read_text(encoding="utf-8"), w, f"staedte/{slug}.md")
     src = src.replace("[[kategorien]]", kategorien_tabelle(d))
+    src = src.replace("[[ungestoert]]", ungestoert_md(stadt, d))
+    if "[[landesrecht]]" in src:
+        src = src.replace("[[landesrecht]]", landesrecht_md(stadt))
+        from build_seiten import LAENDER  # erst hier: build_seiten importiert dieses Modul
+
+        src = src.replace(
+            "\n## Häufige Fragen",
+            f"\n\nMehr dazu: [Landesrecht in {stadt['land']}](../land/{LAENDER[stadt['land']]}/).\n"
+            "\n## Häufige Fragen",
+            1,
+        )
     stadtbild = (
         f'<figure class="karte"><img src="../img/stadt/{slug}-stadt.webp" width="960" height="600" '
         f'alt="Karte von {html.escape(stadt["name"])} mit Stadtgrenze und den roten Verbotszonen">'

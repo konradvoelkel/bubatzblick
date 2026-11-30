@@ -69,10 +69,7 @@ Deutschen Zentrums für Luft- und Raumfahrt liegt zu {{hochschule:DLR-Standort G
 
 ## Was sonst noch gilt
 
-Ein Verstoß gegen § 5 Abs. 2 kostet in Niedersachsen 20 bis 500 Euro, in Gegenwart von
-Minderjährigen 20 bis 1.000 Euro
-([Bußgeldkatalog Niedersachsen](https://www.stk.niedersachsen.de/download/216928/028-Anlage_-_Bussgeldkatalog_Cannabis.pdf.pdf));
-zuständig ist die Stadt. Eigene Verbotszonen für Cannabis hat Göttingen nicht (Stand {{stand}}).
+[[landesrecht]] Zuständig ist die Stadt. Eigene Verbotszonen für Cannabis hat Göttingen nicht (Stand {{stand}}).
 
 ## Häufige Fragen
 

@@ -7,8 +7,19 @@
 <title>Kiffen an Hochschulen: Hausordnungen | BubatzBlick</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<meta name="robots" content="noindex">
 <meta name="description" content="Hausordnungen von Hochschulen in 42 Städten zu Cannabis, mit Quellen. Ohne Gewähr.">
+<link rel="canonical" href="__SITE_URL__/hochschulen/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BubatzBlick">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="__SITE_URL__/hochschulen/">
+<meta property="og:title" content="Kiffen an Hochschulen: Hausordnungen | BubatzBlick">
+<meta property="og:description" content="Hausordnungen von Hochschulen in 42 Städten zu Cannabis, mit Quellen. Ohne Gewähr.">
+<meta property="og:image" content="__SITE_URL__/img/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vorschaukarte: ein Spielplatz, dessen rote Sichtweitenzone zwischen den Häuserblöcken die Form eines Hanfblatts hat, daneben der Schriftzug BubatzBlick – Bubatzkarte 2.0, wo Kiffen in Sichtweite verboten ist">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
@@ -46,7 +57,7 @@
   figcaption { margin-top: .4em; font-size: .9em; color: var(--text-schwach); }
   table { border-collapse: collapse; width: 100%; }
   th, td { text-align: start; padding: 6px 10px; border-bottom: 1px solid var(--linie-tabelle);
-           vertical-align: top; }
+           vertical-align: top; overflow-wrap: anywhere; }
   code { font-size: .9em; background: var(--code); padding: 1px 4px; border-radius: 3px;
          overflow-wrap: anywhere; }
   pre { overflow-x: auto; background: var(--code); padding: 10px; border-radius: 6px; }
@@ -87,9 +98,20 @@
                               svg.deutschland a.ohne-handy text,
                               svg.deutschland a.ohne-handy line { display: none; } }
 
-  td { vertical-align: top; }
+  td { vertical-align: top; overflow-wrap: anywhere; }
   .unsicher { color: #8e2a20; }
-  .tabellen { overflow-x: auto; }
+  .tabellen table { font-size: .92em; }
+  /* Tabellenseiten breiter als Textseiten; der Fliesstext bleibt bei 42em. */
+  header .inner, main, footer { max-width: 64em; }
+  main > p, main > h2, main > h3, main > ul, main > blockquote, main > details > p,
+  main > details > summary { max-width: 42em; }
+  main a.knopf { border: 1px solid var(--linie); border-radius: 999px; padding: .2em .8em;
+                 text-decoration: none; background: var(--papier); }
+  main a.knopf:hover { border-color: var(--marke); }
+  details { margin: 1em 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  /* Scrollbalken nur, wo die Tabelle wirklich nicht passt (schmale Bildschirme). */
+  @media (max-width: 40em) { .tabellen { overflow-x: auto; } }
 </style>
 </head>
 <body>
@@ -98,6 +120,9 @@
     <h1>Kiffen an Hochschulen</h1>
     <p>Hausordnungen von Universitäten und Hochschulen zu Cannabis.</p>
     <p class="stand">Stand der Recherche: November 2026</p>
+    <nav><a href="../" class="knopf">Zur Karte</a>
+      <a href="../stadt/" class="knopf">Alle Städte</a>
+      <a href="../zusatzverbote/" class="knopf">Zusätzliche Verbote</a></nav>
   </div>
 </div></header>
 <main>
@@ -134,7 +159,12 @@
 <tr><td><a href="../stadt/wuerzburg#hochschulen-und-feste">Würzburg</a></td><td><strong>Universität Würzburg: Rauchen nur in Raucherzonen</strong><br>Die Universität erlaubt das Rauchen nur in Raucherzonen.</td><td>Rauchen<br>auf dem Gelände der Universität außerhalb der Raucherzonen</td><td>Hausordnung der Universität Würzburg<br><a href="https://www.uni-wuerzburg.de/fileadmin/33010000/Ordnungen/Hausordnung.pdf" rel="noopener">www.uni-wuerzburg.de</a>, hoch, Stand November 2026</td></tr>
 </tbody></table></div>
 <p>Alle Regeln: <a href="../zusatzverbote/">Zusätzliche Verbote</a>.</p>
+<h2 id="mehr">Mehr dazu</h2>
+<p><a href="../zusatzverbote/" class="knopf">Zusätzliche Verbote</a> <a href="../stadion/" class="knopf">Kiffen im Stadion</a> <a href="../land/" class="knopf">Die Bundesländer</a></p>
 </main>
-<footer>BubatzBlick · <a href="../">Zur Karte</a> · <a href="../stadt/">Alle Städte</a></footer>
+<footer>BubatzBlick · <a href="../">Zur Karte</a> · <a href="../stadt/">Alle Städte</a> ·
+<a href="../erklaerung/">100-Meter-Regel</a> · <a href="../zusatzverbote/">Zusatzverbote</a> ·
+<a href="../land/">Bundesländer</a> · <a href="../hilfe/">Hilfe</a> ·
+<a href="../about.html">Über</a> · <a href="../impressum/">Impressum</a></footer>
 </body>
 </html>

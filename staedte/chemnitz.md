@@ -75,10 +75,7 @@ nicht ([Polizeiverordnung](https://d2vw8mc5mcb3gm.cloudfront.net/fileadmin/chemn
 
 ## Was sonst noch gilt
 
-Ein Verstoß gegen § 5 Abs. 2 kostet in Sachsen 100 bis 500 Euro, in Gegenwart von Minderjährigen
-300 bis 1.000 Euro
-([Bußgeldkatalog Sachsen](https://revosax.sachsen.de/vorschrift_gesamt/20903/47218.html)).
-Zuständig ist die Stadt. Vier Anbauvereinigungen mit Sitz in Chemnitz hat die Landesdirektion
+[[landesrecht]] Zuständig ist die Stadt. Vier Anbauvereinigungen mit Sitz in Chemnitz hat die Landesdirektion
 zugelassen ([Landesdirektion Sachsen](https://www.lds.sachsen.de/soziales/?ID=21543&art_param=1089));
 die Karte kennt sie nur, soweit sie in OpenStreetMap eingetragen sind. Eigene Verbotszonen für
 Cannabis hat Chemnitz nicht (Stand {{stand}}).

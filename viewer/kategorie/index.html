@@ -1,14 +1,14 @@
 <!doctype html>
-<!-- Erzeugt aus seiten/seiten.toml durch deploy/bin/build_seiten.py (`make seiten`).
-     Geruest einer geplanten Seite: noindex, nicht verlinkt. Nicht von Hand aendern. -->
+<!-- Erzeugt aus regeln/regeln.toml durch deploy/bin/build_regeln.py (`make seiten`).
+     Nicht von Hand aendern. -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<title>Kategorien: wovon die Zonen kommen (in Vorbereitung) | BubatzBlick</title>
+<title>Verbotszonen nach Einrichtung: Spielplätze, Schulen, Sportstätten | BubatzBlick</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex">
-<meta name="description" content="Spielplätze, Schulen, Sportstätten, Kitas und Jugendeinrichtungen im Vergleich. (in Vorbereitung)">
+<meta name="description" content="Wie viele Schulen, Spielplätze und Sportstätten es in 42 Städten gibt und wie viel Fläche sie für das Kiffverbot belegen.">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
@@ -46,7 +46,7 @@
   figcaption { margin-top: .4em; font-size: .9em; color: var(--text-schwach); }
   table { border-collapse: collapse; width: 100%; }
   th, td { text-align: start; padding: 6px 10px; border-bottom: 1px solid var(--linie-tabelle);
-           vertical-align: top; }
+           vertical-align: top; overflow-wrap: anywhere; }
   code { font-size: .9em; background: var(--code); padding: 1px 4px; border-radius: 3px;
          overflow-wrap: anywhere; }
   pre { overflow-x: auto; background: var(--code); padding: 10px; border-radius: 6px; }
@@ -86,25 +86,50 @@
                               svg.deutschland circle { r: 7; }
                               svg.deutschland a.ohne-handy text,
                               svg.deutschland a.ohne-handy line { display: none; } }
+
+  td { vertical-align: top; overflow-wrap: anywhere; }
+  .unsicher { color: #8e2a20; }
+  .tabellen table { font-size: .92em; }
+  /* Tabellenseiten breiter als Textseiten; der Fliesstext bleibt bei 42em. */
+  header .inner, main, footer { max-width: 64em; }
+  main > p, main > h2, main > h3, main > ul, main > blockquote, main > details > p,
+  main > details > summary { max-width: 42em; }
+  main a.knopf { border: 1px solid var(--linie); border-radius: 999px; padding: .2em .8em;
+                 text-decoration: none; background: var(--papier); }
+  main a.knopf:hover { border-color: var(--marke); }
+  details { margin: 1em 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  /* Scrollbalken nur, wo die Tabelle wirklich nicht passt (schmale Bildschirme). */
+  @media (max-width: 40em) { .tabellen { overflow-x: auto; } }
 </style>
 </head>
 <body>
 <header><div class="inner">
   <div>
-    <h1>Kategorien: wovon die Zonen kommen</h1>
+    <h1>Kategorien: wovon die Verbotszonen kommen</h1>
     <p>Spielplätze, Schulen, Sportstätten, Kitas und Jugendeinrichtungen im Vergleich.</p>
+    <p class="stand">Stand der Recherche: November 2026</p>
+    <nav><a href="../" class="knopf">Zur Karte</a>
+      <a href="../stadt/" class="knopf">Alle Städte</a></nav>
   </div>
 </div></header>
 <main>
-<p class="hinweis"><strong>In Vorbereitung.</strong> Diese Seite ist noch nicht fertig.</p>
-<h2>Für wen</h2>
-<p>Datenneugierige, Journalismus.</p>
-<h2>Geplanter Inhalt</h2>
-<ul>
-<li>je Art: Anzahl, Zonenfläche, Anteil an allen Zonen, Länder- und Städteunterschiede</li>
-<li>entlastet „Über“ und „Technik“, die dorthin verweisen</li>
-</ul>
+<p>Nach § 5 Abs. 2 KCanG ist Konsum in Sichtweite von Schulen, Kinderspielplätzen, Kinder- und Jugendeinrichtungen und öffentlich zugänglichen Sportstätten verboten. Die Tabelle zeigt, wie viele solcher Einrichtungen es in unseren 42 Städten gibt und wie viel Fläche sie jeweils für das Verbot belegen.</p>
+<p class="hinweis">Zahlen für die 42 Städte mit eigener Seite (Stand der jeweiligen Städteseite), nicht für ganz Deutschland. Jede Art ist für sich gezählt, Überlappungen zählen mehrfach.</p>
+<div class="tabellen"><table><thead><tr><th>Einrichtung</th><th>Norm</th><th>Anzahl</th><th>Zonenfläche (Summe)</th></tr></thead><tbody>
+<tr><td><a href="schule/">Schulen</a></td><td>§ 5 Abs. 2 Nr. 1</td><td class="zahl">7 504</td><td class="zahl">341&nbsp;km²</td></tr>
+<tr><td>Kitas und Kindergärten</td><td>§ 5 Abs. 2 Nr. 3</td><td class="zahl">12 311</td><td class="zahl">287&nbsp;km²</td></tr>
+<tr><td>Kindertagespflege</td><td>§ 5 Abs. 2 Nr. 3</td><td class="zahl">932</td><td class="zahl">17&nbsp;km²</td></tr>
+<tr><td><a href="spielplatz/">Spielplätze</a></td><td>§ 5 Abs. 2 Nr. 2</td><td class="zahl">32 606</td><td class="zahl">564&nbsp;km²</td></tr>
+<tr><td>Kinder- und Jugendeinrichtungen</td><td>§ 5 Abs. 2 Nr. 3</td><td class="zahl">2 556</td><td class="zahl">54&nbsp;km²</td></tr>
+<tr><td>Sportstätten</td><td>§ 5 Abs. 2 Nr. 4</td><td class="zahl">41 705</td><td class="zahl">771&nbsp;km²</td></tr>
+<tr><td>Anbauvereinigungen</td><td></td><td class="zahl">7</td><td class="zahl">0&nbsp;km²</td></tr>
+</tbody></table></div>
+<p><a href="spielplatz/" class="knopf">Spielplätze →</a> <a href="schule/" class="knopf">Schulen →</a> <a href="../erklaerung/" class="knopf">Wie die Zone entsteht →</a></p>
 </main>
-<footer>BubatzBlick · <a href="../">Zur Karte</a> · <a href="../stadt/">Alle Städte</a></footer>
+<footer>BubatzBlick · <a href="../">Zur Karte</a> · <a href="../stadt/">Alle Städte</a> ·
+<a href="../erklaerung/">100-Meter-Regel</a> · <a href="../zusatzverbote/">Zusatzverbote</a> ·
+<a href="../land/">Bundesländer</a> · <a href="../hilfe/">Hilfe</a> ·
+<a href="../about.html">Über</a> · <a href="../impressum/">Impressum</a></footer>
 </body>
 </html>

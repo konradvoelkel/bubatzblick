@@ -1,6 +1,6 @@
 # Über BubatzBlick
 
-Die Karte zeigt, wo in Deutschland der öffentliche Konsum von Cannabis nach
+Die Karte zeigt die **Verbotszonen**: wo in Deutschland der öffentliche Konsum von Cannabis nach
 § 5 Abs. 2 des Konsumcannabisgesetzes (KCanG) verboten ist, weil eine
 Schule, ein Kinderspielplatz, eine Kinder- oder Jugendeinrichtung, eine
 öffentlich zugängliche Sportstätte oder eine Anbauvereinigung **in
@@ -206,6 +206,11 @@ Lizenzen); das Archiv gibt es auf Anfrage.
 
 ## Weitere Seiten
 
+- [Die 100-Meter-Regel erklärt](erklaerung/): Sichtweite, Gebäude, Fußgängerzone, mit Bildern.
+- [Kiffen in deutschen Städten](stadt/): 42 Städteseiten mit den Regeln vor Ort.
+- [Zusätzliche Verbote](zusatzverbote/): Kirmes, Weihnachtsmärkte, Parks und mehr;
+  dazu [Stadien](stadion/) und [Hochschulen](hochschulen/).
+- [Die Bundesländer](land/): Zuständigkeit, Bußgeld und Rauchverbote nach Landesrecht.
+- [Hilfe bei Cannabiskonsum](hilfe/): Beratung, Telefon und Rauchstopp.
 - [Technik](technik/): wie die Zonen berechnet werden, Zahlen und Betrieb.
-- [Datenschutz](datenschutz/): was der Server protokolliert und was nicht.
-- [Impressum und Kontakt](impressum/).
+- [Datenschutz](datenschutz/) und [Impressum und Kontakt](impressum/).

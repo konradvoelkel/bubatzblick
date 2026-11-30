@@ -68,10 +68,7 @@ außerhalb jeder Zone ({{hochschule:Universität Leipzig}}), die Sportwissenscha
 
 ## Was sonst noch gilt
 
-Ein Verstoß gegen § 5 Abs. 2 kostet in Sachsen 100 bis 500 Euro, in Gegenwart von Minderjährigen
-300 bis 1.000 Euro
-([Bußgeldkatalog Sachsen](https://revosax.sachsen.de/vorschrift_gesamt/20903/47218.html)).
-Zuständig ist die Stadt mit ihrer Bußgeldbehörde im Ordnungsamt. Ein Rauchverbot im Freien kennt
+[[landesrecht]] Zuständig ist die Stadt mit ihrer Bußgeldbehörde im Ordnungsamt. Ein Rauchverbot im Freien kennt
 das Sächsische Nichtraucherschutzgesetz nur auf dem umfriedeten Gelände von Schulen und
 Jugendeinrichtungen; ein Rauchverbot auf Spielplätzen hat Leipzig nicht. Eine eigene Regel zu
 Cannabis auf Festen wie dem Weihnachtsmarkt haben wir nicht gefunden; wo viele Kinder und

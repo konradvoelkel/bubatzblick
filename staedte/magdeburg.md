@@ -89,6 +89,10 @@ Nach § 5 KCanG außerhalb der roten Flächen, etwa in großen Teilen des Roteho
 Fußgängerzone, nie in Gegenwart von Minderjährigen. Weiß heißt nicht sicher erlaubt: Hecken, Bäume
 und fehlende Einrichtungen kennt die Karte nicht.
 
+### Wo kann man in Magdeburg ungestört kiffen?
+
+[[ungestoert]]
+
 ### Wie genau ist das?
 
 Täglich aus OpenStreetMap gerechnet, mit Gebäuden als Sichthindernis; die Zahlen hier sind vom

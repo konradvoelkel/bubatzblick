@@ -18,6 +18,7 @@ import tomllib
 from urllib.parse import urlparse
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from build_about import OG_ALT
 from build_seiten import LAENDER, QUELLE, STADTSTAATEN, ziel
 from build_staedte import MONATE, STADT_STYLE
 
@@ -43,13 +44,6 @@ HAFTUNG = (
 ABSCHNITTE = [
     ("volksfeste", "Volksfeste und Kirmes", {"volksfest"}, ""),
     ("weihnachtsmaerkte", "Weihnachtsmärkte", {"weihnachtsmarkt"}, ""),
-    ("stadien", "Stadien", {"stadion"}, "Mehr dazu unter [Kiffen im Stadion](../stadion/)."),
-    (
-        "hochschulen",
-        "Hochschulen",
-        {"hochschule"},
-        "Mehr dazu unter [Kiffen an Hochschulen](../hochschulen/).",
-    ),
     ("parks-und-spielplaetze", "Parks, Plätze und Spielplätze", {"park", "spielplatz"}, ""),
     ("sondergebiete", "Sondergebiete und Verkehr", {"sondergebiet"}, ""),
     ("landesrecht", "Landesrecht", {"landesrecht"}, ""),
@@ -130,6 +124,53 @@ def md_link(text: str) -> str:
     return f'{esc(a)}<a href="{esc(u)}">{esc(t)}</a>{esc(z)}'
 
 
+# Elternseite fuer die Kopfzeile: (Adresse ab viewer/, Text)
+ELTERN = {
+    "stadion/": ("zusatzverbote/", "Zusätzliche Verbote"),
+    "hochschulen/": ("zusatzverbote/", "Zusätzliche Verbote"),
+    "land/*": ("land/", "Bundesländer"),
+    "hilfe/": ("land/", "Bundesländer"),
+}
+SEITENNAMEN = {
+    "erklaerung/": "100-Meter-Regel erklärt",
+    "zusatzverbote/": "Zusätzliche Verbote",
+    "stadion/": "Kiffen im Stadion",
+    "hochschulen/": "Kiffen an Hochschulen",
+    "land/": "Die Bundesländer",
+    "hilfe/": "Hilfe bei Cannabiskonsum",
+    "kategorie/": "Kategorien",
+    "fussgaengerzonen/": "Fußgängerzonen",
+}
+# Querverweise am Ende einer Seite
+VERWANDT = {
+    "erklaerung/": ["zusatzverbote/", "land/", "hilfe/"],
+    "zusatzverbote/": ["stadion/", "hochschulen/", "land/", "erklaerung/"],
+    "stadion/": ["zusatzverbote/", "hochschulen/", "land/"],
+    "hochschulen/": ["zusatzverbote/", "stadion/", "land/"],
+    "land/": ["zusatzverbote/", "erklaerung/", "hilfe/"],
+    "hilfe/": ["land/", "erklaerung/"],
+}
+
+
+def weiter(pfad: str, v: str) -> str:
+    """Block am Seitenende: verwandte Seiten, auf Landesseiten dazu die anderen Länder."""
+    teile = []
+    if pfad.startswith("land/") and pfad != "land/":
+        links = " ".join(
+            f'<a href="{v}land/{slug}/" class="knopf">{esc(name)}</a>'
+            for name, slug in LAENDER.items()
+            if f"land/{slug}/" != pfad
+        )
+        teile.append(f'<h2 id="andere-laender">Andere Länder</h2>\n<p>{links}</p>')
+        namen = ["zusatzverbote/", "erklaerung/", "hilfe/"]
+    else:
+        namen = VERWANDT.get(pfad, [])
+    if namen:
+        links = " ".join(f'<a href="{v}{n}" class="knopf">{esc(SEITENNAMEN[n])}</a>' for n in namen)
+        teile.append(f'<h2 id="mehr">Mehr dazu</h2>\n<p>{links}</p>')
+    return "\n" + "\n".join(teile) if teile else ""
+
+
 def seite(
     pfad: str,
     titel: str,
@@ -141,8 +182,33 @@ def seite(
     online: bool,
 ) -> str:
     v = ziel(pfad)[1]
+    knoepfe = [(v, "Zur Karte"), (f"{v}stadt/", "Alle Städte")]
+    eltern = ELTERN.get(pfad)
+    if eltern is None and pfad.startswith("land/") and pfad != "land/":
+        eltern = ELTERN["land/*"]
+    if eltern:
+        knoepfe.append((v + eltern[0], eltern[1]))
+    nav = "\n      ".join(f'<a href="{h}" class="knopf">{esc(x)}</a>' for h, x in knoepfe)
+    body += weiter(pfad, v)
     kopf_robots = "" if online else '<meta name="robots" content="noindex">\n'
-    kanon = f'<link rel="canonical" href="__SITE_URL__/{pfad}">\n' if online else ""
+    kanon = ""
+    if online:
+        url = f"__SITE_URL__/{pfad}"
+        kanon = (
+            f'<link rel="canonical" href="{url}">\n'
+            '<meta property="og:type" content="website">\n'
+            '<meta property="og:site_name" content="BubatzBlick">\n'
+            '<meta property="og:locale" content="de_DE">\n'
+            f'<meta property="og:url" content="{url}">\n'
+            f'<meta property="og:title" content="{esc(titel)} | BubatzBlick">\n'
+            f'<meta property="og:description" content="{esc(beschreibung)}">\n'
+            '<meta property="og:image" content="__SITE_URL__/img/og.png">\n'
+            '<meta property="og:image:type" content="image/png">\n'
+            '<meta property="og:image:width" content="1200">'
+            '<meta property="og:image:height" content="630">\n'
+            f'<meta property="og:image:alt" content="{esc(OG_ALT)}">\n'
+            '<meta name="twitter:card" content="summary_large_image">\n'
+        )
     return f"""<!doctype html>
 <!-- Erzeugt aus regeln/regeln.toml durch deploy/bin/build_regeln.py (`make seiten`).
      Nicht von Hand aendern. -->
@@ -157,9 +223,20 @@ def seite(
 <link rel="icon" href="{v}img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="{v}img/apple-touch-icon.png">
 <style>{STADT_STYLE}
-  td {{ vertical-align: top; }}
+  td {{ vertical-align: top; overflow-wrap: anywhere; }}
   .unsicher {{ color: #8e2a20; }}
-  .tabellen {{ overflow-x: auto; }}
+  .tabellen table {{ font-size: .92em; }}
+  /* Tabellenseiten breiter als Textseiten; der Fliesstext bleibt bei 42em. */
+  header .inner, main, footer {{ max-width: 64em; }}
+  main > p, main > h2, main > h3, main > ul, main > blockquote, main > details > p,
+  main > details > summary {{ max-width: 42em; }}
+  main a.knopf {{ border: 1px solid var(--linie); border-radius: 999px; padding: .2em .8em;
+                 text-decoration: none; background: var(--papier); }}
+  main a.knopf:hover {{ border-color: var(--marke); }}
+  details {{ margin: 1em 0; }}
+  summary {{ cursor: pointer; font-weight: 600; }}
+  /* Scrollbalken nur, wo die Tabelle wirklich nicht passt (schmale Bildschirme). */
+  @media (max-width: 40em) {{ .tabellen {{ overflow-x: auto; }} }}
 </style>
 </head>
 <body>
@@ -168,12 +245,16 @@ def seite(
     <h1>{esc(h1)}</h1>
     <p>{esc(unterzeile)}</p>
     <p class="stand">Stand der Recherche: {stand}</p>
+    <nav>{nav}</nav>
   </div>
 </div></header>
 <main>
 {body}
 </main>
-<footer>BubatzBlick · <a href="{v}">Zur Karte</a> · <a href="{v}stadt/">Alle Städte</a></footer>
+<footer>BubatzBlick · <a href="{v}">Zur Karte</a> · <a href="{v}stadt/">Alle Städte</a> ·
+<a href="{v}erklaerung/">100-Meter-Regel</a> · <a href="{v}zusatzverbote/">Zusatzverbote</a> ·
+<a href="{v}land/">Bundesländer</a> · <a href="{v}hilfe/">Hilfe</a> ·
+<a href="{v}about.html">Über</a> · <a href="{v}impressum/">Impressum</a></footer>
 </body>
 </html>
 """
@@ -186,7 +267,6 @@ def stand_text(regeln: list[dict]) -> str:
 def zusatzverbote(regeln, namen, laender, online):
     bans = [r for r in regeln if r["verbot"] != ["keine"] and r["art"] not in ZUSTAENDIGKEIT]
     ohne = [r for r in regeln if r["verbot"] == ["keine"] and r["art"] not in ZUSTAENDIGKEIT]
-    zust = [r for r in regeln if r["art"] in ZUSTAENDIGKEIT]
     inhalt = [f'<p class="hinweis"><strong>Hinweis:</strong> {esc(HAFTUNG)}</p>']
     sprung = []
     teile = []
@@ -200,32 +280,34 @@ def zusatzverbote(regeln, namen, laender, online):
             f'<h2 id="{anker_}">{esc(titel)}</h2>\n{e}<div class="tabellen">'
             f"{tabelle(sel, namen, laender)}</div>"
         )
-    sprung.append('<a href="#bussgeld" class="knopf">Bußgeld und Zuständigkeit</a>')
-    sprung.append('<a href="#ohne-verbot" class="knopf">Geprüft, ohne Verbot</a>')
     inhalt.append(
         "<p>Neben § 5 KCanG gibt es Regeln von Ländern, Städten, Veranstaltern und Hausherren. "
         "Hier stehen die, die wir bei der Recherche zu den Städteseiten belegen konnten, "
         "nach Art geordnet; jede Zeile führt in den Abschnitt der Städteseite, in dem die Regel "
-        "erklärt ist.</p>"
+        "erklärt ist. Stadien, Hochschulen und das Landesrecht haben eigene Seiten.</p>"
     )
+    stadien = sum(1 for r in bans if r["art"] == "stadion")
+    hochschulen = sum(1 for r in bans if r["art"] == "hochschule")
+    eigene = [
+        f'<a href="../stadion/" class="knopf">Stadien ({stadien}) →</a>',
+        f'<a href="../hochschulen/" class="knopf">Hochschulen ({hochschulen}) →</a>',
+        '<a href="../land/" class="knopf">Bußgeld und Zuständigkeit je Land →</a>',
+    ]
+    sprung.append('<a href="#ohne-verbot" class="knopf">Geprüft, ohne Verbot</a>')
+    inhalt.append("<p>" + " ".join(eigene) + "</p>")
     inhalt.append("<p>" + " ".join(sprung) + "</p>")
     inhalt += teile
-    inhalt.append(
-        '<h2 id="bussgeld">Bußgeld und Zuständigkeit nach Land</h2>\n'
-        "<p>Wer Verstöße gegen das Konsumverbot ahndet und mit welchem Betrag, regeln die "
-        'Länder unterschiedlich.</p>\n<div class="tabellen">'
-        + tabelle(zust, namen, laender)
-        + "</div>"
-    )
+    ohne = [r for r in ohne if r["art"] not in {"stadion", "hochschule"}]
     inhalt.append(
         '<h2 id="ohne-verbot">Geprüft, ohne Cannabisverbot</h2>\n'
         "<p>Diese Satzungen und Ordnungen haben wir gelesen; sie nennen Cannabis nicht oder regeln "
         "nur Alkohol und anderes. Das heißt nicht, dass dort alles erlaubt ist: § 5 KCanG gilt "
-        'weiter.</p>\n<div class="tabellen">' + tabelle(ohne, namen, laender) + "</div>"
+        f"weiter.</p>\n<details><summary>{len(ohne)} Einträge anzeigen</summary>\n"
+        '<div class="tabellen">' + tabelle(ohne, namen, laender) + "</div></details>"
     )
     return seite(
         "zusatzverbote/",
-        "Zusätzliche Verbote: Kirmes, Oktoberfest, Stadion und mehr",
+        "Zusätzliche Verbote: Kirmes, Stadion und mehr",
         f"{len(bans)} Zusatzregeln neben § 5 KCanG aus 42 Städten und den Ländern: Volksfeste, "
         "Märkte, Stadien, Hochschulen, Parks. Ohne Gewähr, mit Quellen.",
         "Zusätzliche Verbote neben § 5 KCanG",
@@ -353,8 +435,8 @@ def landesseite(land, slug, regeln, namen, staedte, hilfe, online):
 
 def landuebersicht(regeln, staedte, online):
     kopf = (
-        "<tr><th>Land</th><th>Zuständigkeit belegt</th><th>Bußgeldbetrag belegt</th>"
-        "<th>Landesrecht belegt</th><th>Städte mit Seite</th></tr>"
+        "<tr><th>Land</th><th>Zuständig</th><th>Bußgeld</th>"
+        "<th>Landesrecht</th><th>Städte</th></tr>"
     )
     zeilen = []
     for land, slug in LAENDER.items():
@@ -503,7 +585,7 @@ def alle() -> dict[str, str]:
     if "erklaerung/" in cfg:
         out["erklaerung/"] = seite(
             "erklaerung/",
-            "Die 100-Meter-Regel erklärt: Wo Kiffen verboten ist",
+            "100-Meter-Regel erklärt: Wo Kiffen verboten ist",
             "Wo Kiffen nach § 5 KCanG verboten ist: Sichtweite, 100 Meter, Gebäude, "
             "Fußgängerzone, mit Karten. Einfach erklärt, keine Rechtsauskunft.",
             "Die 100-Meter-Regel erklärt",
@@ -521,6 +603,20 @@ def alle() -> dict[str, str]:
             out[f"land/{slug}/"] = landesseite(land, slug, regeln, namen, staedte, hilfe, o)
     if "hilfe/" in cfg:
         out["hilfe/"] = hilfeseite(hilfe, laender, on("hilfe/"))
+    aktiv = {
+        pfad: on(pfad)
+        for pfad in (
+            "kategorie/",
+            "kategorie/spielplatz/",
+            "kategorie/schule/",
+            "fussgaengerzonen/",
+        )
+        if pfad in cfg
+    }
+    if aktiv:
+        from build_kategorien import alle as kategorien_alle
+
+        out.update(kategorien_alle(aktiv, seite))
     return out
 
 

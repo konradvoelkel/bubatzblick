@@ -109,7 +109,7 @@ def build(src_md: str, spec_path: pathlib.Path, spec: dict, alle: bool = True) -
 TITLE = "Sichtweite nach § 5 KCanG: wie BubatzBlick rechnet"
 DESCRIPTION = (
     "Was Sichtweite in § 5 KCanG heißt, warum 100 m nur die Obergrenze sind und wie BubatzBlick "
-    "die Zonen berechnet: Gesetzestext, Zahlen, Grenzen, Impressum."
+    "die Verbotszonen berechnet: Gesetzestext, Grenzen, Fragen."
 )
 
 # Markenfarbe des Projekts: oklch(0.52 0.12 150) = #287c42.
@@ -150,7 +150,7 @@ STYLE = """
   figcaption { margin-top: .4em; font-size: .9em; color: var(--text-schwach); }
   table { border-collapse: collapse; width: 100%; }
   th, td { text-align: start; padding: 6px 10px; border-bottom: 1px solid var(--linie-tabelle);
-           vertical-align: top; }
+           vertical-align: top; overflow-wrap: anywhere; }
   code { font-size: .9em; background: var(--code); padding: 1px 4px; border-radius: 3px;
          overflow-wrap: anywhere; }
   pre { overflow-x: auto; background: var(--code); padding: 10px; border-radius: 6px; }
@@ -344,8 +344,11 @@ def page(body: str, title: str, s: Seite = ABOUT) -> str:
 </main>
 <footer>BubatzBlick \u2013 Bubatzkarte 2.0 · Version {version()} ·
 Daten © OpenStreetMap-Mitwirkende (ODbL) · <a href="{karte}" class="zur-karte">Zur Karte</a> ·
-<a href="{v}about.html">Über</a> · <a href="{v}technik/">Technik</a> ·
-<a href="{v}datenschutz/">Datenschutz</a> · <a href="{v}impressum/">Impressum</a></footer>
+<a href="{v}about.html">Über</a> · <a href="{v}stadt/">Städte</a> ·
+<a href="{v}erklaerung/">100-Meter-Regel</a> · <a href="{v}zusatzverbote/">Zusatzverbote</a> ·
+<a href="{v}land/">Bundesländer</a> · <a href="{v}hilfe/">Hilfe</a> ·
+<a href="{v}technik/">Technik</a> · <a href="{v}datenschutz/">Datenschutz</a> ·
+<a href="{v}impressum/">Impressum</a></footer>
 <script src="{v}config.js"></script>
 <script src="{v}about.js"></script>
 </body>

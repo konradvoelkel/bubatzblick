@@ -81,13 +81,7 @@ Fußgängerzone.
 
 ## Was sonst noch gilt
 
-Bayern hat feste Bußgelder: Konsum in einer Verbotszone nach § 5 KCanG, auch in der Fußgängerzone,
-kostet 500 Euro, in Gegenwart von Kindern und Jugendlichen 1.000 Euro
-([Bußgeldkatalog Bayern](https://www.gesetze-bayern.de/Content/Document/BayVV_2125_G_14409/true)).
-Das Gesundheitsschutzgesetz verbietet, Cannabis zu rauchen, zu erhitzen oder zu verdampfen: in
-Biergärten, auf Volksfesten und auf dem Gelände von Spielplätzen, Schulen und Kitas, bis zu
-1.500 Euro ([Gesundheitsschutzgesetz](https://www.gesetze-bayern.de/Content/Document/BayGSG/true)).
-
+[[landesrecht]]
 ## Häufige Fragen
 
 ### Wo darf man in Augsburg kiffen?

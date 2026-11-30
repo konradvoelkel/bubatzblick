@@ -72,10 +72,7 @@ Für Märchenweihnachtsmarkt und Zissel haben wir keine eigene Regel der Stadt z
 
 ## Was sonst noch gilt
 
-Hessen hat feste Bußgelder: Konsum in einer Verbotszone, auch in der Fußgängerzone, kostet 500 Euro,
-in Gegenwart von Kindern und Jugendlichen 1.000 Euro
-([Bußgeldkatalog Hessen](https://www.rv.hessenrecht.hessen.de/bshe/document/VVHE-VVHE000020483)).
-Zuständig ist die Stadt. Genehmigte Anbauvereinigungen gibt es auch in Kassel
+[[landesrecht]] Zuständig ist die Stadt. Genehmigte Anbauvereinigungen gibt es auch in Kassel
 ([hessenschau, Juni 2025](https://www.hessenschau.de/panorama/legaler-cannabis-verkauf-in-hessen-jugendliche-verlieren-das-interesse-v1,ein-jahr-cannabisclubs-hessen-100.html));
 die Karte kennt sie nur, soweit sie in OpenStreetMap eingetragen sind. Eigene Verbotszonen für
 Cannabis hat Kassel nicht (Stand {{stand}}).

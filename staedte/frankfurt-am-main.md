@@ -89,11 +89,7 @@ Eine eigene Allgemeinverfügung zu Cannabis hat die Stadt nicht erlassen.
 
 ## Was sonst noch gilt
 
-Hessen hat feste Bußgelder: Konsum in einer Verbotszone, auch in der Fußgängerzone, kostet
-500 Euro, in Gegenwart von Kindern und Jugendlichen 1.000 Euro; beim zweiten Mal innerhalb von drei
-Jahren das Doppelte
-([Bußgeldkatalog Hessen](https://www.rv.hessenrecht.hessen.de/bshe/document/VVHE-VVHE000020483)).
-Zuständig ist in Frankfurt die Stadt als örtliche Ordnungsbehörde
+[[landesrecht]] Zuständig ist in Frankfurt die Stadt als örtliche Ordnungsbehörde
 ([Zuständigkeitsverordnung](https://www.rv.hessenrecht.hessen.de/bshe/document/jlr-NNLHE00005148)).
 Zahlen zu Bußgeldern nach § 5 KCanG hat sie nicht veröffentlicht. Eigene Verbotszonen für Cannabis
 hat Frankfurt nicht (Stand {{stand}}).

@@ -68,11 +68,7 @@ Stadion ist als Sportstätte ohnehin eine Verbotszone.
 
 ## Was sonst noch gilt
 
-In Nordrhein-Westfalen kostet ein Verstoß 50 bis 500 Euro, vor Minderjährigen 300 bis 1.000 Euro
-([Land NRW](https://www.mags.nrw/regeln-und-bussgelder-zur-cannabiskontrolle)). Auf Volksfesten wie
-den Leinewebermarkt müssen die Veranstalter Verstöße verhindern, notfalls mit einem Verbot
-([Erlass, Mai 2024](https://www.mags.nrw/system/files/media/document/file/erlass_konsumverbot_auf_volksfesten_presse.pdf)).
-Laut Polizei sanken 2024 die Konsumdelikte bei Rauschgift um gut zwei Drittel, die Stadt führt das auf die
+[[landesrecht]] Dazu zählt der Leinewebermarkt. Laut Polizei sanken 2024 die Konsumdelikte bei Rauschgift um gut zwei Drittel, die Stadt führt das auf die
 Teillegalisierung zurück; Schwerpunkt der Kontrollen ist der Kesselbrink
 ([Stadt Bielefeld](https://www.bielefeld.de/dialog-sicherheit)). Eigene Verbotszonen für Cannabis hat
 Bielefeld nicht (Stand {{stand}}).
