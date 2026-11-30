@@ -210,6 +210,8 @@ Lizenzen); das Archiv gibt es auf Anfrage.
 - [Kiffen in deutschen Städten](stadt/): 42 Städteseiten mit den Regeln vor Ort.
 - [Zusätzliche Verbote](zusatzverbote/): Kirmes, Weihnachtsmärkte, Parks und mehr;
   dazu [Stadien](stadion/) und [Hochschulen](hochschulen/).
+- [Kategorien](kategorie/): wie viel Fläche Spielplätze und Schulen belegen; dazu
+  [Fußgängerzonen: amtlich gegen OpenStreetMap](fussgaengerzonen/).
 - [Die Bundesländer](land/): Zuständigkeit, Bußgeld und Rauchverbote nach Landesrecht.
 - [Hilfe bei Cannabiskonsum](hilfe/): Beratung, Telefon und Rauchstopp.
 - [Technik](technik/): wie die Zonen berechnet werden, Zahlen und Betrieb.

@@ -130,6 +130,8 @@ ELTERN = {
     "hochschulen/": ("zusatzverbote/", "Zusätzliche Verbote"),
     "land/*": ("land/", "Bundesländer"),
     "hilfe/": ("land/", "Bundesländer"),
+    "kategorie/spielplatz/": ("kategorie/", "Kategorien"),
+    "kategorie/schule/": ("kategorie/", "Kategorien"),
 }
 SEITENNAMEN = {
     "erklaerung/": "100-Meter-Regel erklärt",
@@ -139,6 +141,8 @@ SEITENNAMEN = {
     "land/": "Die Bundesländer",
     "hilfe/": "Hilfe bei Cannabiskonsum",
     "kategorie/": "Kategorien",
+    "kategorie/spielplatz/": "Spielplätze",
+    "kategorie/schule/": "Schulen",
     "fussgaengerzonen/": "Fußgängerzonen",
 }
 # Querverweise am Ende einer Seite
@@ -149,6 +153,10 @@ VERWANDT = {
     "hochschulen/": ["zusatzverbote/", "stadion/", "land/"],
     "land/": ["zusatzverbote/", "erklaerung/", "hilfe/"],
     "hilfe/": ["land/", "erklaerung/"],
+    "kategorie/": ["fussgaengerzonen/", "erklaerung/", "land/"],
+    "kategorie/spielplatz/": ["kategorie/", "fussgaengerzonen/", "land/"],
+    "kategorie/schule/": ["kategorie/", "fussgaengerzonen/", "land/"],
+    "fussgaengerzonen/": ["kategorie/", "erklaerung/", "land/"],
 }
 
 

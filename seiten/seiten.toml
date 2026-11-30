@@ -112,7 +112,7 @@ inhalt = [
 [[seite]]
 pfad = "fussgaengerzonen/"
 aktiv = true  # gebaut von deploy/bin/build_kategorien.py
-online = false
+online = true
 titel = "Fußgängerzonen: amtlich gegen OpenStreetMap"
 unterzeile = "Welche Fußgängerzonen Städte nennen und welche OpenStreetMap kennt."
 zielgruppe = "OpenStreetMap-Gemeinschaft, Lokalpresse, Verwaltung."
@@ -137,7 +137,7 @@ inhalt = [
 [[seite]]
 pfad = "kategorie/"
 aktiv = true  # gebaut von deploy/bin/build_kategorien.py
-online = false
+online = true
 titel = "Kategorien: wovon die Zonen kommen"
 unterzeile = "Spielplätze, Schulen, Sportstätten, Kitas und Jugendeinrichtungen im Vergleich."
 zielgruppe = "Datenneugierige, Journalismus."
@@ -149,7 +149,7 @@ inhalt = [
 [[seite]]
 pfad = "kategorie/spielplatz/"
 aktiv = true  # gebaut von deploy/bin/build_kategorien.py
-online = false
+online = true
 titel = "Spielplätze und die Verbotszonen"
 unterzeile = "Wie viele Spielplätze es gibt und wie viel Fläche sie für das Kiffverbot belegen."
 zielgruppe = "Eltern, Konsumierende, Kommunalpolitik."
@@ -161,7 +161,7 @@ inhalt = [
 [[seite]]
 pfad = "kategorie/schule/"
 aktiv = true  # gebaut von deploy/bin/build_kategorien.py
-online = false
+online = true
 titel = "Schulen und die Verbotszonen"
 unterzeile = "Wie viele Schulen es gibt und wie viel Fläche sie für das Kiffverbot belegen."
 zielgruppe = "Eltern, Lehrkräfte, Konsumierende."
