@@ -241,5 +241,6 @@ Lizenzen); das Archiv gibt es auf Anfrage.
 - [Hilfe bei Cannabiskonsum](hilfe/): Beratung, Telefon und Rauchstopp.
 - [Technik](technik/): wie die Zonen berechnet werden, Zahlen und Betrieb.
 - [Blogbeitrag „Wo man nicht kiffen darf“](https://www.konradvoelkel.com/posts/bubatzblick-karte): wie die
-  Karte entstanden ist, was sie nicht weiß und wie viel davon KI ist.
+  Karte entstanden ist, was sie nicht weiß und wie viel davon KI ist. Dazu
+  die [Projektseite](https://www.konradvoelkel.com/pages/projects#bubatzblick) des Betreibers.
 - [Datenschutz](datenschutz/) und [Impressum und Kontakt](impressum/).
