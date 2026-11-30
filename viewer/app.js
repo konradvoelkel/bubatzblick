@@ -780,11 +780,14 @@ const TITEL = new Map(KATEGORIEN);
     setMeldung("Standort: " + (why[e && e.code] || (isSecureContext ? "Fehler" : "nur über HTTPS")));
   });
   let standortFrage = false;  // nur nach einem Druck auf "Mein Standort", nicht bei jeder Nachfuehrung
-  geolocate.on("geolocate", () => {
+  geolocate.on("geolocate", e => {
     setMeldung("");
     if (!standortFrage) return;
     standortFrage = false;
-    nachBewegung(() => sagAn(zeigeMitte(false)));
+    // Position und Genauigkeit aus dem Ereignis; beides bleibt im Browser.
+    const c = e && e.coords;
+    const standort = c ? { lngLat: [c.longitude, c.latitude], genauigkeit: c.accuracy } : null;
+    nachBewegung(() => sagAn(zeigeMitte(false, standort)));
   });
 
   // Eigener Standort als beschrifteter Knopf im Bedienfeld: das Kartensymbol
@@ -805,6 +808,16 @@ const TITEL = new Map(KATEGORIEN);
   let teilenUhr = 0;
   teilenKnopf.addEventListener("click", async () => {
     const url = location.href;
+    // Wo der Browser ein Teilen-Menü kennt (Telefon, Tablet, Windows, macOS), das öffnen;
+    // wer es dort abbricht, bekommt keine Meldung. Sonst die Adresse kopieren.
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: document.title, url });
+        return;
+      } catch (e) {
+        if (e && e.name === "AbortError") return;
+      }
+    }
     try {
       await navigator.clipboard.writeText(url);
       teilenKnopf.textContent = "Adresse kopiert";
@@ -861,10 +874,24 @@ const TITEL = new Map(KATEGORIEN);
   // dorthin faehrt. Gefragt wird, was gezeichnet ist: abgeschaltete Kategorien
   // und Ebenen zaehlen nicht, wie auf dem Bild. Die Woerter folgen der Legende.
   const MITTE_EBENEN = ["zonen-fill", "fuss-fill", "fuss-line", "sonder-fill"];
-  const zeigeMitte = fokus => {
-    const p = map.project(map.getCenter());
-    const treffer = map.queryRenderedFeatures([[p.x - 3, p.y - 3], [p.x + 3, p.y + 3]],
-      { layers: MITTE_EBENEN.filter(id => map.getLayer(id)) });
+  // `standort` ({lngLat, genauigkeit in m}) fragt statt der Mitte den eigenen Standort und
+  // sagt dazu, wie genau er ist: die Zonen sind auf Meter gerechnet, das GPS ist es nicht.
+  const zeigeMitte = (fokus, standort = null) => {
+    const ort = standort ? standort.lngLat : map.getCenter();
+    const p = map.project(ort);
+    const ebenen = { layers: MITTE_EBENEN.filter(id => map.getLayer(id)) };
+    // Der Standort ist ein Punkt: nur ein Pixel Spielraum, sonst wuchse die Fläche mit dem Zoom.
+    const d = standort ? 1 : 3;
+    const treffer = map.queryRenderedFeatures([[p.x - d, p.y - d], [p.x + d, p.y + d]], ebenen);
+    // Liegt ein Verbot innerhalb der Genauigkeit des Standorts, aber nicht auf ihm?
+    let inDerNaehe = false;
+    const genau = standort && Number.isFinite(standort.genauigkeit) ? standort.genauigkeit : 0;
+    if (genau > 0) {
+      const mProPixel = 78271.517 * Math.cos(map.getCenter().lat * Math.PI / 180) / 2 ** map.getZoom();
+      const r = Math.min(300, Math.max(3, genau / mProPixel));
+      inDerNaehe = !treffer.length && map.queryRenderedFeatures(
+        [[p.x - r, p.y - r], [p.x + r, p.y + r]], ebenen).some(f => (f.layer.id !== "fuss-fill" && f.layer.id !== "fuss-line") || giltJetzt());
+    }
     const zeilen = [];
     const zonen = treffer.filter(f => f.layer.id === "zonen-fill");
     if (zonen.length) {
@@ -878,19 +905,29 @@ const TITEL = new Map(KATEGORIEN);
     }
     const sonder = [...new Set(treffer.filter(f => f.layer.id === "sonder-fill").map(f => String(f.properties.name)))];
     if (sonder.length) zeilen.push("lila: örtliches Verbot – " + sonder.join(", "));
-    if (!zeilen.length) zeilen.push("weiß: keine Zone in diesen Daten – andere Verbote gelten trotzdem");
+    const verbot = zonen.length > 0 || sonder.length > 0
+      || (treffer.some(f => f.layer.id.startsWith("fuss-")) && giltJetzt());
+    if (!zeilen.length && !standort) zeilen.push("weiß: keine Zone in diesen Daten – andere Verbote gelten trotzdem");
+    if (standort) {
+      zeilen.unshift(verbot ? "Hier liegt eine Verbotszone (nach unserer Rechnung)."
+        : "Hier liegt keine Zone (nach unserer Rechnung); andere Verbote gelten trotzdem.");
+      if (genau > 0) {
+        zeilen.push("Der Standort ist auf etwa " + String(Math.round(genau)) + " m genau; die Grenze einer Zone kann daneben liegen."
+          + (inDerNaehe ? " Ein Verbot liegt innerhalb dieser Genauigkeit." : ""));
+      }
+    }
     // Erst das z14-Band rechnet mit Gebaeudegrundrissen; darunter ist die Grenze grob.
     if (map.getZoom() < 14) zeilen.push("Bei dieser Zoomstufe vereinfacht – für die genaue Grenze näher heranzoomen");
     const box = document.createElement("div");
     const b = document.createElement("b");
-    b.textContent = "Kartenmitte";
+    b.textContent = standort ? "Ihr Standort" : "Kartenmitte";
     box.appendChild(b);
     for (const z of zeilen) {
       box.appendChild(document.createElement("br"));
       box.appendChild(document.createTextNode(z));
     }
-    zeigePopup(map.getCenter(), box, fokus);
-    return "Kartenmitte: " + zeilen.join(". ") + ".";
+    zeigePopup(ort, box, fokus);
+    return (standort ? "Ihr Standort: " : "Kartenmitte: ") + zeilen.join(". ") + ".";
   };
   // Nach einer Kamerafahrt erst fragen, wenn die Kacheln am Ziel gezeichnet sind.
   // Vor der Fahrt anmelden: ohne Bewegung kommt kein `moveend`, dann keine Antwort.

@@ -135,6 +135,7 @@
   .swatch-sonder { background: color-mix(in srgb, var(--sonder) 55%, transparent); }
   #farblegende .sonder-nur { display: none; }
   #panel:has(#sonder-an:checked) #farblegende .sonder-nur { display: flex; }
+  #kurzhinweis { margin: 4px 0 0; color: var(--text-schwach); }
   #hinweis { margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--linie); }
   #status, #ueber-zeile { margin-top: 6px; }
   #suche { display: flex; gap: 6px; margin-top: 8px; }
@@ -258,7 +259,7 @@
 <div id="panel">
   <div id="panel-kopf">
     <h1>BubatzBlick – Bubatzkarte 2.0</h1>
-    <button id="panel-toggle" type="button" aria-expanded="true" aria-controls="panel-text panel-mehr">Ausblenden</button>
+    <button id="panel-toggle" type="button" aria-expanded="true" aria-controls="panel-mehr">Ausblenden</button>
   </div>
   <div id="farblegende">
     <div><i class="swatch-zone"></i><span>rot: in Sichtweite – Konsumverbot nach § 5 Abs. 2 KCanG</span></div>
@@ -266,12 +267,8 @@
     <div class="fuss-nur"><i class="swatch-fuss"></i><span>blau: Fußgängerzone – Verbot 7–20 Uhr</span></div>
     <div class="sonder-nur"><i class="swatch-sonder"></i><span>lila: örtliches Verbot (Verordnung der Stadt), teils auch Mitführen</span></div>
   </div>
-  <div id="panel-inhalt">Darunter: Kategorien, Fußgängerzonen, örtliche Verbote, Datenstand, Impressum.</div>
-  <div id="panel-text" class="einklappbar">
-  <small>Wo Kiffen verboten ist: in Sichtweite von Schulen, Kitas, Spielplätzen, Sportstätten und
-  weiteren Einrichtungen (Kategorien unten). Die Karte rechnet die echte Sicht um Häuser herum statt
-  starrer 100-m-Kreise, im Zweifel eher zu groß. Daten &copy; OpenStreetMap-Mitwirkende (ODbL).</small>
-  </div>
+  <div id="panel-inhalt">Darunter: Kategorien, Fußgängerzonen, örtliche Verbote, Hinweise, Impressum.</div>
+  <p id="kurzhinweis"><small>Orientierungshilfe, keine Rechtsauskunft.</small></p>
   <search>
   <form id="suche" autocomplete="off">
     <label for="suche-feld" class="visually-hidden">Ort suchen</label>
@@ -279,17 +276,15 @@
            aria-describedby="suche-hinweis" autocorrect="off" autocapitalize="none" spellcheck="false">
     <button type="submit">Suchen</button>
   </form>
-  <small id="suche-hinweis">Sucht über <a href="https://nominatim.openstreetmap.org/">Nominatim</a>
-  (OpenStreetMap). Anders als der Rest der Karte verlässt Ihre Eingabe dabei diese Seite.</small>
+  <small id="suche-hinweis">Suche über <a href="https://nominatim.openstreetmap.org/">Nominatim</a> (OpenStreetMap): Ihre Eingabe verlässt dabei diese Seite.</small>
   </search>
   <div id="werkzeuge">
     <button type="button" id="standort-knopf" aria-describedby="werkzeuge-hinweis"
             title="Den Standort fragt der Browser ab; die Seite sendet ihn nicht.">Mein Standort</button>
     <button type="button" id="teilen-knopf" aria-describedby="werkzeuge-hinweis"
-            title="Der Ausschnitt steht in der Adresszeile (nach dem #); der Knopf kopiert sie.">Ausschnitt teilen</button>
+            title="Öffnet das Teilen-Menü des Geräts oder kopiert die Adresse; der Ausschnitt steht nach dem # darin.">Ausschnitt teilen</button>
   </div>
-  <small id="werkzeuge-hinweis">Den Standort fragt der Browser ab; die Seite sendet ihn nicht.
-  Der Ausschnitt steht in der Adresszeile (nach dem <code>#</code>); „Ausschnitt teilen“ kopiert sie.</small>
+  <small id="werkzeuge-hinweis">Der Standort bleibt im Browser; die Seite sendet ihn nicht.</small>
   <div id="suche-treffer"></div>
   <div id="panel-mehr" class="einklappbar">
   <details id="kategorien">
@@ -306,9 +301,17 @@
   <div id="datasets"><label for="ds">Archiv</label> <select id="ds"></select>
     <button type="button" id="ds-wechseln">Anzeigen</button></div>
   <div id="status"><small>lade …</small></div>
+  <details id="hinweise">
+    <summary>Hinweise</summary>
+  <div id="panel-text">
+  <small>Wo Kiffen verboten ist: in Sichtweite von Schulen, Kitas, Spielplätzen, Sportstätten und
+  weiteren Einrichtungen (Kategorien unten). Die Karte rechnet die echte Sicht um Häuser herum statt
+  starrer 100-m-Kreise, im Zweifel eher zu groß. Daten &copy; OpenStreetMap-Mitwirkende (ODbL).</small>
+  </div>
   <div id="hinweis"><small><strong>Keine Rechtsauskunft.</strong> Die Karte bildet &sect; 5 Abs. 2 KCanG
   näherungsweise aus OpenStreetMap-Daten ab. Ob an einem Ort tatsächlich ein Verbot gilt, entscheidet
   sie nicht: OSM kann unvollständig oder veraltet sein, und die Zonen sind bewusst zu groß gerechnet.</small></div>
+  </details>
   <div id="ueber-zeile"><small><a href="about.html" id="ueber-link">Über diese Karte</a> &middot; <a href="stadt/">Städte</a> &middot; <a href="datenschutz/">Datenschutz</a> &middot; <a href="impressum/">Impressum</a></small></div>
   </div>
   <div id="meldung" role="status" aria-live="polite"></div>
