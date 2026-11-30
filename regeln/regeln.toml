@@ -153,7 +153,7 @@ rechtsgrundlage = "Beschluss der Landesregierung"
 quelle = "https://presse.sachsen-anhalt.de/wp-content/uploads/pdf/staatskanzlei_10_09_2024_Pressemitteilung_konsumcannabisgesetz-kabinett-legt-zustaendige-behoerde-zur-ahndung-von-ordnungswidrigkeiten-fest.pdf"
 stand = 2026-11-27
 sicherheit = "hoch"
-text = "Nicht die Stadt, sondern eine Landesbehörde ahndet Verstöße; die Landesregierung nennt bis zu 500 Euro, in Gegenwart von Minderjährigen bis zu 1.000 Euro."
+text = "Nicht die Stadt, sondern eine Landesbehörde ahndet Verstöße, seit August 2024 das Landesverwaltungsamt; die Landesregierung nannte 2024 bis zu 500 Euro, in Gegenwart von Minderjährigen bis zu 1.000 Euro."
 
 [[regel]]
 id = "land-sachsen-anhalt-bussgelder"
@@ -166,7 +166,7 @@ rechtsgrundlage = "Angabe der Landesregierung (dpa)"
 quelle = "https://www.volksstimme.de/panorama/cannabis-verstosse-18-bussgeldbescheide-in-19-monaten-4211544"
 stand = 2026-11-27
 sicherheit = "mittel"
-text = "In dieser Zeit hat das Land 18 Bußgeldbescheide erlassen, die meisten wegen Konsums an verbotenen Orten."
+text = "In dieser Zeit hat das Landesverwaltungsamt 18 Bußgeldbescheide erlassen, die meisten wegen Konsums an verbotenen Orten, zwischen 50 und 650 Euro; 650 Euro betraf Konsum in Gegenwart von Minderjährigen. Bei 73 Anzeigen wurden 14 Verfahren eingestellt."
 
 [[regel]]
 id = "duesseldorf-rheinwiesen-satzung"

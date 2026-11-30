@@ -73,8 +73,9 @@ In Sachsen-Anhalt ahndet nicht die Stadt Verstöße gegen die Konsumverbote, son
 Landesbehörde; Polizei und Ordnungsamt geben sie dorthin ab. Die Landesregierung nennt bis zu 500
 Euro, etwa vor Schulen und Spielplätzen, und bis zu 1.000 Euro in Gegenwart von Minderjährigen
 ([Staatskanzlei, September 2024](https://presse.sachsen-anhalt.de/wp-content/uploads/pdf/staatskanzlei_10_09_2024_Pressemitteilung_konsumcannabisgesetz-kabinett-legt-zustaendige-behoerde-zur-ahndung-von-ordnungswidrigkeiten-fest.pdf)).
-Von August 2024 bis März 2026 hat das Land 18 Bußgeldbescheide erlassen, die meisten wegen Konsum an
-verbotenen Orten
+Von August 2024 bis März 2026 hat das Landesverwaltungsamt 18 Bußgeldbescheide erlassen, die meisten
+wegen Konsum an verbotenen Orten, zwischen 50 und 650 Euro; 650 Euro waren es für Konsum in Gegenwart
+von Minderjährigen
 ([dpa, März 2026](https://www.volksstimme.de/panorama/cannabis-verstosse-18-bussgeldbescheide-in-19-monaten-4211544)).
 Eigene Verbotszonen für Cannabis hat Magdeburg nicht (Stand {{stand}}).
 
