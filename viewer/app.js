@@ -35,6 +35,23 @@ function startFehler(text) {
   el.textContent = text;
   // "lade ..." im Bedienfeld stimmt jetzt nicht mehr.
   document.getElementById("status").replaceChildren();
+  // Ohne Karte (kein WebGL, Daten nicht erreichbar) bleibt der Kurztext: Menue auf und
+  // "Was zeigt die Karte?" offen, mit den Links zu den Seiten, die ohne Karte auskommen.
+  const kurz = document.getElementById("kurztext");
+  if (kurz) {
+    kurz.open = true;
+    // Auf dem Telefon füllt das Bedienfeld den Schirm: der Fehlertext steht dann im Kurztext
+    // statt als Pille darüber, die ihn verdeckte.
+    if (matchMedia("(max-width: 40em)").matches) {
+      el.hidden = true;
+      const p = document.createElement("p");
+      p.className = "warn";
+      p.textContent = text;
+      kurz.querySelector("#panel-text").prepend(p);
+    }
+  }
+  const knopf = document.getElementById("panel-toggle");
+  if (knopf && knopf.getAttribute("aria-expanded") === "false") knopf.click();
 }
 
 // Datenfarben aus den CSS-Tokens in index.html (:root), damit Karte und Farblegende

@@ -469,6 +469,7 @@ def seite(stadt: dict, d: dict, body: str) -> str:
                 "description": beschreibung,
                 "inLanguage": "de",
                 "isPartOf": {"@id": "__SITE_URL__/#website"},
+                "publisher": {"@id": "__SITE_URL__/#organization"},
                 "dateModified": max(d["stand"]["datum"], recherche(stadt).isoformat()),
                 "about": {
                     "@type": "City",
@@ -482,6 +483,7 @@ def seite(stadt: dict, d: dict, body: str) -> str:
                 "primaryImageOfPage": f"__SITE_URL__/img/stadt/{slug}.jpg",
             },
             krume(("Karte", "__SITE_URL__/"), ("Städte", "__SITE_URL__/stadt/"), (name, url)),
+            ORGANISATION,
         ],
     }
     karte = f"../#{12 if d['stadtflaeche_osm_km2'] > 150 else 13}/{a['lat']}/{a['lon']}"
@@ -652,6 +654,7 @@ gleich zur Karte der Stadt.</p>
                 "description": beschreibung,
                 "inLanguage": "de",
                 "isPartOf": {"@id": "__SITE_URL__/#website"},
+                "publisher": {"@id": "__SITE_URL__/#organization"},
                 "dateModified": neueste["datum"],
                 "mainEntity": {
                     "@type": "ItemList",
@@ -667,6 +670,7 @@ gleich zur Karte der Stadt.</p>
                 },
             },
             krume(("Karte", "__SITE_URL__/"), ("Städte", url)),
+            ORGANISATION,
         ],
     }
     out = ZIEL / "index.html"
@@ -696,6 +700,17 @@ gleich zur Karte der Stadt.</p>
         encoding="utf-8",
     )
     return out
+
+
+# Herausgeber in den JSON-LD-Graphen der Staedteseiten (Konrad, 2026-11-30): das Projekt, nicht
+# die Person (wie CITATION.cff); sameAs fuehrt zum Quelltext.
+ORGANISATION = {
+    "@type": "Organization",
+    "@id": "__SITE_URL__/#organization",
+    "name": "BubatzBlick",
+    "url": "__SITE_URL__/",
+    "sameAs": ["https://github.com/konradvoelkel/bubatzblick"],
+}
 
 
 UNGESTOERT_MIN_HA = 2.0  # Mindestflaeche
