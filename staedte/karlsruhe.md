@@ -87,7 +87,7 @@ Außerhalb der roten Flächen, zum Beispiel im Hardtwald ({{wald:Hardtwald}} in 
 ### Darf man im Schlossgarten kiffen?
 
 Der größte Teil des Schlossgartens liegt in keiner Sichtweiten-Zone, und die Gartenordnung verbietet
-es nicht. In Gegenwart von Kindern und Jugendlichen gilt das Verbot überall.
+es nicht. Überall verboten bleibt der Konsum in Gegenwart von Minderjährigen.
 
 ### Wo kann man in Karlsruhe ungestört kiffen?
 

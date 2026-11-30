@@ -151,10 +151,9 @@ Außerhalb der roten Flächen, zum Beispiel auf dem Philosophenweg ({{ort:Philos
 
 ### Darf man auf der Neckarwiese kiffen?
 
-Der größte Teil der Wiese liegt außerhalb der Sichtweiten-Zonen; rot sind vor allem die
-Bereiche um die Spielplätze und die Beachvolleyballfelder. Auch auf dem freien Teil verbietet
-§ 5 KCanG den Konsum in unmittelbarer Gegenwart von Kindern und Jugendlichen, und die sind an
-warmen Tagen oft da.
+Der größte Teil der Wiese liegt außerhalb der Sichtweiten-Zonen; rot sind vor allem die Bereiche um
+die Spielplätze und die Beachvolleyballfelder. Auch auf dem freien Teil bleibt der Konsum in
+Gegenwart von Minderjährigen verboten, und die sind an warmen Tagen oft da.
 
 ### Wo kann man in Heidelberg ungestört kiffen?
 

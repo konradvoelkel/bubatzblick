@@ -108,9 +108,9 @@ Außerhalb der roten Flächen, zum Beispiel in weiten Teilen der Eilenriede ({{o
 
 ### Darf man am Maschsee kiffen?
 
-Wo am Ufer keine Sportanlage und kein Spielplatz in Sichtweite liegt, verbietet es § 5 KCanG nicht;
-die Zonen zeigt die Karte. In Gegenwart von Kindern und Jugendlichen gilt das Verbot überall, und
-das Maschseefest hat keine eigene Regel, die wir gefunden haben.
+Wo am Ufer keine Sportanlage und kein Spielplatz in Sichtweite liegt, verbietet § 5 KCanG es nicht;
+die Zonen zeigt die Karte. Überall verboten bleibt der Konsum in Gegenwart von Minderjährigen. Für
+das Maschseefest haben wir keine eigene Regel gefunden.
 
 ### Wo kann man in Hannover ungestört kiffen?
 

@@ -103,8 +103,8 @@ Außerhalb der roten Flächen, zum Beispiel in weiten Teilen des Rosensteinparks
 ### Darf man im Schlossgarten kiffen?
 
 Auf dem größten Teil liegt keine Sichtweiten-Zone, und nach Auskunft des Landes von 2024 ist es dort
-grundsätzlich erlaubt. Rot sind die Bereiche um Spielplätze und Sportanlagen; in Gegenwart von
-Kindern und Jugendlichen gilt das Verbot überall.
+grundsätzlich erlaubt. Rot sind die Bereiche um Spielplätze und Sportanlagen. Überall verboten
+bleibt der Konsum in Gegenwart von Minderjährigen.
 
 ### Wo kann man in Stuttgart ungestört kiffen?
 

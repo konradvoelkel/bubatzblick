@@ -83,9 +83,9 @@ Außerhalb der roten Flächen, zum Beispiel in den Wäldern im Süden und in wei
 
 ### Gibt es eine amtliche Karte?
 
-Ja, die Stadt Dortmund hat eine veröffentlicht (Link oben). Diese Karte hier kann von ihr abweichen,
-etwa bei den Fußgängerzonen oder bei Einrichtungen, die in OpenStreetMap anders oder gar nicht
-eingetragen sind; im Zweifel gilt, was vor Ort ausgeschildert ist.
+Ja, die Stadt Dortmund hat eine veröffentlicht (Link oben). Unsere Karte kann davon abweichen, etwa
+bei den Fußgängerzonen oder bei Einrichtungen, die in OpenStreetMap anders oder gar nicht
+eingetragen sind. Im Zweifel gilt, was vor Ort ausgeschildert ist.
 
 ### Wo kann man in Dortmund ungestört kiffen?
 

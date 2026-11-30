@@ -87,7 +87,7 @@ Außerhalb der roten Flächen, zum Beispiel im Duisburger Stadtwald ({{wald:Duis
 ### Gibt es eine amtliche Karte?
 
 Ja, die Stadt Duisburg hat eine veröffentlicht (Link oben). Sie misst von einem Punkt je Einrichtung
-aus statt vom Eingang, und Gebäude nehmen dort keine Sicht; diese Karte hier kann deshalb von ihr
+aus statt vom Eingang, und Gebäude nehmen dort keine Sicht; unsere Karte kann deshalb davon
 abweichen. Im Zweifel gilt, was vor Ort ausgeschildert ist.
 
 ### Wo kann man in Duisburg ungestört kiffen?

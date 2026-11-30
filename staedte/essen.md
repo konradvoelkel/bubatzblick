@@ -81,8 +81,8 @@ Außerhalb der roten Flächen, zum Beispiel im Baldeneyer Wald am See ({{wald:Ba
 ### Darf man im Grugapark kiffen?
 
 Die Parkordnung verbietet es nicht. Mehr als die Hälfte des Parks liegt aber in Sichtweite eines
-Spielplatzes, einer Kita oder einer Sportanlage, und in Gegenwart von Kindern und Jugendlichen gilt
-das Verbot überall.
+Spielplatzes, einer Kita oder einer Sportanlage. Überall verboten bleibt der Konsum in Gegenwart von
+Minderjährigen.
 
 ### Wo kann man in Essen ungestört kiffen?
 

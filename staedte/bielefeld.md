@@ -82,8 +82,8 @@ in einer Zone). Verboten bleibt es tagsüber in den Fußgängerzonen und überal
 
 ### Darf man am Kesselbrink kiffen?
 
-Kaum irgendwo: Der Platz liegt fast ganz in der Sichtweite von Spielplatz und Skatepark, und dort
-sind viele Kinder und Jugendliche unterwegs.
+Kaum irgendwo: Der Platz liegt fast ganz in der Sichtweite von Spielplatz und Skatepark, wo viele
+Kinder und Jugendliche unterwegs sind.
 
 ### Wo kann man in Bielefeld ungestört kiffen?
 

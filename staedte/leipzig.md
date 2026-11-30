@@ -89,7 +89,7 @@ Außerhalb der roten Flächen, zum Beispiel im Rosental, wo vor allem der Rand i
 ### Darf man im Clara-Zetkin-Park kiffen?
 
 Auf den großen Wiesen liegt keine Sichtweiten-Zone. Rot sind die Bereiche um Spielplätze und
-Sportanlagen, und in Gegenwart von Kindern und Jugendlichen gilt das Verbot überall.
+Sportanlagen. Überall verboten bleibt der Konsum in Gegenwart von Minderjährigen.
 
 ### Wo kann man in Leipzig ungestört kiffen?
 

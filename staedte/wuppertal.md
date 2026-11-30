@@ -84,9 +84,9 @@ Außerhalb der roten Flächen, zum Beispiel in den Wäldern ({{wald_zone}} in ei
 
 ### Darf man auf der Nordbahntrasse kiffen?
 
-Auf rund zwei Dritteln der Strecke verbietet es § 5 KCanG nicht; rot sind die Abschnitte an Schulen,
-Spielplätzen und Sportanlagen. Auf der Trasse sind viele Familien und Kinder unterwegs, und in ihrer
-Gegenwart gilt das Verbot überall.
+Auf rund zwei Dritteln der Strecke verbietet § 5 KCanG es nicht; rot sind die Abschnitte an Schulen,
+Spielplätzen und Sportanlagen. Auf der Trasse sind viele Familien unterwegs, und in Gegenwart von
+Minderjährigen bleibt der Konsum überall verboten.
 
 ### Wo kann man in Wuppertal ungestört kiffen?
 

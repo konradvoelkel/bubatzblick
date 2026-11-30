@@ -84,8 +84,8 @@ Zone) und in weiten Teilen des Westparks ({{park:Westpark}}). Verboten bleibt es
 
 ### Darf man im Bermudadreieck kiffen?
 
-Wo keine Zone liegt und keine Kinder oder Jugendlichen dabei sind, verbietet es § 5 KCanG nicht.
-In den Lokalen und auf ihren Terrassen kann der Wirt es per Hausrecht untersagen.
+Wo keine Zone liegt und keine Minderjährigen dabei sind, verbietet § 5 KCanG es nicht. In den
+Lokalen und auf ihren Terrassen kann der Wirt es per Hausrecht untersagen.
 
 ### Wo kann man in Bochum ungestört kiffen?
 

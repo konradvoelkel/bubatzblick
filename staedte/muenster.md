@@ -85,8 +85,8 @@ Außerhalb der roten Flächen, zum Beispiel im Schlossgarten ({{park:Schlossgart
 
 ### Darf man am Aasee kiffen?
 
-Auf großen Teilen der Wiesen verbietet es § 5 KCanG nicht; rot sind die Bereiche um Spielplätze und
-Sportanlagen. In Gegenwart von Kindern und Jugendlichen gilt das Verbot überall.
+Auf großen Teilen der Wiesen verbietet § 5 KCanG es nicht; rot sind die Bereiche um Spielplätze und
+Sportanlagen. Überall verboten bleibt der Konsum in Gegenwart von Minderjährigen.
 
 ### Wo kann man in Münster ungestört kiffen?
 

@@ -152,8 +152,8 @@ einer Zone) und in den Müggelbergen ({{wald:Müggelberge}}). Verboten bleibt es
 ### Darf man im Görlitzer Park kiffen?
 
 Fast nirgends: {{park:Görlitzer Park}} des Parks liegen in Sichtweite eines Spielplatzes oder einer
-Sportanlage. Auf den wenigen freien Ecken verbietet § 5 KCanG den Konsum in unmittelbarer
-Gegenwart von Kindern und Jugendlichen.
+Sportanlage. Auch auf den wenigen freien Flächen bleibt der Konsum in Gegenwart von Minderjährigen
+verboten.
 
 ### Wo kann man in Berlin ungestört kiffen?
 

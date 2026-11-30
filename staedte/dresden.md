@@ -94,8 +94,8 @@ Außerhalb der roten Flächen, zum Beispiel in der Dresdner Heide und in weiten 
 
 ### Darf man auf den Elbwiesen kiffen?
 
-Am Königsufer liegt keine Sichtweiten-Zone. Es bleibt das Verbot in Gegenwart von Kindern und
-Jugendlichen, und an anderen Stellen des Ufers liegen Spielplätze und Sportanlagen in der Nähe.
+Am Königsufer liegt keine Sichtweiten-Zone. Verboten bleibt es dort in Gegenwart von Minderjährigen;
+weiter am Ufer liegen Spielplätze und Sportanlagen, die eigene Zonen haben.
 
 ### Wo kann man in Dresden ungestört kiffen?
 
