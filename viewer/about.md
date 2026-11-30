@@ -136,6 +136,18 @@ allein die gesetzliche Sichtweite.
 - **Fehler in der Hintergrundkarte** (Straßen, Namen): ebenfalls
   OpenStreetMap.
 
+## KI-Einsatz bei diesem Projekt
+
+BubatzBlick ist mit Claude (Anthropic) gebaut, und der Quelltext weist das aus: Jeder Commit im
+Repository trägt den Hinweis. Die KI hat geholfen, eine bestehende Rechnung in anderer Form
+nachzubauen, etwa in Rust oder für wenig Arbeitsspeicher, und die Regeln zu 42 Städten und 13
+Ländern mit Quelle und Stand zusammenzutragen. Nicht geleistet hat sie die Wahl des Verfahrens, das
+Genauigkeit und Geschwindigkeit abwägt, und die Gestaltung der Karte; beides stammt vom Betreiber.
+
+Die Recherche hat Lücken. Was als Datei vorliegt, ist schnell erfasst. Was nur gedruckt im Amtsblatt
+verkündet wurde, musste von Hand gesucht werden, und das ist nicht überall geschehen. Wo das so ist,
+steht bei der Angabe auf den Landesseiten „Sicherheit mittel“.
+
 ## Lizenzen und Weiterverwendung
 
 - Kartendaten © [OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright),
