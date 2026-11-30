@@ -126,11 +126,11 @@ allein die gesetzliche Sichtweite.
   Fläche nennt die Einrichtung, die sie verursacht, und führt mit „In
   OpenStreetMap ansehen“ direkt zu diesem Objekt. Das ist fast immer eine
   Frage der OpenStreetMap-Daten — und die kann jede und jeder selbst
-  korrigieren: auf [openstreetmap.org](https://www.openstreetmap.org) mit
-  einem Hinweis („Notiz hinzufügen“, kein Konto nötig) oder direkt mit den
-  Apps [StreetComplete](https://streetcomplete.app) und
-  [MapComplete](https://mapcomplete.org). BubatzBlick übernimmt die
-  Änderung beim nächsten täglichen Lauf automatisch.
+  korrigieren, zum Beispiel mit den Apps
+  [StreetComplete](https://streetcomplete.app) und
+  [MapComplete](https://mapcomplete.org), und bitte nur, was es vor Ort
+  gibt. BubatzBlick übernimmt die Änderung beim nächsten täglichen Lauf
+  automatisch.
 - **Die Karte selbst funktioniert nicht richtig?** E-Mail an die Adresse
   im [Impressum](impressum/).
 - **Fehler in der Hintergrundkarte** (Straßen, Namen): ebenfalls
