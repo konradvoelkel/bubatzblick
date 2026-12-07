@@ -11,6 +11,9 @@ Karte selbst.
 
 ### Hinzugefügt
 
+- Pflegelauf (`pflege/`): prüft Quellen, Befristungen und neue Meldungen zu den Städteseiten, Regeln und
+  Verbotszonen und schlägt Änderungen als Pull Request vor; übernommen wird nur, was ein Mensch merged.
+  Noch nicht im Betrieb.
 - Städteseiten: „Wo kann man in X ungestört kiffen?“ auf allen 42 Seiten; Orte wie Friedhöfe, Messen,
   Kliniken und Naturschutzgebiete schließt der Bau nach dem Namen aus, weitere von Hand
   (`staedte/ungestoert.toml`). „Häufige Fragen“ sprachlich vereinheitlicht; die Antwort auf „Wie genau ist
