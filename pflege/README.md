@@ -1,11 +1,12 @@
 # bubatzpflege
 
 Haelt die handrecherchierten Inhalte (Staedteseiten, Regeln, Verbotszonen, Hilfeseite) aktuell.
-Diese erste Stufe arbeitet ohne Modell: sie meldet, was sich zu pruefen lohnt, und aendert
-nichts im Repository.
+Gebaut sind zwei Stufen: Sammeln ohne Modell und ein Sieb (Sonnet), das geaenderte Quellen
+beurteilt. Beide aendern nichts im Repository.
 
     cd pflege
     uv run bubatzpflege --repo .. --ausgabe ~/.local/state/bubatzpflege
+    uv run bubatzpflege --repo .. --sieben    # kostet: ruft die Claude API auf
 
 ## Was ein Lauf tut
 
@@ -16,7 +17,15 @@ nichts im Repository.
    `wiedervorlage = JJJJ-MM-TT` in `regeln/regeln.toml`.
 
 Ergebnis im Ausgabeverzeichnis: `bericht.md` zum Lesen, `bericht.json` fuer die naechste Stufe,
-`zustand.json` als Vergleichsbasis.
+`zustand.json` als Vergleichsbasis, `offen.json` mit den noch nicht erledigten Aenderungen.
+
+## Sieb (`--sieben`)
+
+Je geaenderter Quelle eine Frage an Sonnet (Message Batches API, ohne Werkzeuge): der Eintrag
+aus dem Repo und der Textdiff, Antwort nach festem Schema. Ein Zitat, das nicht woertlich im
+Text steht, macht das Urteil zu "unklar". "nein" erledigt den Kandidaten; "ja" und "unklar"
+bleiben offen, ebenso gescheiterte Aufrufe. Hoechstens 200 Kandidaten je Lauf. Der Schluessel
+steht in `~/.config/bubatzpflege/anthropic-key` (`--schluessel`).
 
 ## Meldungen
 
@@ -32,9 +41,9 @@ ueberwacht.
 
 ## Aufbau
 
-Logik ohne Ein- und Ausgabe: `quellen`, `text`, `vergleich`, `fristen`, `bericht`.
-Netz in `abruf`, Dateien und Kommandozeile in `ablage` und `__main__`. Datum, Uhr und Warten
-werden uebergeben.
+Logik ohne Ein- und Ausgabe: `quellen`, `text`, `vergleich`, `fristen`, `kandidaten`,
+`sieb`, `bericht`. Netz in `abruf` und `modell`, Dateien und Kommandozeile in `ablage` und
+`__main__`. Datum, Uhr und Warten werden uebergeben.
 
     uv run pytest -q
     uv run mypy src tests

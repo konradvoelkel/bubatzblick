@@ -2,13 +2,14 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+from collections.abc import Mapping
 from pathlib import Path
 
 import pytest
 
-from bubatzpflege.__main__ import lauf, main
-from bubatzpflege.ablage import ZustandFehler, lies_inhalte, lies_zustand
-from bubatzpflege.modelle import Abruf, Art, Bericht
+from bubatzpflege.__main__ import lauf, main, sieblauf
+from bubatzpflege.ablage import ZustandFehler, lies_inhalte, lies_offene, lies_zustand
+from bubatzpflege.modelle import Abruf, Anfrage, Antwort, Art, Bericht
 
 HEUTE = dt.date(2027, 1, 5)
 
@@ -88,3 +89,22 @@ def test_kaputter_zustand_wird_nicht_ueberschrieben(tmp_path: Path) -> None:
 
 def test_kommandozeile_meldet_fehler_mit_exitcode(tmp_path: Path) -> None:
     assert main(["--repo", str(tmp_path), "--ausgabe", str(tmp_path / "aus")]) == 2
+
+
+def test_aenderung_bleibt_offen_bis_das_sieb_sie_erledigt(repo: Path, tmp_path: Path) -> None:
+    ausgabe = tmp_path / "aus"
+    texte = {"https://example.org/seite": "alt", "https://example.org/zone": "gleich"}
+    einmal(repo, ausgabe, texte)
+    neu = texte | {"https://example.org/seite": "neu"}
+    einmal(repo, ausgabe, neu)
+    einmal(repo, ausgabe, neu)  # kein Sieb dazwischen: der Kandidat darf nicht verschwinden
+    assert list(lies_offene(ausgabe / "offen.json").kandidaten) == ["https://example.org/seite"]
+
+    def nein(anfragen: Mapping[str, Anfrage]) -> dict[str, Antwort]:
+        urteil = '{"relevant": "nein", "betrifft": [], "beleg": "", "grund": "Druckzeit"}'
+        return {k: Antwort(urteil) for k in anfragen}
+
+    bericht = sieblauf(repo, ausgabe, nein)
+    assert bericht.sieb is not None and bericht.sieb.nein == 1
+    assert lies_offene(ausgabe / "offen.json").kandidaten == {}
+    assert "## Sieb" in (ausgabe / "bericht.md").read_text(encoding="utf-8")

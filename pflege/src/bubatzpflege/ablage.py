@@ -6,7 +6,7 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
-from bubatzpflege.modelle import Zustand
+from bubatzpflege.modelle import Offene, Zustand
 
 INHALTE = (
     "staedte/*.md",
@@ -45,6 +45,24 @@ def lies_zustand(datei: Path) -> Zustand:
         return Zustand.model_validate_json(datei.read_bytes())
     except ValidationError as fehler:
         raise ZustandFehler(f"{datei}: {fehler}") from fehler
+
+
+def lies_offene(datei: Path) -> Offene:
+    """Die offenen Kandidaten; ohne Datei keine. Raises ZustandFehler."""
+    if not datei.exists():
+        return Offene()
+    try:
+        return Offene.model_validate_json(datei.read_bytes())
+    except ValidationError as fehler:
+        raise ZustandFehler(f"{datei}: {fehler}") from fehler
+
+
+def lies_schluessel(datei: Path) -> str:
+    """Der API-Schluessel aus seiner Datei. Raises FileNotFoundError."""
+    schluessel = datei.read_text(encoding="utf-8").strip() if datei.is_file() else ""
+    if not schluessel:
+        raise FileNotFoundError(f"{datei} fehlt oder ist leer")
+    return schluessel
 
 
 def schreibe(datei: Path, inhalt: str) -> None:

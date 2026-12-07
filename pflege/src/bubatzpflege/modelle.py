@@ -6,7 +6,7 @@ import datetime as dt
 from dataclasses import dataclass
 from enum import StrEnum
 
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict
 
 
 @dataclass(frozen=True)
@@ -70,6 +70,79 @@ class Zustand(BaseModel):
     quellen: dict[str, QuellStand] = {}
 
 
+class Relevanz(StrEnum):
+    """Urteil des Siebs; "unklar" geht wie "ja" weiter."""
+
+    JA = "ja"
+    NEIN = "nein"
+    UNKLAR = "unklar"
+
+
+class Urteil(BaseModel):
+    """Antwort des Modells; ihr Schema geht mit der Anfrage mit."""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    relevant: Relevanz
+    betrifft: list[str]  # Regel-IDs und Stadtslugs
+    beleg: str  # woertliches Zitat aus dem Quelltext
+    grund: str  # ein Satz
+
+
+class Kandidat(BaseModel, frozen=True):
+    """Eine geaenderte Quelle, die noch niemand abschliessend angesehen hat."""
+
+    url: str
+    fundstellen: tuple[str, ...]
+    alt: str  # Stand vor der ersten offenen Aenderung
+    neu: str
+    seit: dt.date
+    urteil: Urteil | None = None
+
+
+class Offene(BaseModel):
+    """Die offenen Kandidaten, je URL einer."""
+
+    version: int = 1
+    kandidaten: dict[str, Kandidat] = {}
+
+
+@dataclass(frozen=True)
+class Aenderung:
+    """Alter und neuer Text einer geaenderten Quelle."""
+
+    quelle: Quelle
+    alt: str
+    neu: str
+
+
+@dataclass(frozen=True)
+class Anfrage:
+    """Eine Frage an das Modell."""
+
+    system: str
+    nutzer: str
+
+
+@dataclass(frozen=True)
+class Antwort:
+    """`text` ist None, wenn der Aufruf scheiterte; `abbruch` nennt etwa refusal."""
+
+    text: str | None
+    abbruch: str = ""
+    tokens_ein: int = 0
+    tokens_aus: int = 0
+
+
+class SiebErgebnis(BaseModel):
+    """Was das Sieb in diesem Lauf entschieden hat."""
+
+    weiter: list[Kandidat]  # alle offenen mit "ja" oder "unklar"
+    nein: int
+    unbeurteilt: int
+    kosten_usd: float
+
+
 class Bericht(BaseModel):
     """Alles, was ein Lauf herausgefunden hat."""
 
@@ -79,3 +152,4 @@ class Bericht(BaseModel):
     ohne_stand: list[str]  # noch nie gelesen, also nicht ueberwacht
     meldungen: list[Meldung]
     fristen: list[Frist]
+    sieb: SiebErgebnis | None = None

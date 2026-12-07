@@ -37,7 +37,7 @@ def vergleiche(
     stand = QuellStand(text=text, gelesen_am=heute)
     if alt.text is None or alt.text == text:
         return stand, None
-    return stand, _meldung(quelle, Art.GEAENDERT, _diff(alt.text, text))
+    return stand, _meldung(quelle, Art.GEAENDERT, textdiff(alt.text, text))
 
 
 def _meldung(quelle: Quelle, art: Art, einzelheit: str) -> Meldung:
@@ -52,7 +52,8 @@ def _fehlschlag(
     return stand, meldung
 
 
-def _diff(alt: str, neu: str) -> str:
+def textdiff(alt: str, neu: str) -> str:
+    """Gekuerzter Zeilendiff zweier Texte."""
     zeilen = list(difflib.unified_diff(alt.splitlines(), neu.splitlines(), lineterm="", n=1))[2:]
     gezeigt = [zeile[:_ZEILE_MAX] for zeile in zeilen[:DIFF_ZEILEN]]
     if len(zeilen) > DIFF_ZEILEN:
