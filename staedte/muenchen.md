@@ -51,8 +51,11 @@ Auf einem 100 Meter breiten Streifen Land entlang der Isar liegen {{ufer:Fluss}}
 Die einzige eigene Cannabis-Verbotszone der Stadt umfasst den **Alten Botanischen Garten** und den
 Karl-Stützel-Platz am Hauptbahnhof: Konsum und Mitführen von Cannabis und Alkohol sind dort rund
 um die Uhr verboten. Die Verordnung gilt bis zum 14. Januar 2027
-([Stadtrecht München](https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/331/version1/0.html));
-eine Verlängerung hat der Stadtrat im Oktober 2026 auf den Weg gebracht. Die Karte zeigt die Zone
+([Stadtrecht München](https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/331/version1/0.html)).
+Für die Zeit vom 15. Januar 2027 bis Ende 2029 hat der Stadtrat am 21. Oktober 2026 eine
+Nachfolgeverordnung beschlossen
+([Ratsinformationssystem](https://risi.muenchen.de/risi/sitzungsvorlage/detail/9875281));
+im Stadtrecht stand sie am 7. Dezember 2026 noch nicht. Die Karte zeigt die Zone
 lila. Nach § 5 KCanG allein lägen {{ort:Alter Botanischer Garten}} des Gartens in einer Zone.
 
 [[bild:alter-botanischer-garten]]

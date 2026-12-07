@@ -522,13 +522,13 @@ ort = "muenchen"
 art = "sondergebiet"
 titel = "Alter Botanischer Garten und Karl-Stützel-Platz: Verbotszone"
 verbot = ["konsum", "mitfuehren"]
-wann = "rund um die Uhr, Verordnung gilt bis 14. Januar 2027"
+wann = "rund um die Uhr; Nachfolgeverordnung bis 31. Dezember 2029 beschlossen"
 rechtsgrundlage = "Verordnung der Stadt München"
-quelle = "https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/331/version1/0.html"
-stand = 2026-11-27
+quelle = "https://risi.muenchen.de/risi/sitzungsvorlage/detail/9875281"
+stand = 2026-12-07
 sicherheit = "hoch"
 anker = "alter-botanischer-garten"
-text = "Konsum und Mitführen von Cannabis und Alkohol sind rund um die Uhr verboten; eine Verlängerung hat der Stadtrat im Oktober 2026 auf den Weg gebracht."
+text = "Konsum und Mitführen von Cannabis und Alkohol sind rund um die Uhr verboten; ab 15. Januar 2027 gilt die im Oktober 2026 vom Stadtrat beschlossene Nachfolgeverordnung."
 
 [[regel]]
 id = "muenchen-englischer-garten-urteil"

@@ -63,12 +63,16 @@ id = "muenchen-alter-botanischer-garten"
 name = "Alkohol- und Cannabisverbotszone Alter Botanischer Garten"
 ort = "München"
 traeger = "Landeshauptstadt München"
-rechtsgrundlage = "Alkohol- und Cannabisverbotsverordnung (ACVV) der Landeshauptstadt München vom 18. Dezember 2024, Art. 30 LStVG"
+rechtsgrundlage = "Alkohol- und Cannabisverbotsverordnung (ACVV) der Landeshauptstadt München vom 18. Dezember 2024, Art. 30 LStVG; ab 15. Januar 2027 die vom Stadtrat am 21. Oktober 2026 beschlossene Nachfolgeverordnung"
 verbot = ["konsum", "mitfuehren"]
 zeit = "ganztags"
 gueltig_ab = 2025-01-15
-gueltig_bis = 2027-01-14
-quelle = "https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/331/version1/0.html"
+# ACVV vom 18. Dezember 2024: tritt am 14. Januar 2027 ausser Kraft. Nachfolgeverordnung (Anlage 2
+# zur Sitzungsvorlage 26-32 / V 01301, vom Stadtrat im Oktober 2026 beschlossen): in Kraft ab
+# 15. Januar 2027, ausser Kraft am 1. Januar 2030. Nach der Bekanntmachung quelle auf die neue
+# Fassung im Stadtrecht umstellen.
+gueltig_bis = 2029-12-31
+quelle = "https://risi.muenchen.de/risi/sitzungsvorlage/detail/9875281"
 karte = "https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/331.pdf"
 hinweis = "Park und Karl-Stützel-Platz mit den angrenzenden Gehwegen und Straßenabschnitten (Luisen-, Sophien-, Elisen-, Luitpoldstraße) näherungsweise; maßgeblich ist der Lageplan der Verordnung."
 bbox = [48.1398, 11.5598, 48.1434, 11.5668]
