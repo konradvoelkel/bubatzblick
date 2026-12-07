@@ -46,6 +46,7 @@ AUS = (
     "viewer/vendor/",
     "LICENSE",
     "uv.lock",
+    "pflege/uv.lock",
     "rust/Cargo.lock",
     # Enthaelt die Muster selbst.
     "scripts/check_publishable.py",

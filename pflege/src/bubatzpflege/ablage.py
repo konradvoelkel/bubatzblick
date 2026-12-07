@@ -1,0 +1,55 @@
+"""Dateien lesen und schreiben."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+from pydantic import ValidationError
+
+from bubatzpflege.modelle import Zustand
+
+INHALTE = (
+    "staedte/*.md",
+    "staedte/*.toml",
+    "regeln/*.toml",
+    "config/sonderzonen.toml",
+    "config/fussgaengerzonen.toml",
+    "seiten/*.md",
+    "seiten/*.toml",
+)
+# Fehlen diese, ist --repo falsch.
+PFLICHT = ("config/sonderzonen.toml", "regeln/regeln.toml")
+
+
+class ZustandFehler(Exception):
+    """Die Zustandsdatei ist da, aber nicht lesbar."""
+
+
+def lies_inhalte(repo: Path) -> dict[str, str]:
+    """{Pfad relativ zum Repo: Inhalt} aller Inhaltsdateien. Raises FileNotFoundError."""
+    for name in PFLICHT:
+        if not (repo / name).is_file():
+            raise FileNotFoundError(f"{repo / name} fehlt")
+    return {
+        datei.relative_to(repo).as_posix(): datei.read_text(encoding="utf-8")
+        for muster in INHALTE
+        for datei in sorted(repo.glob(muster))
+    }
+
+
+def lies_zustand(datei: Path) -> Zustand:
+    """Der Zustand; ohne Datei ein leerer. Raises ZustandFehler."""
+    if not datei.exists():
+        return Zustand()
+    try:
+        return Zustand.model_validate_json(datei.read_bytes())
+    except ValidationError as fehler:
+        raise ZustandFehler(f"{datei}: {fehler}") from fehler
+
+
+def schreibe(datei: Path, inhalt: str) -> None:
+    """Ganz oder gar nicht schreiben."""
+    datei.parent.mkdir(parents=True, exist_ok=True)
+    halbfertig = datei.with_name(datei.name + ".neu")
+    halbfertig.write_text(inhalt, encoding="utf-8")
+    halbfertig.replace(datei)
