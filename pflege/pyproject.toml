@@ -1,0 +1,38 @@
+[project]
+name = "bubatzpflege"
+version = "0.1.0"
+description = "Monatliche Pflege der handrecherchierten Inhalte von BubatzBlick"
+readme = "README.md"
+requires-python = ">=3.13"
+license = { text = "AGPL-3.0-or-later" }
+dependencies = [
+    "anthropic>=1.0",
+    "cryptography>=46",
+    # fuer die Seitengeneratoren, die das Tor ausfuehrt
+    "markdown>=3.9",
+    "pydantic>=2.11",
+    "pypdf[crypto]>=6.0",
+]
+
+[project.scripts]
+bubatzpflege = "bubatzpflege.__main__:main"
+bubatzpflege-tor = "bubatzpflege.torlauf:main"
+
+[dependency-groups]
+dev = ["mypy>=1.18", "types-markdown", "pytest>=8.3", "ruff>=0.12"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+extend = "../pyproject.toml"
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+plugins = ["pydantic.mypy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "src"]
+addopts = "--doctest-modules"

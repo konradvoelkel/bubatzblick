@@ -46,6 +46,7 @@ AUS = (
     "viewer/vendor/",
     "LICENSE",
     "uv.lock",
+    "pflege/uv.lock",
     "rust/Cargo.lock",
     # Enthaelt die Muster selbst.
     "scripts/check_publishable.py",
@@ -79,6 +80,9 @@ ERLAUBT: dict[tuple[str, str], str] = {
         "regeln/regeln.toml",
         "Pfad einer Arbeitsumgebung",
     ): "Quell-URLs der Staedte und Laender (/media/...)",
+    ("pflege/tests/test_abruf.py", "Serveradresse"): (
+        "Beispieladressen fuer die Sperre interner Ziele"
+    ),
     # Lokale Vorschau, keine Serveradresse.
     ("Makefile", "Serveradresse"): "127.0.0.1 als Bind-Adresse der Vorschau",
     ("README.md", "Serveradresse"): "127.0.0.1 als Bind-Adresse der Vorschau",
