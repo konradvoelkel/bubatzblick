@@ -1,9 +1,9 @@
 # bubatzpflege
 
 Haelt die handrecherchierten Inhalte (Staedteseiten, Regeln, Verbotszonen, Hilfeseite) aktuell.
-Gebaut sind drei Stufen: Sammeln ohne Modell, ein Sieb (Sonnet), das geaenderte Quellen
-beurteilt, und eine Pruefung (Opus), die Aenderungen vorschlaegt. Keine aendert etwas im
-Repository.
+Vier Stufen: Sammeln ohne Modell, ein Sieb (Sonnet), das geaenderte Quellen beurteilt, eine
+Pruefung (Opus), die Aenderungen vorschlaegt, und ein Tor ohne Modell, das daraus einen Pull
+Request macht. Uebernommen wird nur, was ein Mensch merged.
 
     cd pflege
     uv run bubatzpflege --repo .. --ausgabe ~/.local/state/bubatzpflege
@@ -65,12 +65,44 @@ Speicher; in Dateien stehen Anzahlen, Ortsnamen und das Datum (`suche.json`). Al
 Aenderung gilt eine neue Adresse nur auf einer Domain aus `amtlich.txt`; andere werden auch aus
 Meldungen entfernt.
 
+## Tor (`bubatzpflege-tor`)
+
+Ruft kein Modell auf und nimmt die Ausgabe des Laufs als ungepruefte Eingabe. In einem frischen
+Klon von master: das Diff darf nur vorhandene Inhaltsdateien aendern, kein neues HTML, Bild oder
+Attribut, neue Adressen nur auf amtlichen Domains, in `config/` nur Laufzeit und Begleittext,
+hoechstens 300 Zeilen. Dann Seiten bauen, Zweig `pflege/JJJJ-MM-TT`, Pull Request. Ohne Diff,
+aber mit offenen Punkten: ein Issue. Ohne Anlass: nichts. Faellt das Diff durch: nur ein Issue.
+Erst danach gelten die geprueften Kandidaten als erledigt. Pull Requests und Issues sind
+oeffentlich; Text aus Quellen und Modell steht darin nur in Codebloecken.
+
+    uv run bubatzpflege-tor --trocken /tmp/probe             # bauen und Text zeigen, nichts senden
+    uv run bubatzpflege-tor --app-id N --installation-id M   # Betrieb
+
+## Betrieb
+
+Zwei Dienste unter zwei Benutzern, nacheinander; keiner kennt die Geheimnisse des anderen, sie
+teilen nur das Ausgabeverzeichnis (setgid, Gruppe schreibt). Einheiten und Timer baut das
+Infrastruktur-Repo:
+
+1. Lauf: `git pull` in einem eigenen Klon, dann
+   `bubatzpflege --repo KLON --ausgabe ZUSTAND --sieben --pruefen --suchen
+   --schluessel ... --brave-schluessel ...`. Kein Zugang zu GitHub.
+2. Tor, nur wenn 1 gelang: `bubatzpflege-tor --ausgabe ZUSTAND --app-id ... --installation-id ...`.
+   Der Schluessel der App heisst `github-app.pem` und wird in `$CREDENTIALS_DIRECTORY` gesucht.
+   Klon und Bau liegen in einem privaten temporaeren Verzeichnis. Der Code des Tors gehoert root
+   und ist fuer den Dienst nur lesbar.
+
+Die GitHub App braucht nur dieses Repository mit Schreibrecht auf Contents, Pull requests und
+Issues. Ein Ruleset auf `master` laesst nur Admins pushen und sperrt damit die App aus. Ein
+Zweig namens `pflege` darf auf GitHub nicht existieren, sonst lassen sich keine Zweige
+`pflege/...` anlegen.
+
 ## Aufbau
 
 Logik ohne Ein- und Ausgabe: `quellen`, `text`, `vergleich`, `fristen`, `kandidaten`,
-`sieb`, `werkzeuge`, `pruefung`, `suche`, `bericht`. Netz in `abruf`,
-`brave` und `modell`, Dateien und Kommandozeile in `ablage` und
-`__main__`. Datum, Uhr und Warten werden uebergeben.
+`sieb`, `grenzen`, `werkzeuge`, `pruefung`, `suche`, `bericht`, `tor`. Netz in `abruf`,
+`brave`, `modell` und `github`, Dateien und Kommandozeile in `ablage`, `__main__` und
+`torlauf`. Datum, Uhr und Warten werden uebergeben.
 
     uv run pytest -q
     uv run mypy src tests

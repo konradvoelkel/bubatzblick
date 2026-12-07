@@ -85,6 +85,8 @@ def _text(auftrag: Auftrag, inhalte: Mapping[str, str], heute: dt.date) -> str:
             f"Heute ist der {heute.isoformat()}. Auftrag: {auftrag.name}",
             *auftrag.anlaesse,
             f"<eintraege>\n{_kontext(auftrag, inhalte)}\n</eintraege>",
+            "Inhaltsdateien, alle mit `lies` lesbar (Regeln zu den Staedteseiten stehen in "
+            f"regeln/regeln.toml): {' '.join(sorted(inhalte))}",
         ]
     )
 

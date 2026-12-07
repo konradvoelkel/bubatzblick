@@ -68,6 +68,32 @@ jobs:
           git diff --exit-code -- viewer
           test -z "$(git status --porcelain -- viewer/land viewer/kategorie viewer/zusatzverbote)"
 
+  # Der Pflegelauf (pflege/, eigenes uv-Projekt). Ohne Schluessel und ohne Aufrufe nach aussen:
+  # Modell, Suche und GitHub sind in den Tests Attrappen.
+  pflege:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          enable-cache: true
+      - name: "Lint, Typen, Tests"
+        working-directory: pflege
+        run: |
+          uv sync --frozen
+          uv run ruff format --check .
+          uv run ruff check .
+          uv run mypy src tests
+          uv run pytest -q
+      # Pull Requests, die der Lauf selbst angelegt hat (Zweige pflege/<Datum>).
+      - name: "Nur Inhalte und daraus Gebautes geaendert"
+        if: startsWith(github.head_ref, 'pflege/')
+        run: uv run --project pflege bubatzpflege-tor --pruefe-pfade origin/master
+
   # Getrennter Job: scheitert er, sind die Tests trotzdem ausgewertet, und
   # eine neue Meldung blockiert keinen Merge an einer anderen Stelle.
   audit:

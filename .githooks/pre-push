@@ -39,3 +39,6 @@ test -z "$(git status --porcelain -- viewer/stadt)"
 make -s seiten >/dev/null
 git diff --exit-code -- viewer
 test -z "$(git status --porcelain -- viewer/land viewer/kategorie viewer/zusatzverbote)"
+echo "pre-push: Pflege"
+# Wie der Job pflege; eigenes uv-Projekt.
+(cd pflege && uv run -q ruff format --check . && uv run -q ruff check . && uv run -q mypy src tests && uv run -q pytest -q)

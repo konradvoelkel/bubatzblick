@@ -153,3 +153,15 @@ def test_hoechstzahl_der_auftraege() -> None:
     urls = tuple(f"https://stadt.example/{i:02}" for i in range(MAX_AUFTRAEGE + 2))
     ergebnis, _ = lauf(Skript(FERTIG), urls)
     assert (len(ergebnis.befunde), len(ergebnis.ungeprueft)) == (MAX_AUFTRAEGE, 2)
+
+
+def test_der_auftrag_nennt_alle_inhaltsdateien() -> None:
+    # Sonst findet das Modell die Regel zu einer Seite nicht und aendert nur eine der beiden.
+    inhalte = INHALTE | {"regeln/regeln.toml": ""}
+    modell = Skript(FERTIG)
+    pruefe(auftraege(offene(kandidat()), [], inhalte), inhalte, modell, nichts, HEUTE, ())
+    assert "regeln/regeln.toml" in modell.verlaeufe[0][0]["content"]
+
+
+def nichts(url: str) -> Abruf:
+    return Abruf(404)

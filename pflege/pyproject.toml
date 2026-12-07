@@ -7,15 +7,19 @@ requires-python = ">=3.13"
 license = { text = "AGPL-3.0-or-later" }
 dependencies = [
     "anthropic>=1.0",
+    "cryptography>=46",
+    # fuer die Seitengeneratoren, die das Tor ausfuehrt
+    "markdown>=3.9",
     "pydantic>=2.11",
     "pypdf[crypto]>=6.0",
 ]
 
 [project.scripts]
 bubatzpflege = "bubatzpflege.__main__:main"
+bubatzpflege-tor = "bubatzpflege.torlauf:main"
 
 [dependency-groups]
-dev = ["mypy>=1.18", "pytest>=8.3", "ruff>=0.12"]
+dev = ["mypy>=1.18", "types-markdown", "pytest>=8.3", "ruff>=0.12"]
 
 [build-system]
 requires = ["hatchling"]

@@ -17,6 +17,7 @@ from anthropic.types import ToolParam
 from pydantic import BaseModel, ConfigDict
 
 from bubatzpflege.abruf import Holer
+from bubatzpflege.grenzen import DATUMSZEILE, neues_markup, ohne_freie
 from bubatzpflege.modelle import Ersetzung
 from bubatzpflege.quellen import sammle, urls_in
 from bubatzpflege.text import TextFehler, links_in, text_aus
@@ -24,12 +25,6 @@ from bubatzpflege.text import TextFehler, links_in, text_aus
 ABSCHNITT = 30_000
 ZITAT_MIN = 20
 _STELLEN_MAX = 30_000
-# In config/*.toml darf sich nur das aendern; Zonen, Namen und Geometrie bleiben.
-_CONFIG_FREI = frozenset(
-    {"gueltig_ab", "gueltig_bis", "rechtsgrundlage", "quelle", "karte", "zeit", "hinweis"}
-)
-_DATUMSZEILE = re.compile(r"(?m)^[ \t]*(?:stand|recherche)[ \t]*=.*$")
-_MARKUP = re.compile(r"<[A-Za-z!/]")
 
 
 class Abgelehnt(Exception):
@@ -96,14 +91,6 @@ def _bereich(url: str) -> str:
 def _bloecke(datei: str, inhalt: str) -> list[str]:
     grenze = r"\n(?=\[)" if datei.endswith(".toml") else r"\n[ \t]*\n"
     return re.split(grenze, inhalt)
-
-
-def _ohne_freie(wert: object) -> object:
-    if isinstance(wert, dict):
-        return {k: _ohne_freie(v) for k, v in wert.items() if k not in _CONFIG_FREI}
-    if isinstance(wert, list):
-        return [_ohne_freie(v) for v in wert]
-    return wert
 
 
 class Werkbank:
@@ -184,8 +171,8 @@ class Werkbank:
             raise Abgelehnt(f"Zitat steht nicht woertlich (ab {ZITAT_MIN} Zeichen) in der Quelle")
         if not alt or inhalt.count(alt) != 1:
             raise Abgelehnt(f"`alt` muss genau einmal vorkommen, nicht {inhalt.count(alt)} mal")
-        if len(_MARKUP.findall(neu)) > len(_MARKUP.findall(alt)):
-            raise Abgelehnt("Kein neues HTML")
+        if grund := neues_markup(alt, neu):
+            raise Abgelehnt(grund)
         neue = set(urls_in(neu)) - set(urls_in(alt))
         if not all(url in self.gelesen and self._belegfaehig(url) for url in neue):
             raise Abgelehnt("Neue Adressen nur amtliche, die du selbst geholt hast")
@@ -199,13 +186,13 @@ class Werkbank:
         return "Ersetzt."
 
     def _pruefe_toml(self, datei: str, vorher: str, nachher: str) -> None:
-        if _DATUMSZEILE.findall(vorher) != _DATUMSZEILE.findall(nachher):
+        if DATUMSZEILE.findall(vorher) != DATUMSZEILE.findall(nachher):
             raise Abgelehnt("`stand` und `recherche` aenderst du nicht")
         try:
             neu = tomllib.loads(nachher)
         except tomllib.TOMLDecodeError as fehler:
             raise Abgelehnt(f"Ergebnis ist kein gueltiges TOML: {fehler}") from fehler
-        if datei.startswith("config/") and _ohne_freie(neu) != _ohne_freie(tomllib.loads(vorher)):
+        if datei.startswith("config/") and ohne_freie(neu) != ohne_freie(tomllib.loads(vorher)):
             raise Abgelehnt("Zonen und Geometrie aenderst du nicht; melde das")
 
     def melde(self, text: str) -> str:
