@@ -144,6 +144,11 @@ nachzubauen, etwa in Rust oder für wenig Arbeitsspeicher, und die Regeln zu 42 
 Ländern mit Quelle und Stand zusammenzutragen. Nicht geleistet hat sie die Wahl des Verfahrens, das
 Genauigkeit und Geschwindigkeit abwägt, und die Gestaltung der Karte; beides stammt vom Betreiber.
 
+Auch beim Nachprüfen hilft KI: Ein Programm vergleicht die Quellen, sucht im Web nach Neuem und
+schlägt Änderungen vor. Übernommen wird nur, was ein Mensch geprüft hat.
+
+<p>POWERED BY BRAVE <img src="img/brave-logo-dark.svg" width="97" height="30" alt="Brave" style="vertical-align: middle"></p>
+
 Die Recherche hat Lücken. Was als Datei vorliegt, ist schnell erfasst. Was nur gedruckt im Amtsblatt
 verkündet wurde, musste von Hand gesucht werden, und das ist nicht überall geschehen. Wo das so ist,
 steht bei der Angabe auf den Landesseiten „Sicherheit mittel“.

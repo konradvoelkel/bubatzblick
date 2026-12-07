@@ -26,6 +26,8 @@ ausdrückliche schriftliche Vereinbarung mit dem Rechteinhaber.
   Auch die Auszüge in `config/*.geojsonl` und `staedte/*.json`.
 - Zitierte Gesetze, Verordnungen, Satzungen und Presseauszüge: Rechte bei den jeweiligen Stellen;
   die Zitate stehen mit Quelle da.
+- Das Logo `viewer/img/brave-logo-dark.svg`: Marke von Brave Software, nur zur Nennung des
+  Suchdienstes.
 - Die Hintergrundkarte (Protomaps, ODbL), Schrift und Bibliotheken: eigene Lizenzen, siehe
   `viewer/about.md`, Abschnitt „Lizenzen und Weiterverwendung“.
 - Screenshots und Kartenbilder dürfen mit der Quellenangabe „BubatzBlick / © OpenStreetMap-
