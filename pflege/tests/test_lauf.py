@@ -4,12 +4,19 @@ import datetime as dt
 import json
 from collections.abc import Mapping
 from pathlib import Path
+from typing import Any
 
 import pytest
 
-from bubatzpflege.__main__ import lauf, main, sieblauf
-from bubatzpflege.ablage import ZustandFehler, lies_inhalte, lies_offene, lies_zustand
-from bubatzpflege.modelle import Abruf, Anfrage, Antwort, Art, Bericht
+from bubatzpflege.__main__ import lauf, main, sieblauf, suchlauf
+from bubatzpflege.ablage import (
+    ZustandFehler,
+    lies_inhalte,
+    lies_offene,
+    lies_suchstand,
+    lies_zustand,
+)
+from bubatzpflege.modelle import Abruf, Anfrage, Antwort, Art, Bericht, Treffer, Zug
 
 HEUTE = dt.date(2027, 1, 5)
 
@@ -108,3 +115,35 @@ def test_aenderung_bleibt_offen_bis_das_sieb_sie_erledigt(repo: Path, tmp_path: 
     assert bericht.sieb is not None and bericht.sieb.nein == 1
     assert lies_offene(ausgabe / "offen.json").kandidaten == {}
     assert "## Sieb" in (ausgabe / "bericht.md").read_text(encoding="utf-8")
+
+
+def test_suchlauf_bewahrt_nichts_aus_der_suche_auf(repo: Path, tmp_path: Path) -> None:
+    ausgabe = tmp_path / "aus"
+    (repo / "staedte/staedte.toml").write_text(
+        '[[stadt]]\nslug = "a"\nname = "Astadt"\nland = "Land"\n', encoding="utf-8"
+    )
+    texte = {"https://example.org/seite": "a", "https://example.org/zone": "b"}
+    einmal(repo, ausgabe, texte)
+    geheim = Treffer("https://zeitung.example/geheim", "Geheimtitel", "Geheimauszug")
+
+    def waehler(anfragen: Mapping[str, Anfrage]) -> dict[str, Antwort]:
+        return {k: Antwort('{"relevant": [1], "grund": "Geheimgrund"}') for k in anfragen}
+
+    def modell(verlauf: list[Any]) -> Zug:
+        return Zug(inhalt=[], aufrufe=[], ende="end_turn", kosten_usd=0.0)
+
+    bericht = suchlauf(
+        repo,
+        ausgabe,
+        HEUTE,
+        lambda frage, spanne: [geheim],
+        waehler,
+        modell,
+        lambda url: Abruf(404),
+        lambda s: None,
+    )
+    assert bericht.suche is not None and bericht.suche.orte == ["Astadt"]
+    for datei in ausgabe.iterdir():
+        inhalt = datei.read_text(encoding="utf-8")
+        assert "zeitung.example" not in inhalt and "Geheim" not in inhalt, datei.name
+    assert lies_suchstand(ausgabe / "suche.json").zuletzt == HEUTE

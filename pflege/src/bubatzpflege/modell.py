@@ -5,12 +5,12 @@ from __future__ import annotations
 from collections.abc import Callable, Mapping
 
 import anthropic
-from anthropic.types import MessageParam
+from anthropic.types import Message, MessageParam
 from anthropic.types.message_create_params import MessageCreateParamsNonStreaming
 from anthropic.types.messages import MessageBatchIndividualResponse
 from anthropic.types.messages.batch_create_params import Request
 
-from bubatzpflege.modelle import Anfrage, Antwort, Aufruf, Urteil, Zug
+from bubatzpflege.modelle import Anfrage, Antwort, Aufruf, Auswahl, Urteil, Zug
 from bubatzpflege.werkzeuge import WERKZEUGE
 
 MODELL = "claude-sonnet-5-5"
@@ -86,7 +86,10 @@ def _auftrag(nr: str, anfrage: Anfrage) -> Request:
 def _antwort(zeile: MessageBatchIndividualResponse) -> Antwort:
     if zeile.result.type != "succeeded":
         return Antwort(None)
-    nachricht = zeile.result.message
+    return _aus_nachricht(zeile.result.message)
+
+
+def _aus_nachricht(nachricht: Message) -> Antwort:
     grund = nachricht.stop_reason or ""
     return Antwort(
         text="".join(block.text for block in nachricht.content if block.type == "text"),
@@ -127,3 +130,30 @@ def frage_opus(verlauf: list[MessageParam], client: anthropic.Anthropic) -> Zug:
         ende=nachricht.stop_reason or "",
         kosten_usd=sum(m * p for m, p in zip(mengen, _OPUS_PREISE, strict=True)) / 1_000_000,
     )
+
+
+def frage_auswahl(
+    anfragen: Mapping[str, Anfrage], client: anthropic.Anthropic
+) -> dict[str, Antwort]:
+    """Direkte Aufrufe fuer Suchtreffer; ein Batch wuerde sie wochenlang aufbewahren."""
+    antworten: dict[str, Antwort] = {}
+    for name, anfrage in anfragen.items():
+        try:
+            nachricht = client.messages.create(
+                model=MODELL,
+                max_tokens=MAX_TOKENS,
+                system=anfrage.system,
+                messages=[{"role": "user", "content": anfrage.nutzer}],
+                output_config={
+                    "effort": "low",
+                    "format": {
+                        "type": "json_schema",
+                        "schema": anthropic.transform_schema(Auswahl),
+                    },
+                },
+            )
+        except anthropic.AnthropicError:
+            antworten[name] = Antwort(None)
+            continue
+        antworten[name] = _aus_nachricht(nachricht)
+    return antworten

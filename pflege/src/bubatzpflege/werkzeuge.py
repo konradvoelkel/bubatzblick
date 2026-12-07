@@ -18,7 +18,7 @@ from pydantic import BaseModel, ConfigDict
 
 from bubatzpflege.abruf import Holer
 from bubatzpflege.modelle import Ersetzung
-from bubatzpflege.quellen import urls_in
+from bubatzpflege.quellen import sammle, urls_in
 from bubatzpflege.text import TextFehler, links_in, text_aus
 
 ABSCHNITT = 30_000
@@ -109,7 +109,15 @@ def _ohne_freie(wert: object) -> object:
 class Werkbank:
     """Dateien im Speicher, gelesene Quellen und was das Modell daran getan hat."""
 
-    def __init__(self, dateien: Mapping[str, str], erlaubt: Collection[str], holer: Holer) -> None:
+    def __init__(
+        self,
+        dateien: Mapping[str, str],
+        erlaubt: Collection[str],
+        holer: Holer,
+        amtlich: Collection[str],
+    ) -> None:
+        self._amtlich = frozenset(amtlich)
+        self._bekannt = {quelle.url for quelle in sammle(dateien)}
         self._vorher = dict(dateien)
         self.dateien = dict(dateien)
         self.erlaubt = set(erlaubt)
@@ -122,6 +130,15 @@ class Werkbank:
         if datei not in self.dateien:
             raise Abgelehnt(f"Keine Inhaltsdatei: {datei}")
         return self.dateien[datei]
+
+    def _belegfaehig(self, url: str) -> bool:
+        """Schon Quelle im Repo, oder selbst gelesen und auf einer amtlichen Domain."""
+        if url in self._bekannt:
+            return True
+        teile = (urlsplit(url).hostname or "").split(".")
+        return url in self.gelesen and any(
+            ".".join(teile[i:]) in self._amtlich for i in range(len(teile))
+        )
 
     def lies(self, datei: str, suche: str) -> str:
         """Die Datei oder ihre Stellen mit `suche`."""
@@ -160,6 +177,8 @@ class Werkbank:
         inhalt = self._inhalt(datei)
         if quelle not in self.gelesen:
             raise Abgelehnt("Quelle zuerst mit hole_quelle lesen")
+        if not self._belegfaehig(quelle):
+            raise Abgelehnt("Keine amtliche Quelle; nur ein Hinweis. Suche den Beleg oder melde")
         glatt = " ".join(zitat.split())
         if len(glatt) < ZITAT_MIN or glatt not in " ".join(self.gelesen[quelle].split()):
             raise Abgelehnt(f"Zitat steht nicht woertlich (ab {ZITAT_MIN} Zeichen) in der Quelle")
@@ -167,8 +186,9 @@ class Werkbank:
             raise Abgelehnt(f"`alt` muss genau einmal vorkommen, nicht {inhalt.count(alt)} mal")
         if len(_MARKUP.findall(neu)) > len(_MARKUP.findall(alt)):
             raise Abgelehnt("Kein neues HTML")
-        if set(urls_in(neu)) - set(urls_in(alt)) - set(self.gelesen):
-            raise Abgelehnt("Neue Adressen nur, wenn du sie selbst geholt hast")
+        neue = set(urls_in(neu)) - set(urls_in(alt))
+        if not all(url in self.gelesen and self._belegfaehig(url) for url in neue):
+            raise Abgelehnt("Neue Adressen nur amtliche, die du selbst geholt hast")
         ergebnis = inhalt.replace(alt, neu)
         if datei.endswith(".toml"):
             self._pruefe_toml(datei, inhalt, ergebnis)
@@ -190,6 +210,9 @@ class Werkbank:
 
     def melde(self, text: str) -> str:
         """Eine Nachricht an den Menschen festhalten."""
+        for url in urls_in(text):
+            if not self._belegfaehig(url):
+                text = text.replace(url, "[Adresse entfernt]")
         self.meldungen.append(" ".join(text.split()))
         return "Notiert."
 

@@ -59,7 +59,7 @@ def test_der_auftrag_zeigt_die_ganze_seite_nicht_nur_den_zitierenden_absatz() ->
     inhalte = {"staedte/x.md": f"Gilt bis 22 Uhr.\n\nSiehe [Stadt]({URL})."}
     modell = Skript(FERTIG)
     liste = auftraege(offene(kandidat()), [], inhalte)
-    pruefe(liste, inhalte, modell, lambda url: Abruf(404), HEUTE)
+    pruefe(liste, inhalte, modell, lambda url: Abruf(404), HEUTE, ())
     assert "Gilt bis 22 Uhr." in modell.verlaeufe[0][0]["content"]
 
 
@@ -95,7 +95,8 @@ ERSETZE = (
 def lauf(modell: Skript, urls: tuple[str, ...] = (URL,)) -> Any:
     kandidaten = offene(*(kandidat(url) for url in urls))
     liste = auftraege(kandidaten, [], INHALTE)
-    return pruefe(liste, INHALTE, modell, lambda url: Abruf(200, SEITE, "text/html"), HEUTE)
+    seite = Abruf(200, SEITE, "text/html")
+    return pruefe(liste, INHALTE, modell, lambda url: seite, HEUTE, {"stadt.example"})
 
 
 def test_lesen_ersetzen_fertig() -> None:

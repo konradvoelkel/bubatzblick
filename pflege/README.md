@@ -8,7 +8,7 @@ Repository.
     cd pflege
     uv run bubatzpflege --repo .. --ausgabe ~/.local/state/bubatzpflege
     uv run bubatzpflege --repo .. --sieben    # kostet: ruft die Claude API auf
-    uv run bubatzpflege --repo .. --sieben --pruefen
+    uv run bubatzpflege --repo .. --sieben --pruefen --suchen
 
 ## Was ein Lauf tut
 
@@ -53,10 +53,23 @@ woertlichem Zitat aus einer geholten Quelle; kein neues HTML, keine ungelesenen 
 `config/` nur Laufzeit und Begleittext, keine Zonen oder Geometrie; `stand` setzt der Code.
 Grenzen je Lauf: 20 Auftraege, 1,50 $ je Auftrag, 15 $ insgesamt.
 
+## Websuche (`--pruefen --suchen`)
+
+105 feste Anfragen an die Brave Search API (je Stadt zwei, je Land eine, fuenf allgemeine),
+begrenzt auf die Zeit seit dem letzten vollstaendigen Suchlauf. Sonnet waehlt je Ort die
+Treffer aus, die auf Neues hindeuten; je Ort mit Auswahl prueft Opus. Der Schluessel steht in
+`~/.config/bubatzpflege/brave-key` (`--brave-schluessel`).
+
+Die Bedingungen von Brave erlauben kein Aufbewahren: Adressen, Titel und Auszuege leben nur im
+Speicher; in Dateien stehen Anzahlen, Ortsnamen und das Datum (`suche.json`). Als Beleg einer
+Aenderung gilt eine neue Adresse nur auf einer Domain aus `amtlich.txt`; andere werden auch aus
+Meldungen entfernt.
+
 ## Aufbau
 
 Logik ohne Ein- und Ausgabe: `quellen`, `text`, `vergleich`, `fristen`, `kandidaten`,
-`sieb`, `werkzeuge`, `pruefung`, `bericht`. Netz in `abruf` und `modell`, Dateien und Kommandozeile in `ablage` und
+`sieb`, `werkzeuge`, `pruefung`, `suche`, `bericht`. Netz in `abruf`,
+`brave` und `modell`, Dateien und Kommandozeile in `ablage` und
 `__main__`. Datum, Uhr und Warten werden uebergeben.
 
     uv run pytest -q

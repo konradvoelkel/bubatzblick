@@ -36,6 +36,7 @@ def bank(seiten: dict[str, Abruf] | None = None) -> Werkbank:
         {"regeln/regeln.toml": REGELN, "staedte/x.md": MD},
         erlaubt={AMT},
         holer=lambda url: netz.get(url, Abruf(404)),
+        amtlich={"stadt.example"},
     )
 
 
@@ -139,7 +140,10 @@ def test_stand_setzt_der_code_nur_bei_gelesener_quelle() -> None:
 def test_in_config_nur_laufzeit_und_begleittext(alt: str, neu: str, erlaubt: bool) -> None:
     zone = '[[zone]]\nname = "Park"\ngueltig_bis = 2027-01-14\nbbox = [1, 2]\n'
     werkbank = Werkbank(
-        {"config/sonderzonen.toml": zone}, {AMT}, lambda url: Abruf(200, HTML.encode(), "text/html")
+        {"config/sonderzonen.toml": zone},
+        {AMT},
+        lambda url: Abruf(200, HTML.encode(), "text/html"),
+        {"stadt.example"},
     )
     werkbank.hole_quelle(AMT, 0)
     argumente = {"datei": "config/sonderzonen.toml", "alt": alt, "neu": neu}
@@ -149,3 +153,22 @@ def test_in_config_nur_laufzeit_und_begleittext(alt: str, neu: str, erlaubt: boo
     else:
         with pytest.raises(Abgelehnt):
             ersetze(werkbank, **argumente)
+
+
+PRESSE = "https://zeitung.example/artikel"
+
+
+def test_presse_ist_kein_beleg_und_steht_in_keiner_meldung() -> None:
+    werkbank = Werkbank(
+        {"staedte/x.md": MD},
+        {PRESSE, ANLAGE},
+        lambda url: Abruf(200, HTML.encode(), "text/html"),
+        amtlich={"stadt.example"},
+    )
+    werkbank.hole_quelle(PRESSE, 0)
+    with pytest.raises(Abgelehnt):
+        ersetze(werkbank, quelle=PRESSE)
+    werkbank.hole_quelle(ANLAGE, 0)
+    werkbank.melde(f"Siehe {PRESSE} und {ANLAGE}.")
+    assert PRESSE not in werkbank.meldungen[0] and ANLAGE in werkbank.meldungen[0]
+    ersetze(werkbank, quelle=ANLAGE)

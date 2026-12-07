@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import pytest
 
-from bubatzpflege.abruf import ABSTAND_S, hole_alle, hole_aus_dem_netz, reihenfolge
+from bubatzpflege.abruf import ABSTAND_S, erlaubt, hole_alle, hole_aus_dem_netz, reihenfolge
 from bubatzpflege.modelle import Abruf
 
 
@@ -34,3 +34,30 @@ def test_wartet_nur_vor_derselben_domain() -> None:
 def test_nur_http_und_https(url: str) -> None:
     abruf = hole_aus_dem_netz(url)
     assert abruf.status is None and abruf.fehler
+
+
+@pytest.mark.parametrize(
+    ("adresse", "offen"),
+    [
+        ("93.184.215.14", True),
+        ("127.0.0.1", False),
+        ("10.0.0.7", False),
+        ("169.254.169.254", False),
+        ("192.168.1.1", False),
+        ("::1", False),
+        ("fd00::1", False),
+    ],
+)
+def test_nur_oeffentliche_ziele(adresse: str, offen: bool) -> None:
+    assert erlaubt("https://irgendwas.example/", lambda host: [adresse]) is offen
+
+
+def test_ein_privates_unter_mehreren_zielen_sperrt() -> None:
+    assert not erlaubt("https://x.example/", lambda host: ["93.184.215.14", "127.0.0.1"])
+
+
+def test_nicht_aufloesbar_ist_gesperrt() -> None:
+    def kaputt(host: str) -> list[str]:
+        raise OSError("unbekannt")
+
+    assert not erlaubt("https://x.example/", kaputt)

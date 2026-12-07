@@ -145,12 +145,49 @@ class SiebErgebnis(BaseModel):
 
 
 @dataclass(frozen=True)
+class Treffer:
+    """Ein Suchtreffer; wird nie gespeichert."""
+
+    url: str
+    titel: str
+    auszug: str
+
+
+class Auswahl(BaseModel):
+    """Antwort des Siebs auf die Treffer eines Orts."""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    relevant: list[int]
+    grund: str
+
+
+class SuchErgebnis(BaseModel):
+    """Was vom Suchlauf in den Bericht darf: Anzahlen und Ortsnamen."""
+
+    anfragen: int
+    fehlgeschlagen: int
+    treffer: int
+    ausgewaehlt: int
+    orte: list[str]
+    vollstaendig: bool
+    kosten_usd: float
+
+
+@dataclass(frozen=True)
 class Auftrag:
     """Was das grosse Modell an einer Quelle pruefen soll."""
 
     url: str
     anlaesse: tuple[str, ...]
     fundstellen: tuple[str, ...]
+    etikett: str = ""  # Name im Bericht, wenn die Adresse dort nicht stehen darf
+    links: tuple[str, ...] = ()  # zusaetzlich abrufbar, nur im Speicher
+
+    @property
+    def name(self) -> str:
+        """Wie der Auftrag im Bericht heisst."""
+        return self.etikett or self.url
 
 
 @dataclass(frozen=True)
@@ -185,7 +222,7 @@ class Ersetzung(BaseModel, frozen=True):
 class Befund(BaseModel, frozen=True):
     """Ergebnis eines Auftrags."""
 
-    url: str
+    url: str  # bei Auftraegen aus der Suche nur "Suche: <Ort>"
     ersetzungen: list[Ersetzung]
     meldungen: list[str]
     abbruch: str  # leer, wenn zu Ende geprueft
@@ -211,3 +248,4 @@ class Bericht(BaseModel):
     fristen: list[Frist]
     sieb: SiebErgebnis | None = None
     pruefung: PruefErgebnis | None = None
+    suche: SuchErgebnis | None = None

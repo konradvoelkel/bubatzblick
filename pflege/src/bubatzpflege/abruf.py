@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import http.client
+import ipaddress
+import socket
 import urllib.error
 import urllib.request
 from collections.abc import Callable, Iterator
@@ -53,9 +55,20 @@ def hole_alle(
         yield url, abruf
 
 
-def _erlaubt(url: str) -> bool:
+def _adressen(host: str) -> list[str]:
+    return [str(eintrag[4][0]) for eintrag in socket.getaddrinfo(host, None)]
+
+
+def erlaubt(url: str, aufloesen: Callable[[str], list[str]] = _adressen) -> bool:
+    """Nur http(s) und nur zu oeffentlichen Adressen, nie ins eigene oder ein internes Netz."""
     teile = urlsplit(url)
-    return teile.scheme in ("http", "https") and bool(teile.hostname)
+    if teile.scheme not in ("http", "https") or not teile.hostname:
+        return False
+    try:
+        ziele = aufloesen(teile.hostname)
+        return bool(ziele) and all(ipaddress.ip_address(ziel).is_global for ziel in ziele)
+    except (OSError, ValueError):
+        return False
 
 
 class _NurWeb(urllib.request.HTTPRedirectHandler):
@@ -70,16 +83,16 @@ class _NurWeb(urllib.request.HTTPRedirectHandler):
         headers: http.client.HTTPMessage,
         newurl: str,
     ) -> urllib.request.Request | None:
-        if not _erlaubt(newurl):
+        if not erlaubt(newurl):
             return None
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
 def hole_aus_dem_netz(url: str) -> Abruf:
-    """Der echte Holer (nur http und https, mit Zeit- und Groessengrenze)."""
+    """Der echte Holer (nur oeffentliche Webadressen, mit Zeit- und Groessengrenze)."""
     try:
-        if not _erlaubt(url):
-            return Abruf(None, fehler="keine http-Adresse")
+        if not erlaubt(url):
+            return Abruf(None, fehler="keine oeffentliche http-Adresse")
         anfrage = urllib.request.Request(
             quote(url, safe=":/?#[]@!$&'()*+,;=%~"),
             headers={"User-Agent": KENNUNG, "Accept-Language": "de"},

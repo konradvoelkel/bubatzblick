@@ -25,7 +25,8 @@ def _pruefung(pruefung: PruefErgebnis) -> list[str]:
         f"{len(pruefung.befunde)} Quellen geprüft, {pruefung.kosten_usd:.2f} $.",
     ]
     for befund in pruefung.befunde:
-        zeilen += ["", f"### <{befund.url}> ({befund.kosten_usd:.2f} $)"]
+        name = f"<{befund.url}>" if befund.url.startswith("http") else befund.url
+        zeilen += ["", f"### {name} ({befund.kosten_usd:.2f} $)"]
         for e in befund.ersetzungen:
             zeilen += [
                 "",
@@ -41,7 +42,7 @@ def _pruefung(pruefung: PruefErgebnis) -> list[str]:
         if not (befund.ersetzungen or befund.meldungen or befund.abbruch):
             zeilen.append("Nichts zu ändern.")
     if pruefung.ungeprueft:
-        zeilen += ["", "Nicht geprüft:", ""] + [f"- <{url}>" for url in pruefung.ungeprueft]
+        zeilen += ["", "Nicht geprüft:", ""] + [f"- {name}" for name in pruefung.ungeprueft]
     return zeilen
 
 
@@ -94,6 +95,16 @@ def als_markdown(bericht: Bericht) -> str:
             ]
             if urteil.beleg:
                 zeilen += ["", f"> {_zeile(urteil.beleg)}"]
+    if bericht.suche:
+        s = bericht.suche
+        zeilen += [
+            "",
+            "## Websuche (Brave)",
+            "",
+            f"{s.anfragen} Anfragen, {s.fehlgeschlagen} gescheitert; {s.treffer} neue Treffer, "
+            f"{s.ausgewaehlt} ausgewählt, {s.kosten_usd:.2f} $.",
+            f"Geprüft wegen der Suche: {', '.join(s.orte) or 'nichts'}.",
+        ]
     if bericht.pruefung:
         zeilen += _pruefung(bericht.pruefung)
     if bericht.ohne_stand:

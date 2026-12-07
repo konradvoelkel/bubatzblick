@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import datetime as dt
-from collections.abc import Mapping, Sequence
+from collections.abc import Collection, Mapping, Sequence
 from typing import Protocol
 
 from anthropic.types import MessageParam, ToolResultBlockParam
@@ -74,13 +74,15 @@ def _kontext(auftrag: Auftrag, inhalte: Mapping[str, str]) -> str:
     ]
     rest = tuple(name for name in auftrag.fundstellen if name not in ganz)
     teile = [f"{name} (ganze Datei):\n{inhalte[name]}" for name in ganz]
-    return "\n\n".join([*teile, eintraege(auftrag.url, inhalte, rest)]).strip()
+    if auftrag.url:
+        teile.append(eintraege(auftrag.url, inhalte, rest))
+    return "\n\n".join(teile).strip()
 
 
 def _text(auftrag: Auftrag, inhalte: Mapping[str, str], heute: dt.date) -> str:
     return "\n\n".join(
         [
-            f"Heute ist der {heute.isoformat()}. Quelle: {auftrag.url}",
+            f"Heute ist der {heute.isoformat()}. Auftrag: {auftrag.name}",
             *auftrag.anlaesse,
             f"<eintraege>\n{_kontext(auftrag, inhalte)}\n</eintraege>",
         ]
@@ -109,10 +111,12 @@ def pruefe(
     modell: Modell,
     holer: Holer,
     heute: dt.date,
+    amtlich: Collection[str],
 ) -> tuple[PruefErgebnis, str]:
     """Die Auftraege abarbeiten, bis eine Grenze greift. Gibt Befunde und Diff zurueck."""
-    erlaubt = {quelle.url for quelle in sammle(inhalte)} | {a.url for a in liste}
-    werkbank = Werkbank(inhalte, erlaubt, holer)
+    erlaubt = {quelle.url for quelle in sammle(inhalte)} | {a.url for a in liste if a.url}
+    erlaubt.update(link for a in liste for link in a.links)
+    werkbank = Werkbank(inhalte, erlaubt, holer, amtlich)
     befunde: list[Befund] = []
     gesamt = 0.0
     api_weg = False
@@ -145,7 +149,7 @@ def pruefe(
                 break
         befunde.append(
             Befund(
-                url=auftrag.url,
+                url=auftrag.name,
                 ersetzungen=werkbank.ersetzungen[ab_ersetzung:],
                 meldungen=werkbank.meldungen[ab_meldung:],
                 abbruch=abbruch,
@@ -155,7 +159,7 @@ def pruefe(
     werkbank.setze_stand(heute)
     ergebnis = PruefErgebnis(
         befunde=befunde,
-        ungeprueft=[a.url for a in liste[len(befunde) :]],
+        ungeprueft=[a.name for a in liste[len(befunde) :]],
         kosten_usd=gesamt,
     )
     return ergebnis, werkbank.diff()

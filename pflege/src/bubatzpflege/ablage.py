@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+import datetime as dt
+from importlib import resources
 from pathlib import Path
 
-from pydantic import ValidationError
+from pydantic import BaseModel, ValidationError
 
 from bubatzpflege.modelle import Offene, Zustand
 
@@ -63,6 +65,28 @@ def lies_schluessel(datei: Path) -> str:
     if not schluessel:
         raise FileNotFoundError(f"{datei} fehlt oder ist leer")
     return schluessel
+
+
+class Suchstand(BaseModel):
+    """Alles, was ueber Suchlaeufe aufbewahrt wird."""
+
+    zuletzt: dt.date | None = None
+
+
+def lies_suchstand(datei: Path) -> Suchstand:
+    """Datum des letzten vollstaendigen Suchlaufs. Raises ZustandFehler."""
+    if not datei.exists():
+        return Suchstand()
+    try:
+        return Suchstand.model_validate_json(datei.read_bytes())
+    except ValidationError as fehler:
+        raise ZustandFehler(f"{datei}: {fehler}") from fehler
+
+
+def lies_amtlich() -> frozenset[str]:
+    """Die Domains aus amtlich.txt."""
+    zeilen = (resources.files("bubatzpflege") / "amtlich.txt").read_text(encoding="utf-8")
+    return frozenset(z.strip() for z in zeilen.splitlines() if z.strip() and z[0] != "#")
 
 
 def schreibe(datei: Path, inhalt: str) -> None:
