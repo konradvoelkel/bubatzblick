@@ -1,12 +1,14 @@
 # bubatzpflege
 
 Haelt die handrecherchierten Inhalte (Staedteseiten, Regeln, Verbotszonen, Hilfeseite) aktuell.
-Gebaut sind zwei Stufen: Sammeln ohne Modell und ein Sieb (Sonnet), das geaenderte Quellen
-beurteilt. Beide aendern nichts im Repository.
+Gebaut sind drei Stufen: Sammeln ohne Modell, ein Sieb (Sonnet), das geaenderte Quellen
+beurteilt, und eine Pruefung (Opus), die Aenderungen vorschlaegt. Keine aendert etwas im
+Repository.
 
     cd pflege
     uv run bubatzpflege --repo .. --ausgabe ~/.local/state/bubatzpflege
     uv run bubatzpflege --repo .. --sieben    # kostet: ruft die Claude API auf
+    uv run bubatzpflege --repo .. --sieben --pruefen
 
 ## Was ein Lauf tut
 
@@ -39,10 +41,22 @@ steht in `~/.config/bubatzpflege/anthropic-key` (`--schluessel`).
 Quellen, die noch nie gelesen werden konnten, listet der Bericht gesondert: sie sind nicht
 ueberwacht.
 
+## Pruefung (`--pruefen`)
+
+Je Quelle mit Urteil "ja"/"unklar" oder faelliger Frist ein Auftrag an Opus. Ergebnis ist
+`aenderungen.diff` und ein Abschnitt im Bericht mit alt, neu, Quelle und Zitat; uebernehmen
+muss es ein Mensch (`git apply`). Die Kandidaten bleiben bis dahin offen.
+
+Das Modell hat vier Werkzeuge, ihre Grenzen stehen in `werkzeuge.py`: nur Inhaltsdateien; nur
+Adressen aus dem Repository, aus dem Auftrag und Links derselben Domain; jede Aenderung mit
+woertlichem Zitat aus einer geholten Quelle; kein neues HTML, keine ungelesenen Adressen; in
+`config/` nur Laufzeit und Begleittext, keine Zonen oder Geometrie; `stand` setzt der Code.
+Grenzen je Lauf: 20 Auftraege, 1,50 $ je Auftrag, 15 $ insgesamt.
+
 ## Aufbau
 
 Logik ohne Ein- und Ausgabe: `quellen`, `text`, `vergleich`, `fristen`, `kandidaten`,
-`sieb`, `bericht`. Netz in `abruf` und `modell`, Dateien und Kommandozeile in `ablage` und
+`sieb`, `werkzeuge`, `pruefung`, `bericht`. Netz in `abruf` und `modell`, Dateien und Kommandozeile in `ablage` und
 `__main__`. Datum, Uhr und Warten werden uebergeben.
 
     uv run pytest -q

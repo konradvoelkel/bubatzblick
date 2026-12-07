@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from bubatzpflege.modelle import Art, Bericht
+from bubatzpflege.modelle import Art, Bericht, PruefErgebnis
 
 _UEBERSCHRIFT = {
     Art.GEAENDERT: "Geändert",
@@ -15,6 +15,34 @@ _UEBERSCHRIFT = {
 def _zeile(text: str) -> str:
     # Modelltext bleibt eine Zeile und kann so keine Ueberschriften vortaeuschen.
     return " ".join(text.split())
+
+
+def _pruefung(pruefung: PruefErgebnis) -> list[str]:
+    zeilen = [
+        "",
+        "## Prüfung (Vorschläge in aenderungen.diff, nichts geändert)",
+        "",
+        f"{len(pruefung.befunde)} Quellen geprüft, {pruefung.kosten_usd:.2f} $.",
+    ]
+    for befund in pruefung.befunde:
+        zeilen += ["", f"### <{befund.url}> ({befund.kosten_usd:.2f} $)"]
+        for e in befund.ersetzungen:
+            zeilen += [
+                "",
+                f"**{e.datei}**, Quelle <{e.quelle}>",
+                "",
+                f"- alt: {_zeile(e.alt)}",
+                f"- neu: {_zeile(e.neu)}",
+                f"- Zitat: {_zeile(e.zitat)}",
+            ]
+        zeilen += [""] + [f"- Meldung: {_zeile(text)}" for text in befund.meldungen]
+        if befund.abbruch:
+            zeilen.append(f"- **Nicht zu Ende geprüft:** {_zeile(befund.abbruch)}")
+        if not (befund.ersetzungen or befund.meldungen or befund.abbruch):
+            zeilen.append("Nichts zu ändern.")
+    if pruefung.ungeprueft:
+        zeilen += ["", "Nicht geprüft:", ""] + [f"- <{url}>" for url in pruefung.ungeprueft]
+    return zeilen
 
 
 def als_markdown(bericht: Bericht) -> str:
@@ -66,6 +94,8 @@ def als_markdown(bericht: Bericht) -> str:
             ]
             if urteil.beleg:
                 zeilen += ["", f"> {_zeile(urteil.beleg)}"]
+    if bericht.pruefung:
+        zeilen += _pruefung(bericht.pruefung)
     if bericht.ohne_stand:
         zeilen += ["", f"## Nie gelesen, also nicht überwacht ({len(bericht.ohne_stand)})", ""]
         zeilen += [f"- <{url}>" for url in bericht.ohne_stand]

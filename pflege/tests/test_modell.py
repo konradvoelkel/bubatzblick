@@ -6,7 +6,7 @@ from typing import Any, cast
 import anthropic
 import pytest
 
-from bubatzpflege.modell import MODELL, WARTEN_MAX_S, ModellFehler, frage_sonnet
+from bubatzpflege.modell import MODELL, WARTEN_MAX_S, ModellFehler, frage_opus, frage_sonnet
 from bubatzpflege.modelle import Anfrage
 
 
@@ -85,3 +85,27 @@ def test_api_fehler_wird_zum_modellfehler() -> None:
 
     with pytest.raises(ModellFehler):
         frage(Kaputt([]))
+
+
+def test_opus_zug_mit_kosten_und_werkzeugaufrufen() -> None:
+    usage = N(
+        input_tokens=1_000_000,
+        output_tokens=100_000,
+        cache_creation_input_tokens=1_000_000,
+        cache_read_input_tokens=1_000_000,
+    )
+    block = N(type="tool_use", id="t1", name="lies", input={"datei": "x"})
+    gesehen: dict[str, Any] = {}
+
+    def create(**params: Any) -> Any:
+        gesehen.update(params)
+        return N(content=[N(type="thinking"), block], stop_reason="tool_use", usage=usage)
+
+    opus = cast(anthropic.Anthropic, N(messages=N(create=create)))
+    zug = frage_opus([{"role": "user", "content": "x"}], opus)
+    assert [(a.kennung, a.name, a.eingabe) for a in zug.aufrufe] == [("t1", "lies", {"datei": "x"})]
+    assert zug.ende == "tool_use" and len(zug.inhalt) == 2
+    assert zug.kosten_usd == pytest.approx(4 + 2 + 5 + 0.2)
+    assert gesehen["model"] == "claude-opus-5-5"
+    assert gesehen["output_config"] == {"effort": "high"}
+    assert {t["name"] for t in gesehen["tools"]} == {"lies", "hole_quelle", "ersetze", "melde"}

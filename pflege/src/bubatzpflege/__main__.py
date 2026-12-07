@@ -1,4 +1,4 @@
-"""Kommandozeile: sammeln und auf Wunsch sieben."""
+"""Kommandozeile: sammeln, auf Wunsch sieben und pruefen."""
 
 from __future__ import annotations
 
@@ -24,8 +24,9 @@ from bubatzpflege.abruf import Holer, hole_alle, hole_aus_dem_netz
 from bubatzpflege.bericht import als_markdown
 from bubatzpflege.fristen import FristFehler, faellige, lies_fristen
 from bubatzpflege.kandidaten import nimm_auf
-from bubatzpflege.modell import ModellFehler, frage_sonnet
+from bubatzpflege.modell import ModellFehler, frage_opus, frage_sonnet
 from bubatzpflege.modelle import Aenderung, Art, Bericht, Zustand
+from bubatzpflege.pruefung import Modell, auftraege, pruefe
 from bubatzpflege.quellen import sammle
 from bubatzpflege.sieb import Frager, siebe
 from bubatzpflege.vergleich import vergleiche
@@ -86,6 +87,20 @@ def sieblauf(repo: Path, ausgabe: Path, frager: Frager) -> Bericht:
     return bericht
 
 
+def pruefelauf(repo: Path, ausgabe: Path, heute: dt.date, modell: Modell, holer: Holer) -> Bericht:
+    """Kandidaten und Fristen pruefen lassen; schreibt nur ein Diff, nichts ins Repository.
+
+    Die Kandidaten bleiben offen, solange niemand das Diff uebernommen hat.
+    """
+    bericht = Bericht.model_validate_json((ausgabe / "bericht.json").read_bytes())
+    inhalte = lies_inhalte(repo)
+    liste = auftraege(lies_offene(ausgabe / "offen.json"), bericht.fristen, inhalte)
+    bericht.pruefung, diff = pruefe(liste, inhalte, modell, holer, heute)
+    schreibe(ausgabe / "aenderungen.diff", diff)
+    _schreibe_bericht(ausgabe, bericht)
+    return bericht
+
+
 def _schreibe_bericht(ausgabe: Path, bericht: Bericht) -> None:
     schreibe(ausgabe / "bericht.json", bericht.model_dump_json(indent=2))
     schreibe(ausgabe / "bericht.md", als_markdown(bericht))
@@ -113,10 +128,16 @@ def main(argumente: Sequence[str] | None = None) -> int:
         default=Path.home() / ".config/bubatzpflege/anthropic-key",
         help="Datei mit dem API-Schluessel",
     )
+    parser.add_argument(
+        "--pruefen",
+        action="store_true",
+        help="Kandidaten und Fristen von Opus pruefen lassen, Ergebnis nur als Diff (kostet)",
+    )
     optionen = parser.parse_args(argumente)
     try:
         # Vor dem langen Sammeln: fehlt der Schluessel, soll es sofort auffallen.
-        schluessel = lies_schluessel(optionen.schluessel) if optionen.sieben else ""
+        mit_modell = optionen.sieben or optionen.pruefen
+        schluessel = lies_schluessel(optionen.schluessel) if mit_modell else ""
         bericht = lauf(
             optionen.repo,
             optionen.ausgabe,
@@ -125,10 +146,18 @@ def main(argumente: Sequence[str] | None = None) -> int:
             time.monotonic,
             time.sleep,
         )
-        if optionen.sieben:
-            client = anthropic.Anthropic(api_key=schluessel)
+        client = anthropic.Anthropic(api_key=schluessel) if mit_modell else None
+        if client and optionen.sieben:
             frager = partial(frage_sonnet, client=client, uhr=time.monotonic, warte=time.sleep)
             bericht = sieblauf(optionen.repo, optionen.ausgabe, frager)
+        if client and optionen.pruefen:
+            bericht = pruefelauf(
+                optionen.repo,
+                optionen.ausgabe,
+                optionen.heute,
+                partial(frage_opus, client=client),
+                hole_aus_dem_netz,
+            )
     except ModellFehler as fehler:
         print(f"bubatzpflege: {fehler}", file=sys.stderr)
         return 1
@@ -144,6 +173,13 @@ def main(argumente: Sequence[str] | None = None) -> int:
         print(
             f"Sieb: {len(sieb.weiter)} weiter, {sieb.nein} nein, {sieb.unbeurteilt} offen, "
             f"{sieb.kosten_usd:.2f} $"
+        )
+    if bericht.pruefung:
+        pruefung = bericht.pruefung
+        print(
+            f"Prüfung: {len(pruefung.befunde)} Quellen, "
+            f"{sum(len(b.ersetzungen) for b in pruefung.befunde)} Änderungsvorschläge, "
+            f"{pruefung.kosten_usd:.2f} $: {optionen.ausgabe / 'aenderungen.diff'}"
         )
     return 0
 

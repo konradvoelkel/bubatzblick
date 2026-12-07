@@ -7,6 +7,7 @@ import json
 import logging
 import re
 from html.parser import HTMLParser
+from urllib.parse import urldefrag, urljoin
 
 from pypdf import PdfReader
 
@@ -102,3 +103,24 @@ def _aus_html(seite: str) -> str:
     sammler.feed(seite)
     sammler.close()
     return "".join(sammler.teile)
+
+
+class _Verweise(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.ziele: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag == "a":
+            self.ziele += [wert for name, wert in attrs if name == "href" and wert]
+
+
+def links_in(inhalt: bytes, inhaltstyp: str, basis: str) -> list[str]:
+    """Die http-Ziele der Links einer HTML-Seite, ohne Sprungmarken."""
+    if "html" not in inhaltstyp.lower():
+        return []
+    sammler = _Verweise()
+    sammler.feed(_dekodiert(inhalt, inhaltstyp))
+    sammler.close()
+    ziele = (urldefrag(urljoin(basis, ziel.strip())).url for ziel in sammler.ziele)
+    return [ziel for ziel in ziele if ziel.startswith(("http://", "https://"))]

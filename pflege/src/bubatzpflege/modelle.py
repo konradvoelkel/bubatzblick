@@ -5,6 +5,7 @@ from __future__ import annotations
 import datetime as dt
 from dataclasses import dataclass
 from enum import StrEnum
+from typing import Any
 
 from pydantic import BaseModel, ConfigDict
 
@@ -143,6 +144,62 @@ class SiebErgebnis(BaseModel):
     kosten_usd: float
 
 
+@dataclass(frozen=True)
+class Auftrag:
+    """Was das grosse Modell an einer Quelle pruefen soll."""
+
+    url: str
+    anlaesse: tuple[str, ...]
+    fundstellen: tuple[str, ...]
+
+
+@dataclass(frozen=True)
+class Aufruf:
+    """Ein Werkzeugaufruf des Modells, noch ungeprueft."""
+
+    kennung: str
+    name: str
+    eingabe: object
+
+
+@dataclass(frozen=True)
+class Zug:
+    """Eine Antwort im Verlauf; `inhalt` geht unveraendert zurueck."""
+
+    inhalt: list[Any]
+    aufrufe: list[Aufruf]
+    ende: str
+    kosten_usd: float
+
+
+class Ersetzung(BaseModel, frozen=True):
+    """Eine belegte Aenderung an einer Inhaltsdatei."""
+
+    datei: str
+    alt: str
+    neu: str
+    quelle: str
+    zitat: str
+
+
+class Befund(BaseModel, frozen=True):
+    """Ergebnis eines Auftrags."""
+
+    url: str
+    ersetzungen: list[Ersetzung]
+    meldungen: list[str]
+    abbruch: str  # leer, wenn zu Ende geprueft
+    kosten_usd: float
+
+
+class PruefErgebnis(BaseModel):
+    """Alles aus der Pruefung eines Laufs."""
+
+    befunde: list[Befund]
+    ungeprueft: list[str]
+    kosten_usd: float
+
+
 class Bericht(BaseModel):
     """Alles, was ein Lauf herausgefunden hat."""
 
@@ -153,3 +210,4 @@ class Bericht(BaseModel):
     meldungen: list[Meldung]
     fristen: list[Frist]
     sieb: SiebErgebnis | None = None
+    pruefung: PruefErgebnis | None = None
