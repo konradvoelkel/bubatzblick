@@ -52,6 +52,10 @@ STADT_STYLE = (
     STYLE
     + """
   .knopf { display: inline-block; margin: .3em .4em .3em 0; }
+  main a.knopf { border: 1px solid var(--marke); border-radius: 6px; padding: .35em .8em;
+                 text-decoration: none; font-weight: 600; background: var(--grund); }
+  main a.knopf:hover { background: var(--marke); color: var(--grund); }
+  nav.nachbarn li { margin-bottom: .8em; }
   figure.karte img { width: 100%; height: auto; border: 1px solid var(--linie);
                      border-radius: 4px; }
   .lead { font-size: 1.12em; }

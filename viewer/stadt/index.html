@@ -346,9 +346,11 @@
   header .inner > div { flex: 1 1 20em; }
   header h1 { font-size: 1.9em; line-height: 1.2; margin: 0 0 8px; color: var(--marke); }
   header p { margin: 0 0 8px; color: var(--text-schwach); }
-  nav a { display: inline-block; padding: 6px 12px; border-radius: 6px; background: var(--marke);
-          color: var(--grund); text-decoration: none; font-weight: 600; }
-  nav a:hover { background: var(--marke-dunkel); }
+  /* Nur im Kopf: ein blosses "nav a" machte auch Links mitten im Satz zu Kloetzen. */
+  header nav a { display: inline-block; padding: 6px 12px; border-radius: 6px;
+                 background: var(--marke); color: var(--grund); text-decoration: none;
+                 font-weight: 600; }
+  header nav a:hover { background: var(--marke-dunkel); }
   main { max-width: 42em; margin: 0 auto; padding: 8px 20px 60px; background: var(--grund); }
   main h2 { margin-top: 2em; padding-top: .5em; border-top: 1px solid var(--linie-hell); }
   main h3 { margin-top: 1.5em; }
@@ -371,6 +373,10 @@
            font-size: .9em; }
 
   .knopf { display: inline-block; margin: .3em .4em .3em 0; }
+  main a.knopf { border: 1px solid var(--marke); border-radius: 6px; padding: .35em .8em;
+                 text-decoration: none; font-weight: 600; background: var(--grund); }
+  main a.knopf:hover { background: var(--marke); color: var(--grund); }
+  nav.nachbarn li { margin-bottom: .8em; }
   figure.karte img { width: 100%; height: auto; border: 1px solid var(--linie);
                      border-radius: 4px; }
   .lead { font-size: 1.12em; }

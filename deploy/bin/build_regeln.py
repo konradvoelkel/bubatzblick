@@ -238,9 +238,6 @@ def seite(
   header .inner, main, footer {{ max-width: 64em; }}
   main > p, main > h2, main > h3, main > ul, main > blockquote, main > details > p,
   main > details > summary {{ max-width: 42em; }}
-  main a.knopf {{ border: 1px solid var(--linie); border-radius: 999px; padding: .2em .8em;
-                 text-decoration: none; background: var(--papier); }}
-  main a.knopf:hover {{ border-color: var(--marke); }}
   details {{ margin: 1em 0; }}
   summary {{ cursor: pointer; font-weight: 600; }}
   /* Scrollbalken nur, wo die Tabelle wirklich nicht passt (schmale Bildschirme). */

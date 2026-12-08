@@ -9,6 +9,11 @@ Karte selbst.
 
 ## [Unveröffentlicht]
 
+### Behoben
+
+- Textseiten: Links bei den Nachbarstädten sind wieder normale, unterstrichene Links statt aneinanderstoßender
+  grüner Blöcke; die Knöpfe zu verwandten Seiten haben einen grünen Rand und sind so als klickbar erkennbar.
+
 ### Hinzugefügt
 
 - Pflegelauf (`pflege/`): prüft Quellen, Befristungen und neue Meldungen zu den Städteseiten, Regeln und
