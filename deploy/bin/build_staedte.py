@@ -61,6 +61,7 @@ STADT_STYLE = (
   .lead { font-size: 1.12em; }
   .gross { font-size: 2.4em; font-weight: 700; color: var(--marke-dunkel); line-height: 1.1; }
   td.zahl, th.zahl { text-align: end; font-variant-numeric: tabular-nums; }
+  td.zahl { white-space: nowrap; }
   .stand { font-size: .9em; opacity: .85; margin-top: .2em; }
   .tabellennotiz { font-size: .88em; color: var(--text-schwach); margin: .4em 0 1.2em; }
   .hinweis { font-size: .92em; color: var(--text-schwach);
@@ -372,14 +373,32 @@ STANDARD_UEBERSCHRIFTEN = {
 }
 
 
-def nachbarn_md(stadt: dict, d: dict) -> str:
-    """Abschnitt mit den naechsten Staedten und den Staedten im selben Land, verlinkt bis in deren
-    Abschnitte zu Fussgaengerzonen und Landesregeln."""
-    andere = sorted(
+def naechste_staedte(stadt: dict, d: dict) -> list:
+    """Alle anderen Staedte mit Seite, die naechste zuerst: (km, Stadt, Zahlen, Quelltext)."""
+    return sorted(
         (entfernung_km(d["ansicht_stadt"], d2["ansicht_stadt"]), st2, d2, md2)
         for st2, d2, md2 in alle_staedte()
         if st2["slug"] != stadt["slug"]
     )
+
+
+def nachbarn_kurz(stadt: dict, d: dict) -> str:
+    """Eine Zeile oben auf der Seite: der Abschnitt weiter unten wird auf dem Telefon nicht
+    gefunden."""
+    teile = ", ".join(
+        f'<a href="{st2["slug"]}">{html.escape(st2["name"])}</a>\u00a0{prozent(d2["anteil"], 1)}'
+        for _, st2, d2, _ in naechste_staedte(stadt, d)[:NACHBARN]
+    )
+    return (
+        f'<p class="vergleich">Verbotsfläche in den Nachbarstädten: {teile} '
+        '(<a href="#nachbarstadte-im-vergleich">Vergleich</a>).</p>'
+    )
+
+
+def nachbarn_md(stadt: dict, d: dict) -> str:
+    """Abschnitt mit den naechsten Staedten und den Staedten im selben Land, verlinkt bis in deren
+    Abschnitte zu Fussgaengerzonen und Landesregeln."""
+    andere = naechste_staedte(stadt, d)
     # Als <nav>: es ist Navigation zwischen den Seiten, kein Text ueber diese Stadt.
     zeilen = [
         '<nav class="nachbarn" aria-label="Nachbarstädte" markdown="1">',
@@ -822,7 +841,11 @@ def baue(stadt: dict) -> pathlib.Path:
         f"{w['flaeche_km2']}\u00a0km² Stadtfläche. Rot: in Sichtweite einer Einrichtung."
         "</figcaption></figure>"
     )
-    src = src.replace("[[stadtkarte]]", stadtbild)
+    if "[[stadtkarte]]" not in src:
+        raise SystemExit(f"staedte/{slug}.md: [[stadtkarte]] fehlt")
+    # Die Nachbarzeile steht vor der Stadtkarte, nicht direkt unter der Einleitung: der Absatz
+    # danach knuepft oft an deren Zahl an ("Das ist wenig ...").
+    src = src.replace("[[stadtkarte]]", nachbarn_kurz(stadt, d) + "\n\n" + stadtbild)
     if "\n## Häufige Fragen" not in src:
         raise SystemExit(f"staedte/{slug}.md: Abschnitt „Häufige Fragen“ fehlt")
     src = src.replace("\n## Häufige Fragen", "\n" + nachbarn_md(stadt, d) + "## Häufige Fragen", 1)

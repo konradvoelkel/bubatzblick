@@ -70,8 +70,7 @@ Apotheken hat die zuständige Bundesanstalt 2026 nicht genehmigt
 
 ## Was sonst noch gilt
 
-[[landesrecht]] Zuständig ist die Stadt. Die Waffenverbotszone der Innenstadt regelt Cannabis nicht. Eigene
-Verbotszonen für Cannabis hat Wiesbaden nicht (Stand {{stand}}).
+[[landesrecht]] Zuständig ist die Stadt. Die Waffenverbotszone der Innenstadt regelt Cannabis nicht. Über § 5 KCanG hinaus hat Wiesbaden keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

@@ -80,8 +80,7 @@ Cannabis gemeint ist, sagt sie nicht
 
 [[landesrecht]] Die Polizei in Mannheim nannte im Juni 2026 Bußgelder von 300 bis 1.000 Euro als üblich,
 nachdem sie an einem Abend in der Innenstadt neun Verstöße gegen das Cannabisgesetz festgestellt
-hatte ([Polizeipräsidium Mannheim](https://www.presseportal.de/blaulicht/pm/14915/6303080)). Eigene
-Verbotszonen für Cannabis hat Mannheim nicht (Stand {{stand}}).
+hatte ([Polizeipräsidium Mannheim](https://www.presseportal.de/blaulicht/pm/14915/6303080)). Über § 5 KCanG hinaus hat Mannheim keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

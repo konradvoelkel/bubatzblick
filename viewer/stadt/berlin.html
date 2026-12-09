@@ -124,6 +124,7 @@
   table { border-collapse: collapse; width: 100%; }
   th, td { text-align: start; padding: 6px 10px; border-bottom: 1px solid var(--linie-tabelle);
            vertical-align: top; overflow-wrap: anywhere; }
+  th { overflow-wrap: normal; }
   code { font-size: .9em; background: var(--code); padding: 1px 4px; border-radius: 3px;
          overflow-wrap: anywhere; }
   pre { overflow-x: auto; background: var(--code); padding: 10px; border-radius: 6px; }
@@ -141,6 +142,7 @@
   .lead { font-size: 1.12em; }
   .gross { font-size: 2.4em; font-weight: 700; color: var(--marke-dunkel); line-height: 1.1; }
   td.zahl, th.zahl { text-align: end; font-variant-numeric: tabular-nums; }
+  td.zahl { white-space: nowrap; }
   .stand { font-size: .9em; opacity: .85; margin-top: .2em; }
   .tabellennotiz { font-size: .88em; color: var(--text-schwach); margin: .4em 0 1.2em; }
   .hinweis { font-size: .92em; color: var(--text-schwach);
@@ -191,6 +193,8 @@ und überall die Gegenwart von Minderjährigen.</p>
 Zone. Am Stadtrand sind es weniger: 21 % Berlins sind Wald, vom Grunewald bis zu den
 Müggelbergen, und dort liegen nur 7,8 % in einer Zone. Ohne den Wald gerechnet sind es
 27,0 % der Stadtfläche.</p>
+<p class="vergleich">Verbotsfläche in den Nachbarstädten: <a href="potsdam">Potsdam</a> 10,0 %, <a href="magdeburg">Magdeburg</a> 9,8 %, <a href="leipzig">Leipzig</a> 15,4 % (<a href="#nachbarstadte-im-vergleich">Vergleich</a>).</p>
+
 <figure class="karte"><img src="../img/stadt/berlin-stadt.webp" width="960" height="600" alt="Karte von Berlin mit Stadtgrenze und den roten Verbotszonen"><figcaption>Berlin: 205 km² Verbotszone auf 892 km² Stadtfläche. Rot: in Sichtweite einer Einrichtung.</figcaption></figure>
 
 <h2 id="woher-die-zonen-kommen">Woher die Zonen in Berlin kommen</h2>
@@ -301,7 +305,7 @@ Nichtraucherschutzgesetz gilt nur in Gebäuden. Auf dem Schulgelände ist Rauche
 Schulgesetz verboten, auf Spielplätzen in den meisten Bezirken nach deren Spielplatzregeln (Stand
 2018); der Senat hält Rauchen und Alkohol auf Spielplätzen auch ohne eigene Regel für unzulässig
 (<a href="https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-16359.pdf">Antwort des Senats, 2018</a>).
-Eigene Verbotszonen für Cannabis haben Senat und Bezirke nicht festgelegt (Stand 26. November 2026).</p>
+Über § 5 KCanG hinaus haben Senat und Bezirke keine eigenen Verbotszonen für Cannabis festgelegt (Stand 26. November 2026).</p>
 <nav aria-label="Nachbarstädte" class="nachbarn">
 <h2 id="nachbarstadte-im-vergleich">Nachbarstädte von Berlin im Vergleich</h2>
 <p>In Berlin liegen 23,0 % der Stadtfläche in einer Verbotszone. Die nächsten Städte mit eigener Seite:</p>

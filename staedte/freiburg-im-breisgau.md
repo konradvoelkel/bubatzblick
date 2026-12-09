@@ -78,7 +78,7 @@ Cannabis und Cannabis-Produkte“
 
 ## Was sonst noch gilt
 
-[[landesrecht]] Eigene Verbotszonen für Cannabis hat Freiburg nicht (Stand {{stand}}).
+[[landesrecht]] Über § 5 KCanG hinaus hat Freiburg keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

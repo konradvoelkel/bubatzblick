@@ -128,7 +128,7 @@ Das Rauchverbot des Landes gilt in Bier-, Wein- und Festzelten nicht.
 verbietet außerdem die Spielplatzsatzung Rauchen und Alkohol
 ([Spielplatzsatzung](https://www.heidelberg.de/site/Heidelberg2021/get/documents_E-852777139/heidelberg/Objektdatenbank/30/PDF/30_pdf_ortsr_7-10_Benutzung_Kinderspielplaetze.pdf)).
 
-Eigene Verbotszonen für Cannabis hat die Stadt nicht festgelegt (Stand {{stand}}). Die
+Über § 5 KCanG hinaus hat die Stadt keine eigenen Verbotszonen für Cannabis festgelegt (Stand {{stand}}). Die
 Polizeiverordnung der Stadt verbietet seit 2021 auf Straßen und in Anlagen den „öffentlichen
 Konsum von Betäubungsmitteln“
 ([Polizeiverordnung, § 4](https://heidelberg.de/site/Heidelberg2021/get/documents_E-1587363070/heidelberg/Objektdatenbank/30/PDF/30_pdf_ortsr_3-1-1_Allgemeine_Polizeiverordnung.pdf)).

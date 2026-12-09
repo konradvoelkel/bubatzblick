@@ -74,7 +74,7 @@ Cannabis im Gebäude und draußen auf dem Gelände verboten
 
 ## Was sonst noch gilt
 
-[[landesrecht]] Eigene Verbotszonen für Cannabis hat Wuppertal nicht (Stand {{stand}}).
+[[landesrecht]] Über § 5 KCanG hinaus hat Wuppertal keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

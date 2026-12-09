@@ -73,7 +73,7 @@ ausdrücklich auch medizinisches Cannabis
 
 ## Was sonst noch gilt
 
-[[landesrecht]] Dazu zählt Bochum Total. Eigene Verbotszonen für Cannabis hat Bochum nicht (Stand {{stand}}).
+[[landesrecht]] Dazu zählt Bochum Total. Über § 5 KCanG hinaus hat Bochum keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

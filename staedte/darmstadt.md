@@ -78,7 +78,7 @@ Hochschulen sind nach § 5 KCanG keine Verbotsorte. Die Stadtmitte der **TU Darm
 ## Was sonst noch gilt
 
 [[landesrecht]] Zuständig ist die Stadt. Für Heinerfest und Schlossgrabenfest haben wir keine eigene Regel zu Cannabis
-gefunden. Eigene Verbotszonen für Cannabis außer am Stadion hat Darmstadt nicht (Stand {{stand}}).
+gefunden. Über § 5 KCanG und das Stadion hinaus hat Darmstadt keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

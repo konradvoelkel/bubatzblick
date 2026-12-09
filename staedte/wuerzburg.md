@@ -79,7 +79,7 @@ Kinder sind dort trotzdem überall.
 
 ## Was sonst noch gilt
 
-[[landesrecht]] Eigene Verbotszonen für Cannabis hat Würzburg nicht (Stand {{stand}}).
+[[landesrecht]] Über § 5 KCanG hinaus hat Würzburg keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

@@ -135,6 +135,10 @@
   .swatch-sonder { background: color-mix(in srgb, var(--sonder) 55%, transparent); }
   #farblegende .sonder-nur { display: none; }
   #panel:has(#sonder-an:checked) #farblegende .sonder-nur { display: flex; }
+  /* Einzeilige Legende nur fuer das zugeklappte Menue auf dem Telefon. */
+  #kurzlegende { display: none; margin: 4px 0 0; font-size: .75rem; color: var(--text); }
+  #kurzlegende i { display: inline-block; width: 22px; height: 11px; margin-inline-end: 6px;
+                   border: 1px solid var(--feld-rand); border-radius: 3px; }
   #kurzhinweis { margin: 4px 0 0; color: var(--text-schwach); }
   #panel-text h2 { font-size: .8125rem; margin: 6px 0 2px; color: var(--text); }
   #panel-text p { margin: 2px 0 4px; color: var(--text-schwach); }
@@ -256,8 +260,8 @@
        Symbol (Anwendertest auf dem Telefon: "man kapiert nicht, wo man klicken muss"). */
     #panel-toggle { font-size: .875rem; padding: 6px 12px; min-block-size: 44px; white-space: nowrap;
                     background: var(--marke); color: var(--grund); font-weight: 600; }
-    /* Zugeklappt bleibt nur eine Zeile: Suchfeld und Knopf. Die Legende steht im
-       aufgeklappten Menue; die Fenster zu Standort und Klick nennen ihre Farbe selbst. */
+    /* Zugeklappt bleiben Suchfeld, Knopf und darunter eine Zeile Legende: wer von einer
+       Staedteseite kommt, muss wissen, was rot heisst. */
     #panel:has(#panel-toggle[aria-expanded="false"]) {
       display: flex; flex-wrap: wrap; align-items: center; gap: 0 6px; padding: 6px 8px; overflow: visible; }
     #panel:has(#panel-toggle[aria-expanded="false"]) > search { order: 1; flex: 1; min-width: 0; }
@@ -269,6 +273,7 @@
     #panel:has(#panel-toggle[aria-expanded="false"]) #werkzeuge,
     #panel:has(#panel-toggle[aria-expanded="false"]) #suche-hinweis { display: none; }
     #panel:has(#panel-toggle[aria-expanded="false"]) #suche { margin-top: 0; }
+    #panel:has(#panel-toggle[aria-expanded="false"]) #kurzlegende { display: block; order: 3; flex-basis: 100%; }
     #panel:has(#panel-toggle[aria-expanded="false"]) #suche-treffer,
     #panel:has(#panel-toggle[aria-expanded="false"]) #meldung { order: 3; flex-basis: 100%; }
   }
@@ -287,6 +292,7 @@
     <div class="fuss-nur"><i class="swatch-fuss"></i><span>blau: Fußgängerzone – Verbot 7–20 Uhr</span></div>
     <div class="sonder-nur"><i class="swatch-sonder"></i><span>lila: örtliches Verbot (Verordnung der Stadt), teils auch Mitführen</span></div>
   </div>
+  <p id="kurzlegende"><i class="swatch-zone"></i>rot: Konsum verboten · weiß heißt nicht immer erlaubt</p>
   <div id="panel-inhalt">Darunter: Kategorien, Fußgängerzonen, örtliche Verbote, Hinweise, Impressum.</div>
   <p id="kurzhinweis"><small>Orientierungshilfe, keine Rechtsauskunft.</small></p>
   <search>

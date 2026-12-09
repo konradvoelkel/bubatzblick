@@ -77,7 +77,7 @@ Jugendliche sind, greift das Verbot in ihrer Gegenwart (§ 5 Abs. 1 KCanG).
 Der Stadtrat hat 2025 beschlossen, dass Leipzig bei einem Forschungsprojekt zur legalen Abgabe von
 Cannabis mitmacht
 ([L-IZ, April 2025](https://www.l-iz.de/politik/leipzig/2025/04/stadtrat-tagte-modellprojekt-zur-legalen-cannabis-abgabe-zu-video-622583));
-eine Genehmigung haben wir nicht gefunden. Eigene Verbotszonen für Cannabis hat Leipzig nicht
+eine Genehmigung haben wir nicht gefunden. Über § 5 KCanG hinaus hat Leipzig keine eigenen Verbotszonen für Cannabis
 (Stand {{stand}}).
 
 ## Häufige Fragen

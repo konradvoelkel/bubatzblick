@@ -86,7 +86,7 @@ Hamburg hat feste Bußgelder: Konsum in Sichtweite einer Einrichtung oder in der
 Zuständig ist die Innenbehörde. Auf Spielplätzen in öffentlichen Grünanlagen ist das Rauchen seit
 2019 verboten
 ([Ärzteblatt, Oktober 2019](https://www.aerzteblatt.de/themen/kinderschutz/zigaretten-und-alkohol-werden-auf-hamburgs-spielplaetzen-verboten-6a0f9c0d-02e7-47a0-ae7b-6e2944e8b37d)).
-Eigene Verbotszonen für Cannabis hat Hamburg nicht (Stand {{stand}}).
+Über § 5 KCanG hinaus hat Hamburg keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

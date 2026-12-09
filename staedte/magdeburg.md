@@ -78,7 +78,7 @@ Von August 2024 bis März 2026 hat das Landesverwaltungsamt 18 Bußgeldbescheide
 wegen Konsum an verbotenen Orten, zwischen 50 und 650 Euro; 650 Euro waren es für Konsum in Gegenwart
 von Minderjährigen
 ([dpa, März 2026](https://www.volksstimme.de/panorama/cannabis-verstosse-18-bussgeldbescheide-in-19-monaten-4211544)).
-Eigene Verbotszonen für Cannabis hat Magdeburg nicht (Stand {{stand}}).
+Über § 5 KCanG hinaus hat Magdeburg keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

@@ -91,8 +91,7 @@ Eine eigene Allgemeinverfügung zu Cannabis hat die Stadt nicht erlassen.
 
 [[landesrecht]] Zuständig ist in Frankfurt die Stadt als örtliche Ordnungsbehörde
 ([Zuständigkeitsverordnung](https://www.rv.hessenrecht.hessen.de/bshe/document/jlr-NNLHE00005148)).
-Zahlen zu Bußgeldern nach § 5 KCanG hat sie nicht veröffentlicht. Eigene Verbotszonen für Cannabis
-hat Frankfurt nicht (Stand {{stand}}).
+Zahlen zu Bußgeldern nach § 5 KCanG hat sie nicht veröffentlicht. Über § 5 KCanG hinaus hat Frankfurt keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

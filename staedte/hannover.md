@@ -98,7 +98,7 @@ Eine Regel des Landes für Volksfeste gibt es nicht.
 [[landesrecht]] Zuständig ist die Stadt, nicht die Region Hannover. Ein Modellprojekt für den Verkauf von Cannabis
 in Geschäften hat die zuständige Bundesanstalt 2025 abgelehnt
 ([Stadt Hannover, 2025](https://www.hannover.de/Service/Presse-Medien/Landeshauptstadt-Hannover/Meldungsarchiv-f%C3%BCr-das-Jahr-2025/Bundesbeh%C3%B6rde-lehnt-Cannabis-Modellprojekt-in-Hannover-ab)).
-Eigene Verbotszonen für Cannabis hat Hannover nicht (Stand {{stand}}).
+Über § 5 KCanG hinaus hat Hannover keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

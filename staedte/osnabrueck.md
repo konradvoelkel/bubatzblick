@@ -76,7 +76,7 @@ Vom Campus Westerberg, den sie mit der Universität teilt, liegen
 
 ## Was sonst noch gilt
 
-[[landesrecht]] Zuständig ist die Stadt. Eigene Verbotszonen für Cannabis hat Osnabrück nicht (Stand {{stand}}).
+[[landesrecht]] Zuständig ist die Stadt. Über § 5 KCanG hinaus hat Osnabrück keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

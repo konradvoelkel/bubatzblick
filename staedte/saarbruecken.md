@@ -71,8 +71,7 @@ Im Saarland verfolgte nach dem Stand von Dezember 2024 das Gesundheitsministeriu
 Bußgeldkatalog des Landes
 kostet Konsum vor Minderjährigen 1.000 Euro und an Schulen, Spielplätzen, Kinder- und
 Jugendeinrichtungen, Sportstätten, in der Fußgängerzone oder bei Anbauvereinigungen 400 Euro
-([Amtsblatt Teil I Nr. 47, Dezember 2024](https://www.saarland.de/SharedDocs/Downloads/DE/masfg/gesundheit/dld_bussgeldkatalog_cannabis.pdf?__blob=publicationFile&v=2)). Das Gesetz erlaubt bis zu 30.000 Euro. Eigene Verbotszonen für Cannabis hat
-Saarbrücken nicht (Stand {{stand}}).
+([Amtsblatt Teil I Nr. 47, Dezember 2024](https://www.saarland.de/SharedDocs/Downloads/DE/masfg/gesundheit/dld_bussgeldkatalog_cannabis.pdf?__blob=publicationFile&v=2)). Das Gesetz erlaubt bis zu 30.000 Euro. Über § 5 KCanG hinaus hat Saarbrücken keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

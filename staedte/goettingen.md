@@ -69,7 +69,7 @@ Deutschen Zentrums für Luft- und Raumfahrt liegt zu {{hochschule:DLR-Standort G
 
 ## Was sonst noch gilt
 
-[[landesrecht]] Zuständig ist die Stadt. Eigene Verbotszonen für Cannabis hat Göttingen nicht (Stand {{stand}}).
+[[landesrecht]] Zuständig ist die Stadt. Über § 5 KCanG hinaus hat Göttingen keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

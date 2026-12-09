@@ -92,7 +92,7 @@ berauschender Mittel, mit Geldbuße bis 5.000 Euro
 verbietet dort außerdem das Rauchen
 ([Grünflächensatzung, § 5](https://www.stuttgart.de/medien/ibs/1-13.pdf)).
 
-Eigene Verbotszonen für Cannabis hat Stuttgart nicht (Stand {{stand}}).
+Über § 5 KCanG hinaus hat Stuttgart keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

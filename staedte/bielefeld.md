@@ -70,8 +70,7 @@ Stadion ist als Sportstätte ohnehin eine Verbotszone.
 
 [[landesrecht]] Dazu zählt der Leinewebermarkt. Laut Polizei sanken 2024 die Konsumdelikte bei Rauschgift um gut zwei Drittel, die Stadt führt das auf die
 Teillegalisierung zurück; Schwerpunkt der Kontrollen ist der Kesselbrink
-([Stadt Bielefeld](https://www.bielefeld.de/dialog-sicherheit)). Eigene Verbotszonen für Cannabis hat
-Bielefeld nicht (Stand {{stand}}).
+([Stadt Bielefeld](https://www.bielefeld.de/dialog-sicherheit)). Über § 5 KCanG hinaus hat Bielefeld keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

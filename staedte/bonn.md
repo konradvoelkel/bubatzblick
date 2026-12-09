@@ -80,7 +80,7 @@ Regel zu Cannabis haben wir für die Universität nicht gefunden.
 
 ## Was sonst noch gilt
 
-[[landesrecht]] Dauerhafte eigene Verbotszonen für Cannabis hat Bonn nicht, nur die zeitlich begrenzten auf Märkten
+[[landesrecht]] Über § 5 KCanG hinaus hat Bonn keine dauerhaften eigenen Verbotszonen für Cannabis, nur die zeitlich begrenzten auf Märkten
 (Stand {{stand}}).
 
 ## Häufige Fragen

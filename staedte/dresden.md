@@ -83,8 +83,7 @@ nur auf dem umfriedeten Gelände von Schulen und Jugendeinrichtungen. Von April 
 zählte die Polizei in Dresden 98 Verstöße gegen das Cannabisgesetz, darunter drei Menschen, die in
 einer Verbotszone kifften, alle in Fußgängerzonen
 ([t-online, November 2024](https://dresden.t-online.de/region/dresden/id_100528974/cannabisgesetz-in-dresden-so-oft-wird-in-verbotszonen-gekifft.html)).
-Der Striezelmarkt hat keine eigene Regel zu Cannabis. Eigene Verbotszonen für Cannabis hat Dresden
-nicht (Stand {{stand}}).
+Der Striezelmarkt hat keine eigene Regel zu Cannabis. Über § 5 KCanG hinaus hat Dresden keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

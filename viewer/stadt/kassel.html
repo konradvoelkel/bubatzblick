@@ -124,6 +124,7 @@
   table { border-collapse: collapse; width: 100%; }
   th, td { text-align: start; padding: 6px 10px; border-bottom: 1px solid var(--linie-tabelle);
            vertical-align: top; overflow-wrap: anywhere; }
+  th { overflow-wrap: normal; }
   code { font-size: .9em; background: var(--code); padding: 1px 4px; border-radius: 3px;
          overflow-wrap: anywhere; }
   pre { overflow-x: auto; background: var(--code); padding: 10px; border-radius: 6px; }
@@ -141,6 +142,7 @@
   .lead { font-size: 1.12em; }
   .gross { font-size: 2.4em; font-weight: 700; color: var(--marke-dunkel); line-height: 1.1; }
   td.zahl, th.zahl { text-align: end; font-variant-numeric: tabular-nums; }
+  td.zahl { white-space: nowrap; }
   .stand { font-size: .9em; opacity: .85; margin-top: .2em; }
   .tabellennotiz { font-size: .88em; color: var(--text-schwach); margin: .4em 0 1.2em; }
   .hinweis { font-size: .92em; color: var(--text-schwach);
@@ -190,6 +192,8 @@ und überall die Gegenwart von Minderjährigen.</p>
 
 <p>Gut ein Viertel der Stadt ist Wald (28 % der Stadtfläche), und davon liegen nur
 6,7 % in einer Zone; ohne den Wald gerechnet sind es 20,7 %.</p>
+<p class="vergleich">Verbotsfläche in den Nachbarstädten: <a href="goettingen">Göttingen</a> 12,5 %, <a href="bielefeld">Bielefeld</a> 13,0 %, <a href="erfurt">Erfurt</a> 6,7 % (<a href="#nachbarstadte-im-vergleich">Vergleich</a>).</p>
+
 <figure class="karte"><img src="../img/stadt/kassel-stadt.webp" width="960" height="600" alt="Karte von Kassel mit Stadtgrenze und den roten Verbotszonen"><figcaption>Kassel: 18 km² Verbotszone auf 107 km² Stadtfläche. Rot: in Sichtweite einer Einrichtung.</figcaption></figure>
 
 <h2 id="woher-die-zonen-kommen">Woher die Zonen in Kassel kommen</h2>
@@ -246,8 +250,7 @@ Drogen nennt sie nicht
 <h2 id="was-sonst-noch-gilt">Was sonst noch in Kassel gilt</h2>
 <p>Hessen hat feste Bußgelder: Konsum in einer Verbotszone, auch in der Fußgängerzone, kostet 500 Euro, in Gegenwart von Kindern und Jugendlichen 1.000 Euro; beim zweiten Mal innerhalb von drei Jahren das Doppelte (<a href="https://www.rv.hessenrecht.hessen.de/bshe/document/VVHE-VVHE000020483">Bußgeldkatalog Hessen</a>). Zuständig ist die Stadt. Genehmigte Anbauvereinigungen gibt es auch in Kassel
 (<a href="https://www.hessenschau.de/panorama/legaler-cannabis-verkauf-in-hessen-jugendliche-verlieren-das-interesse-v1,ein-jahr-cannabisclubs-hessen-100.html">hessenschau, Juni 2025</a>);
-die Karte kennt sie nur, soweit sie in OpenStreetMap eingetragen sind. Eigene Verbotszonen für
-Cannabis hat Kassel nicht (Stand 27. November 2026).</p>
+die Karte kennt sie nur, soweit sie in OpenStreetMap eingetragen sind. Über § 5 KCanG hinaus hat Kassel keine eigenen Verbotszonen für Cannabis (Stand 27. November 2026).</p>
 <p>Mehr dazu: <a href="../land/hessen/">Landesrecht in Hessen</a>.</p>
 <nav aria-label="Nachbarstädte" class="nachbarn">
 <h2 id="nachbarstadte-im-vergleich">Nachbarstädte von Kassel im Vergleich</h2>

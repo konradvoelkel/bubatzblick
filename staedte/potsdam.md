@@ -81,7 +81,7 @@ Arbeitsschutz, Verbraucherschutz und Gesundheit
 ([Zuständigkeitsverordnung](https://bravors.brandenburg.de/verordnungen/bbgkcangzv)). Ein Verstoß
 gegen § 5 Abs. 2 kostet 50 bis 500 Euro, in Gegenwart von Minderjährigen 300 bis 1.000 Euro
 ([Bußgeldkatalog Brandenburg](https://msgiv.brandenburg.de/sixcms/media.php/9/183_24_MSGIV_Konsumcannabisgesetz_Bussgeldkatalog_20241106.pdf)).
-Eigene Verbotszonen für Cannabis hat Potsdam nicht (Stand {{stand}}).
+Über § 5 KCanG hinaus hat Potsdam keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

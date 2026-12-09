@@ -69,7 +69,7 @@ Die **Dult** ist ein Volksfest: Gerauchtes Cannabis ist dort nach Landesrecht ve
 
 ## Was sonst noch gilt
 
-[[landesrecht]] Eigene Verbotszonen für Cannabis hat Regensburg nicht (Stand {{stand}}).
+[[landesrecht]] Über § 5 KCanG hinaus hat Regensburg keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

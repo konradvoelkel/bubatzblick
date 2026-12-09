@@ -73,7 +73,7 @@ Hochschulen sind nach § 5 KCanG keine Verbotsorte. Auf dem Campus der **TU Dort
 
 ## Was sonst noch gilt
 
-[[landesrecht]] Eigene Verbotszonen für Cannabis außer den genannten Flächen hat Dortmund nicht (Stand {{stand}}).
+[[landesrecht]] Über § 5 KCanG und die genannten Flächen hinaus hat Dortmund keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

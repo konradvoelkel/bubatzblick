@@ -88,8 +88,7 @@ bis zu 30.000 Euro. Zuständig ist das Ordnungsamt
 Vom April bis Mitte Dezember 2024 bekam es 21 Anzeigen nach dem Cannabisgesetz
 ([Senat, Januar 2025](https://rathaus.bremen.de/sixcms/media.php/13/20250121_top%2022_Cannabiskonsum.pdf)).
 Für Freimarkt, Osterwiese und Breminale haben wir keine eigene Regel zu Cannabis gefunden; wo viele
-Kinder und Jugendliche sind, greift das Verbot in ihrer Gegenwart (§ 5 Abs. 1 KCanG). Eigene
-Verbotszonen für Cannabis hat Bremen nicht (Stand {{stand}}).
+Kinder und Jugendliche sind, greift das Verbot in ihrer Gegenwart (§ 5 Abs. 1 KCanG). Über § 5 KCanG hinaus hat Bremen keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

@@ -11,6 +11,9 @@ Karte selbst.
 
 ### Behoben
 
+- Nach einem Anwendertest auf dem Telefon: Städteseiten nennen oben die Nachbarstädte mit Anteil; die
+  Karte zeigt auch bei zugeklapptem Menü, was rot heißt; Tabellenköpfe brechen nicht mehr im Wort um; der
+  Satz zu eigenen Verbotszonen der Stadt nennt § 5 KCanG als Bezug.
 - Textseiten: Links bei den Nachbarstädten sind wieder normale, unterstrichene Links statt aneinanderstoßender
   grüner Blöcke; die Knöpfe zu verwandten Seiten haben einen grünen Rand und sind so als klickbar erkennbar.
 

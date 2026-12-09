@@ -74,7 +74,7 @@ innerhalb von drei Jahren erneut belangt wird, zahlt das Doppelte
 ([Bußgeldkatalog, Amtsblatt Nr. 31/2024](https://umwelt-online.de/recht/lebensmt/laender/sh/kcang_bussgeld.htm)). Seit Oktober 2026 ist gerauchtes Cannabis im Land außerdem in Gebäuden wie Gaststätten,
 Behörden und Hochschulen verboten
 ([Gesetzesänderung](https://www.umwelt-online.de/recht/arbeitss/arbeitsrecht/laender/sh/z26_0088.htm)).
-Eigene Verbotszonen für Cannabis hat Kiel nicht (Stand {{stand}}).
+Über § 5 KCanG hinaus hat Kiel keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

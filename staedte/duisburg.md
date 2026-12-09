@@ -75,8 +75,7 @@ Vorplatz und den Parkplätzen
 
 ## Was sonst noch gilt
 
-[[landesrecht]] Der Weihnachtsmarkt liegt auf der Königstraße, also in der Fußgängerzone. Eigene Verbotszonen für
-Cannabis außer den Spiel- und Bolzplätzen hat Duisburg nicht (Stand {{stand}}).
+[[landesrecht]] Der Weihnachtsmarkt liegt auf der Königstraße, also in der Fußgängerzone. Über § 5 KCanG und die Spiel- und Bolzplätze hinaus hat Duisburg keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

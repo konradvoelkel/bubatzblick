@@ -69,7 +69,7 @@ Rheinland-Pfalz hat feste Bußgelder: Konsum in einer Verbotszone, auch in der F
 400 Euro, in Gegenwart von Kindern und Jugendlichen 1.000 Euro
 ([Bußgeldkatalog Rheinland-Pfalz](https://isb.rlp.de/fileadmin/user_upload/Foerderprogramme/153/MinBlatt_Nr._15_vom_20.11.2024.pdf));
 zuständig ist die Stadt. Ein Rauchverbot im Freien, etwa an Haltestellen und auf Spielplätzen, plant das
-Land; beschlossen ist es noch nicht. Eigene Verbotszonen für Cannabis hat Mainz nicht (Stand {{stand}}).
+Land; beschlossen ist es noch nicht. Über § 5 KCanG hinaus hat Mainz keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

@@ -76,7 +76,7 @@ Weihnachtsmarkt, Schoduvel und Magnifest haben wir keine eigene Regel zu Cannabi
 
 [[landesrecht]] Zuständig ist die Stadt. Die Waffenverbotszone im Friedrich-Wilhelm-Viertel regelt Cannabis nicht
 ([Verordnung](https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/3_18_Waffenverbotszone.pdf)).
-Eigene Verbotszonen für Cannabis hat Braunschweig nicht (Stand {{stand}}).
+Über § 5 KCanG hinaus hat Braunschweig keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

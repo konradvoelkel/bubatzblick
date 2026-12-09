@@ -74,8 +74,7 @@ Für Märchenweihnachtsmarkt und Zissel haben wir keine eigene Regel der Stadt z
 
 [[landesrecht]] Zuständig ist die Stadt. Genehmigte Anbauvereinigungen gibt es auch in Kassel
 ([hessenschau, Juni 2025](https://www.hessenschau.de/panorama/legaler-cannabis-verkauf-in-hessen-jugendliche-verlieren-das-interesse-v1,ein-jahr-cannabisclubs-hessen-100.html));
-die Karte kennt sie nur, soweit sie in OpenStreetMap eingetragen sind. Eigene Verbotszonen für
-Cannabis hat Kassel nicht (Stand {{stand}}).
+die Karte kennt sie nur, soweit sie in OpenStreetMap eingetragen sind. Über § 5 KCanG hinaus hat Kassel keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

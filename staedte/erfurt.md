@@ -73,7 +73,7 @@ Einen Bußgeldkatalog für das Cannabisgesetz hat Thüringen nicht veröffentlic
 Verstöße gegen die Konsumverbote war nach Auskunft der Landesregierung von 2025 nicht die Stadt,
 sondern das Sozialministerium
 ([Landtag, Drucksache 8/2178](https://parldok.thueringer-landtag.de/ParlDok/dokument/104296/ein_jahr_legalisierung_von_cannabis_polizeiliche_praxis_und_sicherheit_in_thueringen_teil_i.pdf));
-das Gesetz erlaubt bis zu 30.000 Euro. Eigene Verbotszonen für Cannabis hat Erfurt nicht (Stand
+das Gesetz erlaubt bis zu 30.000 Euro. Über § 5 KCanG hinaus hat Erfurt keine eigenen Verbotszonen für Cannabis (Stand
 {{stand}}).
 
 ## Häufige Fragen

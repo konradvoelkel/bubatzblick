@@ -70,7 +70,7 @@ Hafenstraße und die Hausordnung von Zollverein nennen Cannabis nicht.
 
 ## Was sonst noch gilt
 
-[[landesrecht]] Dazu zählt Essen Original. Eigene Verbotszonen für Cannabis hat Essen nicht (Stand {{stand}}).
+[[landesrecht]] Dazu zählt Essen Original. Über § 5 KCanG hinaus hat Essen keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

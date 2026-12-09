@@ -63,7 +63,7 @@ hatte 2024 eingewandt, ihr Ordnungsdienst sei schon „voll ausgelastet“
 Den Bußgeldkatalog des Landes haben wir nicht selbst nachlesen können; laut
 [puffa.fish](https://puffa.fish/locations/rostock/) kostet Konsum vor Minderjährigen 750 bis 1.000 Euro, in Sichtweite von Schulen,
 Spielplätzen und Sportstätten oder in der Fußgängerzone 500 bis 750 Euro. Das Gesetz erlaubt bis zu
-30.000 Euro. Eigene Verbotszonen für Cannabis hat Schwerin nicht (Stand {{stand}}).
+30.000 Euro. Über § 5 KCanG hinaus hat Schwerin keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

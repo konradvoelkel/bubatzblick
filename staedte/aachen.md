@@ -60,8 +60,7 @@ Katschhof {{ort:Katschhof}}. Der Friedrich-Wilhelm-Platz am Elisenbrunnen liegt 
 ## Was sonst noch gilt
 
 [[landesrecht]] Im **Tivoli** verbietet die Stadionordnung Konsum, Besitz und Weitergabe von Cannabis
-([Stadionordnung](https://www.alemannia-aachen.de/tivoli/stadionordnung/)). Eigene Verbotszonen für
-Cannabis hat Aachen nicht (Stand {{stand}}).
+([Stadionordnung](https://www.alemannia-aachen.de/tivoli/stadionordnung/)). Über § 5 KCanG hinaus hat Aachen keine eigenen Verbotszonen für Cannabis (Stand {{stand}}).
 
 ## Häufige Fragen
 

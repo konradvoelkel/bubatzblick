@@ -140,7 +140,7 @@ Nichtraucherschutzgesetz gilt nur in Gebäuden. Auf dem Schulgelände ist Rauche
 Schulgesetz verboten, auf Spielplätzen in den meisten Bezirken nach deren Spielplatzregeln (Stand
 2018); der Senat hält Rauchen und Alkohol auf Spielplätzen auch ohne eigene Regel für unzulässig
 ([Antwort des Senats, 2018](https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-16359.pdf)).
-Eigene Verbotszonen für Cannabis haben Senat und Bezirke nicht festgelegt (Stand {{stand}}).
+Über § 5 KCanG hinaus haben Senat und Bezirke keine eigenen Verbotszonen für Cannabis festgelegt (Stand {{stand}}).
 
 ## Häufige Fragen
 
